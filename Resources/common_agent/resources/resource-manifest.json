@@ -1,0 +1,557 @@
+{
+  "schema": "common-agent.resource-manifest.v1",
+  "files": [
+    {
+      "path": "bundled-document-skills.json",
+      "sha256": "4937d064083ddbc3d76f19cba52efe597ad931461f0d5c46889a6a83d6d8f8c9"
+    },
+    {
+      "path": "bundled-editor-skill.json",
+      "sha256": "6618d2736438eb6c42ca1939eda008232ff06ec7e12ecc01c3655db5f8df871f"
+    },
+    {
+      "path": "packaged-skills.json",
+      "sha256": "8f1df5fd647696c9b34cfa1fdf3aea326de86aa4197fa4570412ab1003399272"
+    },
+    {
+      "path": "prompts/system.md",
+      "sha256": "3a7866bc6c45383695c7f8d4362d2c7a87559ff498c983dad339ff1b47fa4307"
+    },
+    {
+      "path": "skills/PDF/SKILL.md",
+      "sha256": "e05fca43e6d1b1b5c7672350db0313dae06a9ca8e3bef8957242af999ce53293"
+    },
+    {
+      "path": "skills/PDF/design/design.md",
+      "sha256": "991bb333d3c41ab22116b40dada3ba0ece7e9fafd323018b342d6afcf09178c6"
+    },
+    {
+      "path": "skills/PDF/scripts/cover.py",
+      "sha256": "fcc2bf83afea4f04e3a2ac4334a94098bee69b712163eb85d0975b410c422542"
+    },
+    {
+      "path": "skills/PDF/scripts/extract_pdf.py",
+      "sha256": "db40d1c205df03be815f8da8f077876738f71a6f28aec19125ffd45403cac767"
+    },
+    {
+      "path": "skills/PDF/scripts/fill_inspect.py",
+      "sha256": "0e08d938cf364292d4595983be43929862da103b812278ac78584552448e3c17"
+    },
+    {
+      "path": "skills/PDF/scripts/fill_write.py",
+      "sha256": "c53047e0a04fff07caa1e31a39175d45e418d9c9ae31945111ecdb51baef6963"
+    },
+    {
+      "path": "skills/PDF/scripts/make.sh",
+      "sha256": "625acee848c5b5fc9a82e26d9b5bda4eb4609aeea05ca207652aaa535680ea11"
+    },
+    {
+      "path": "skills/PDF/scripts/merge.py",
+      "sha256": "1c87177475c8757d556918a46ad1e0179fba48c8ce9b952b69b4c05dcef3d27c"
+    },
+    {
+      "path": "skills/PDF/scripts/palette.py",
+      "sha256": "031fcec71677e31f941663845055689b1f6809c4ac367448b8757b7ba7fcc1b5"
+    },
+    {
+      "path": "skills/PDF/scripts/reformat_parse.py",
+      "sha256": "7f29781cff9f98606b549b6e42e0e698b32a1d300dc41f874de845a61fbd47fa"
+    },
+    {
+      "path": "skills/PDF/scripts/render_body.py",
+      "sha256": "27659b5235128f9b87c883c8b7527c7128e7b96031e0dcbb67ff208abf0801ce"
+    },
+    {
+      "path": "skills/PDF/scripts/render_cover.js",
+      "sha256": "c29ae15cdad8f10df92cbd6df9dc7d968f3cb5af2388ce1a260257e1aa6a492d"
+    },
+    {
+      "path": "skills/PDF/scripts/runtime_deps.py",
+      "sha256": "ad961c11e74358a4507cff5f444b054c4d8291c879b1b58f412d2c3710db6b0d"
+    },
+    {
+      "path": "skills/PDF/scripts/soffice_convert.py",
+      "sha256": "57fdc32f1a1d9137b8738193bcc7610232a5db551fc8cf4ea5184ed85cce6661"
+    },
+    {
+      "path": "skills/PDF/scripts/validate_pdf.py",
+      "sha256": "20c0631adfcac09fde9b13386f8577c487abab3fc31ae868e069b51cfc1df1ba"
+    },
+    {
+      "path": "skills/canvas-node-cli/SKILL.md",
+      "sha256": "3ca962250d04521b95c17c3ea82d7df0ab82cc8ec4d73ac14249e2f090797da8"
+    },
+    {
+      "path": "skills/canvas-node-cli/references/commands.md",
+      "sha256": "b9f6730c3fccdb290ea17c8a57e8518dc54733c29cbf4bcef7521e9a09ef57cd"
+    },
+    {
+      "path": "skills/capcut-browser/SKILL.md",
+      "sha256": "66f352967b467926f66a1feabeb531b3122f966a012bab8f5568e09c5aae93f1"
+    },
+    {
+      "path": "skills/capcut-pc-editor/SKILL.md",
+      "sha256": "9fe6676191ebf60890cbcc0be20fb20e54ffed3b701fdfd29061d61e0f16f151"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/add-draft.md",
+      "sha256": "722dca968dfdb532e26dcd794540bc4495784c5fb035caafb58ffb6166992c3b"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/advanced-write-contracts.md",
+      "sha256": "f188cff2d5be753bd25f50299e2ca855e07e2b8c42598b3a5dea1652b8dfac69"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/base-techniques.md",
+      "sha256": "e6873a6687fde8e5856bfa87145c220c1e178c81f782ef3fa3eb248da1c0df0f"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/beat-markers.md",
+      "sha256": "7afd206a310263ee9be220af184b57714bafda3f63a9d8d604c2d76ae7debbaf"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/caption-words.md",
+      "sha256": "7fb87353fa073bc2cb72b91c6124546a5e934a701eda7ced16741188f2935943"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/draft-delivery.md",
+      "sha256": "8fdd050c117d75fb6891ba3d4dbf9693be42787ecbf6518d54cea52341d9c021"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/effect-parameters.md",
+      "sha256": "b0bc8717d1f0074b04e2ba2f2d15adf9a98533d19b29e6e7ca03aaf103e789b6"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/error-handling.md",
+      "sha256": "5a707d1fe9ad6a588c954a6aaafee4c7abe4a7eec39e49b01e56dc41c064a87a"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/evidence.md",
+      "sha256": "857d44a713da7bf8b165df3219a75671d09e0d9e4cd72cc71ad02a209bc84a34"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/execution-safety.md",
+      "sha256": "1037813c2075a98ab64af0bee901871e7d1bc6dbd9f1e481e8f25e21f8443021"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/mask.md",
+      "sha256": "8df2184a8fa7b63ab2ff8dfd836fc1e11be3a75c3994567c4a1c679a77c852ba"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/materials.md",
+      "sha256": "7de5a4c226fddca5ae6db061e8fe24fddbe1d4ca5d22fc24192f7a47a1e97954"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/native-commands.md",
+      "sha256": "41006b265fcddbcd268a205cd4bd8885f1f3779c1a01b3c563130d2d388f99cb"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/ordered-media-import.md",
+      "sha256": "56f68b346e7a349f39df340cc3461cde937ceb3df80eca71c2b18befc0dea5c9"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/session-canvas.md",
+      "sha256": "955e6cf439be030b66e3aa128d07912c69324686671bd415f650d5de4ad615fe"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/settings.md",
+      "sha256": "a669b26bdeac9d7c35fcf2a8b539dcc29300f7545f7c30a1b8dde55ddda9dd81"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/surface-boundaries.md",
+      "sha256": "c797d632ef8c10c9a696a7c560b18a36a8ddd3bf768b2880881757a1629abd7c"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/text-curvature.md",
+      "sha256": "7e012c0190726f6b8e3936373d77254e56e04652dc0259550a74a97892871d41"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/transcript-delivery.md",
+      "sha256": "919858feedce3cae9ecaa8ce785e107a819baed37cc2feed4bcbf8b5001426c6"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/video-tracking.md",
+      "sha256": "a7e91d43f50bd818dd342e66c0484e1fa605ef51b7ff3a9b21ab64541a17e5bf"
+    },
+    {
+      "path": "skills/capcut-pc-editor/references/workspace-targets.md",
+      "sha256": "8fbc154a4e8232552869f9fc081543fc960d28604fc9b44839597008d0aa301a"
+    },
+    {
+      "path": "skills/capcut-pc-editor/script/capcut-pc-editor",
+      "sha256": "282e671db7b7d60e168c35ef85e5ded65fb4652d46425bfe60f1af17817ff985"
+    },
+    {
+      "path": "skills/capcut-pc-editor/script/capcut-pc-editor.exe",
+      "sha256": "721b74096fc4bba01c84a0adf1b1842120cf3cf0ce5abc621f5aff978ab14ee5"
+    },
+    {
+      "path": "skills/capcut-pc-rough-cut/SKILL.md",
+      "sha256": "bac0da9ad7ce76d4acac273daaa3c7958ff4f43d5fed2199edd8d4c9bc1b5d9e"
+    },
+    {
+      "path": "skills/docx/LICENSE",
+      "sha256": "1eebdec461d4e53c8972ea47351c6a9af3a0b37c706ccfc193b4db65393a1c0e"
+    },
+    {
+      "path": "skills/docx/SKILL.md",
+      "sha256": "ebc46b1c1af70cff3692561ef40417139087c6e72d391085822395eccb7877e6"
+    },
+    {
+      "path": "skills/docx/assets/styles/academic_styles.xml",
+      "sha256": "61c78bd18348f523c92bb52847992a71facc74534d14371c344264a5508f702c"
+    },
+    {
+      "path": "skills/docx/assets/styles/corporate_styles.xml",
+      "sha256": "b2d083d69e462d7db85fc3389d7df9eb133c3c0f8c94683a247298040be31c09"
+    },
+    {
+      "path": "skills/docx/assets/styles/default_styles.xml",
+      "sha256": "ede1e56ac416980dec25276b13d6ca5dde5541fa36db176e9802e75b143ef6c3"
+    },
+    {
+      "path": "skills/docx/assets/xsd/aesthetic-rules.xsd",
+      "sha256": "cb665ed81a8e3963b3ecff4c825f72611e0353ffece9e3baf97d8b38b6255d8f"
+    },
+    {
+      "path": "skills/docx/assets/xsd/business-rules.xsd",
+      "sha256": "e6633763b1af70be420bf7bf4f50821006a35579f7e0c4ad22e62d9186babfa4"
+    },
+    {
+      "path": "skills/docx/assets/xsd/common-types.xsd",
+      "sha256": "1976787780385df26be1a7eab213f84bdb11cc5f2ecd517c3d9e3ca6e70ba73f"
+    },
+    {
+      "path": "skills/docx/assets/xsd/wml-subset.xsd",
+      "sha256": "030a365d8987a983caf9c0ee951c64a2c66926666b28ec13d204e5a54afbed83"
+    },
+    {
+      "path": "skills/docx/evals/evals.json",
+      "sha256": "afbd07b7f8d0cbd6e89d02c8407dc98df906cac59a27a276508400aa663858e8"
+    },
+    {
+      "path": "skills/docx/references/cjk_typography.md",
+      "sha256": "c0d4eb0d9a6fdec1aff3e89a8ae5b6674eedc4bab3b23c6224f29ab8ad41e667"
+    },
+    {
+      "path": "skills/docx/references/cjk_university_template_guide.md",
+      "sha256": "e77d1fd30153ddc8278f3614633f359a42dac366e1690f8833ee6bf40dab7874"
+    },
+    {
+      "path": "skills/docx/references/comments_guide.md",
+      "sha256": "809b0e6ff11c04da9bf837b540e8b15d2d5cb374a8efd5b58c75f07ac0f3498c"
+    },
+    {
+      "path": "skills/docx/references/design_good_bad_examples.md",
+      "sha256": "9639e706650cda732121e02d6150263e18f42d756ed01f4eb6ddc0f46fd0b4d5"
+    },
+    {
+      "path": "skills/docx/references/design_principles.md",
+      "sha256": "e48ebe707001e6863ad10f95ef41f18690c1f61ede118844e92bb1872b80b1a6"
+    },
+    {
+      "path": "skills/docx/references/legacy_doc_export.md",
+      "sha256": "d685a2ecb73066986a4ff14fce757054acbc44bbd010791ad36c4e9bf71efd54"
+    },
+    {
+      "path": "skills/docx/references/openxml_element_order.md",
+      "sha256": "3b72dd89a8eecbb62396b8a03ef251ec6d9c1d6fe66c81531d097d15294d43cd"
+    },
+    {
+      "path": "skills/docx/references/openxml_encyclopedia_part1.md",
+      "sha256": "b5ab460f4779932569b3158bf4973fb9926dc0d6a45e9a6078183e38d8fadcd1"
+    },
+    {
+      "path": "skills/docx/references/openxml_encyclopedia_part2.md",
+      "sha256": "19f0488b81925139ad243dd4a7cf34c5c77621f98230a307311efa197e065c40"
+    },
+    {
+      "path": "skills/docx/references/openxml_encyclopedia_part3.md",
+      "sha256": "477355b5fdc903c235280ced57e41359ac5116b107b0f456459340ff37361bab"
+    },
+    {
+      "path": "skills/docx/references/openxml_namespaces.md",
+      "sha256": "6c147c79e7faaab01ce369d7f83d86def169a9f1f01936119975ae167cf1be33"
+    },
+    {
+      "path": "skills/docx/references/openxml_units.md",
+      "sha256": "e8d79f957f8d785f12bcd6495b882d5dfa94a110d2d714f3ab74b113540046af"
+    },
+    {
+      "path": "skills/docx/references/scenario_a_create.md",
+      "sha256": "e65be3da79d2f48c1e57f4ea4e1c1264c6fa6af936a840fbf2ceca5d26c70af5"
+    },
+    {
+      "path": "skills/docx/references/scenario_b_edit_content.md",
+      "sha256": "683f7e91ceb082ea47de88f49ce0b22f7e5bfb2f4880e7012c6d4d340733a9b0"
+    },
+    {
+      "path": "skills/docx/references/scenario_c_apply_template.md",
+      "sha256": "e698af1f5da6ce5d8416e8945ff4b2ce5cbd97ce9812539438bee1eb6af94f87"
+    },
+    {
+      "path": "skills/docx/references/track_changes_guide.md",
+      "sha256": "c52d870f783d1a2a8b78487d974ee6ea85d5a8c1a4234a0525eb326cd0c20c18"
+    },
+    {
+      "path": "skills/docx/references/troubleshooting.md",
+      "sha256": "ae00e692fa754fd200da0dbb7a9b6e99e747528a10b8c0b008efe6e662eda6eb"
+    },
+    {
+      "path": "skills/docx/references/typography_guide.md",
+      "sha256": "221e13dc94784dfd374156499d975e307f922b20e91c49e4d4d68f65df186ebf"
+    },
+    {
+      "path": "skills/docx/references/xsd_validation_guide.md",
+      "sha256": "3b427ae3cff4fab883d6308da6a8c31eee362dbdb895e1cf2ee043bf9f8e5992"
+    },
+    {
+      "path": "skills/docx/scripts/doc_to_docx.sh",
+      "sha256": "ffb6dabaf85f55050d12167380ab30da0fbd097f2ea1b4f87f51c321861ca61b"
+    },
+    {
+      "path": "skills/docx/scripts/docx_preview.py",
+      "sha256": "ce7f48a387b519ef698be89556ce75c59665e4f78f8ab5dc125aa5aba9277746"
+    },
+    {
+      "path": "skills/docx/scripts/docx_preview.sh",
+      "sha256": "130fa87884722321ee20890ebcbfe68fc839b493acad2949ec8434237b0a2edf"
+    },
+    {
+      "path": "skills/docx/scripts/docx_to_doc.py",
+      "sha256": "617946b056d20a428dbf058868c38ad25f6d11eb2cc34b8bf2c779e584b7fad3"
+    },
+    {
+      "path": "skills/docx/scripts/docx_validate.py",
+      "sha256": "dd892c49a1992db7e70f719d2a09a4a218c72088c054af1efd732bb0f42eb6da"
+    },
+    {
+      "path": "skills/docx/scripts/env_check.sh",
+      "sha256": "f54714f14e9e0942ddeb07db5ce6235725eb524c2dd7dd1a503bd19823ed09b4"
+    },
+    {
+      "path": "skills/docx/scripts/render_docx.py",
+      "sha256": "39105b66e16d7b1a15ef76770ae2dcd0065182712c259c38c2799d3f31c6ef32"
+    },
+    {
+      "path": "skills/docx/scripts/runtime_deps.py",
+      "sha256": "d853c38da3b3dea3ad0df1b7d1d8ec362f498e579786d8d4383d76de98f8fb5a"
+    },
+    {
+      "path": "skills/lark-doc/SKILL.md",
+      "sha256": "56ec099a09fb97dd8518ef463012c48eaf6ffdccb0e9e1e04039889de61df096"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-create.md",
+      "sha256": "5691b3097384d709649154c8d107ea731be36c5538809f29e0cda93e7093eed9"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-fetch.md",
+      "sha256": "49b389e76b9b79a776edbacb7b141c456e8a1ffd4ad12eab695e0234bad0498f"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-md.md",
+      "sha256": "9ec2bd2c7125c48ce7d4b9117d458a249ece507b958ed63b4dc35c52384b250e"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-media-download.md",
+      "sha256": "0df30c3a333f7560d00a826da41d70f3e2594fda2190baf5d2a0d6ec4dfdd4b3"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-media-insert.md",
+      "sha256": "c787a9431f022acaf5dbdd691b3abed5e1880bcb4bca05e624f5194531d9b74f"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-media-preview.md",
+      "sha256": "2d7e3177951038763b20e28ce5e488b649f9ca4f18c89d4a40f00ae53affdea4"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-resource-cover.md",
+      "sha256": "436398540076261cdc9fb5ee78ed311a293781a07c9a3cfa45b101846ce9c8da"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-update.md",
+      "sha256": "6b3ce6e01d4c9349561af1c17dc3510a0c79d55eb36db48bc903e024537f9b79"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-whiteboard.md",
+      "sha256": "03450fd28f4391093fec23e798b609282e6b1026d1907f849be15d4e3f00231c"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-word-stat.md",
+      "sha256": "38010cdf2c600f556c945d7b2aaa619e27f9fd44ae398c45fcbd704ee1fc9941"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-xml-extended-blocks.md",
+      "sha256": "4e31cb554aeca5218feb3c1ff19fdd61ecd8eb05fa758242836c88e58009f2c6"
+    },
+    {
+      "path": "skills/lark-doc/references/lark-doc-xml.md",
+      "sha256": "9e7b3a50ca918d6f27727957cf34c9e5837979eb529fc68276636f0fe89db1e0"
+    },
+    {
+      "path": "skills/lark-doc/references/style/lark-doc-create-workflow.md",
+      "sha256": "7c144436a08cfed0d8bedf36aaa47927bc988f9b731af9fea0248d022fedee74"
+    },
+    {
+      "path": "skills/lark-doc/references/style/lark-doc-style.md",
+      "sha256": "e6ccbb39eb0ba0229c8db32d82ec0e56b7bf3d2e62fc854cd0971ed17f271e19"
+    },
+    {
+      "path": "skills/lark-doc/references/style/lark-doc-update-workflow.md",
+      "sha256": "8c8dc1f7630976e74b063e18c3ce36923e550eae8710dab39f957d0738e7649c"
+    },
+    {
+      "path": "skills/lark-doc/scripts/doc_word_stat.py",
+      "sha256": "4af8670f8a0c19065a1044e331e1a97fbf052e058bddc0fc11a904e880139bea"
+    },
+    {
+      "path": "skills/media-preprocess-cli/SKILL.md",
+      "sha256": "f3c4913a990aa6f68a9fd6624c2c4b444259d409d3929cbd21de0ebb24806efe"
+    },
+    {
+      "path": "skills/pptx/SKILL.md",
+      "sha256": "3da073394ff63d593766e6759832ee83f86590908ed43e8ab1923fd11244ce58"
+    },
+    {
+      "path": "skills/pptx/references/design-system.md",
+      "sha256": "e1eef2ced2bf22bec520be16bb016ef99944eb86afa365d84aa9ef18dd659f46"
+    },
+    {
+      "path": "skills/pptx/references/editing.md",
+      "sha256": "d1bcde5fc87f0cff2c37f11bbb9369dbdccdb739177759e6960ce0cdb64154c8"
+    },
+    {
+      "path": "skills/pptx/references/pitfalls.md",
+      "sha256": "e490f146ddef200d29700b38ab4f71c5a15b10e0b9b1f1124d73f29d32cf37f2"
+    },
+    {
+      "path": "skills/pptx/references/pptxgenjs.md",
+      "sha256": "ed94ce1cb521ddd78b7c0b167a9167776d7d56d117a9f9c47209e459a9668632"
+    },
+    {
+      "path": "skills/pptx/references/slide-types.md",
+      "sha256": "71b5b704475f1d71d014d9252c07a779571d88829fb218f08a63b7c42d4ea9b6"
+    },
+    {
+      "path": "skills/pptx/scripts/env_check.sh",
+      "sha256": "dea6a7ac4e10e68c91b153e1d552ee182f8ea831d33900f0a9ea726a69385baa"
+    },
+    {
+      "path": "skills/pptx/scripts/extract_pptx_text.py",
+      "sha256": "1c29cddd5a54bd06c4c95f13922c046ad7aec590100ea0a1d12022d8db0f6f2b"
+    },
+    {
+      "path": "skills/pptx/scripts/run_js.sh",
+      "sha256": "a8188455767e610a0cfcc45e57be4d8bd81742384079c9651cfeeb4297933a23"
+    },
+    {
+      "path": "skills/pptx/scripts/runtime_deps.py",
+      "sha256": "f5a7518501bea991ca5d55923216c57f41019b5356eb97ad9501d9345870c370"
+    },
+    {
+      "path": "skills/timeline-draft-cli/SKILL.md",
+      "sha256": "947ffda58a06baf3ee283ef009cdc93b21d3514978470d341f81c7d6f44bcb13"
+    },
+    {
+      "path": "skills/xlsx/SKILL.md",
+      "sha256": "8bc846bff6ce247a4d04c84ef33d91153e85644c7ad8f6b3444889cc6143d51b"
+    },
+    {
+      "path": "skills/xlsx/references/create.md",
+      "sha256": "238bc37ba2a37374ed3a563f990fa9926e51096d0c159006e0170e3070a7fe7a"
+    },
+    {
+      "path": "skills/xlsx/references/edit.md",
+      "sha256": "ef308a63204805c662909312de3f395bb67253012da5259d51c15b6c4b38113d"
+    },
+    {
+      "path": "skills/xlsx/references/fix.md",
+      "sha256": "3a597ea0f2ae69dd85740275991fa98508d3a88620e35a02dae3d242303917de"
+    },
+    {
+      "path": "skills/xlsx/references/format.md",
+      "sha256": "12c544d8aa95f360cd763ffa946f95e59cebdb426cc02fd58e509101fbe524b0"
+    },
+    {
+      "path": "skills/xlsx/references/ooxml-cheatsheet.md",
+      "sha256": "60589585665e5b77934e5271a828ef77d603f721ae8bf6b6b7c482e65e168c3d"
+    },
+    {
+      "path": "skills/xlsx/references/read-analyze.md",
+      "sha256": "a5c0ba837f0f3292662d11507a407909a2e646de831fe0b34c57fb4f174545e5"
+    },
+    {
+      "path": "skills/xlsx/references/validate.md",
+      "sha256": "36289ea85e20a3a812a1e98c870497ed78e569e14360862680d6a06cfab30849"
+    },
+    {
+      "path": "skills/xlsx/scripts/formula_check.py",
+      "sha256": "8f74b9afcc93bf88d24a87513d188fab86d3169c436fbe0e767461fc2c8d0f3f"
+    },
+    {
+      "path": "skills/xlsx/scripts/libreoffice_recalc.py",
+      "sha256": "5720d586ad46df82c4ee578b7dc63bbc25f3b7bd4fb11e0efa3ebc03cac74db9"
+    },
+    {
+      "path": "skills/xlsx/scripts/shared_strings_builder.py",
+      "sha256": "f223068b98b1a13963710378800b01c4d6be8f7bc83e35bb0b05ed11fda599ac"
+    },
+    {
+      "path": "skills/xlsx/scripts/style_audit.py",
+      "sha256": "5b7c3c6aa99c0884ac19b0cf70baf52c9fe91f52abc7bd2be56acf9401d86e74"
+    },
+    {
+      "path": "skills/xlsx/scripts/xlsx_add_column.py",
+      "sha256": "7d103c017e46576fa3f233dfe080f054c92d2b668128a2bd09d1a85f659b035a"
+    },
+    {
+      "path": "skills/xlsx/scripts/xlsx_insert_row.py",
+      "sha256": "cc93efbdbbd04bdfd6b40e39a41e83c73010eeed3ce759ce8da978a8ba84d1ab"
+    },
+    {
+      "path": "skills/xlsx/scripts/xlsx_pack.py",
+      "sha256": "b96821f00ae8ef92028cf24d63b4588e18600fc23134db1e477c65e9b1a8acf0"
+    },
+    {
+      "path": "skills/xlsx/scripts/xlsx_reader.py",
+      "sha256": "1695f6fe0aff31e0672bc73f9f0fb965191d407e1d35ad152c22665eeb42c42d"
+    },
+    {
+      "path": "skills/xlsx/scripts/xlsx_shift_rows.py",
+      "sha256": "25e41aa047768044a9ae492a082f7d1b0ad9a15f62695553866f2bbb5de30fbe"
+    },
+    {
+      "path": "skills/xlsx/scripts/xlsx_unpack.py",
+      "sha256": "ae17c7c03615dfc3f3ed3633328987b8fa80813e4d2acd56d689d0c05e370789"
+    },
+    {
+      "path": "skills/xlsx/templates/minimal_xlsx/[Content_Types].xml",
+      "sha256": "ba3cf51a883e3f7a296f3b17d5313e93947a096c393e9098cc711d5f39434805"
+    },
+    {
+      "path": "skills/xlsx/templates/minimal_xlsx/_rels/.rels",
+      "sha256": "a2dcbff94065515ac40ed1da478071857d4492dd80bcb588ac52377cd6152bf4"
+    },
+    {
+      "path": "skills/xlsx/templates/minimal_xlsx/xl/_rels/workbook.xml.rels",
+      "sha256": "bf0f0910b5fe03125f87e59f97bb9409fc6763e741e7ddc779874870a017859d"
+    },
+    {
+      "path": "skills/xlsx/templates/minimal_xlsx/xl/sharedStrings.xml",
+      "sha256": "b0de1c98009c61fbb9a605173ee839cb9555c8b9ff092c863c10f29fe5eab69c"
+    },
+    {
+      "path": "skills/xlsx/templates/minimal_xlsx/xl/styles.xml",
+      "sha256": "74cc1beed659e4232e435012441d92c3a3f8c20bf5ed282411a3beda75d1fbd1"
+    },
+    {
+      "path": "skills/xlsx/templates/minimal_xlsx/xl/workbook.xml",
+      "sha256": "6b74b0117fb0eaa34cc1765aba6716bd4965636466e5e62e94dae0676048094a"
+    },
+    {
+      "path": "skills/xlsx/templates/minimal_xlsx/xl/worksheets/sheet1.xml",
+      "sha256": "256e6bb25075835970efbaac1b58642a73e88f2abd86e667a7650bb1eb8c6f2d"
+    }
+  ]
+}

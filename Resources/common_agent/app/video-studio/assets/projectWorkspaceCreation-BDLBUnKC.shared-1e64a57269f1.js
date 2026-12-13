@@ -1,0 +1,1 @@
+async function e(r){if(!r.current())throw new Error("Project access changed.");if(!r.transport.create)throw new Error("Project creation is unavailable in this Host.");if(await r.transport.create(r.binding,r.input),!r.current())throw new Error("Project access changed.")}export{e as createLocalProjectMedia};

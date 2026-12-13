@@ -1,0 +1,85 @@
+[
+    {
+        "end_time": 6000,
+        "start_time": 0,
+        "text": "今日も元気に、共に頑張りましょう\n今日も元気に、共に頑張りましょう\n今日も元気に、共に頑張りましょう",
+        "words": [
+            {
+                "start_time": 0,
+                "end_time": 374,
+                "text": "今日も"
+            },
+            {
+                "start_time": 374,
+                "end_time": 873,
+                "text": "元気に、",
+                "is_key": true
+            },
+            {
+                "start_time": 873,
+                "end_time": 1122,
+                "text": "共に"
+            },
+            {
+                "start_time": 1122,
+                "end_time": 2000,
+                "text": "頑張りましょう",
+                "is_key": true
+            },
+            {
+                "start_time": 2000,
+                "end_time": 2000,
+                "text": "\n"
+            },
+            {
+                "start_time": 2000,
+                "end_time": 2374,
+                "text": "今日も"
+            },
+            {
+                "start_time": 2374,
+                "end_time": 2873,
+                "text": "元気に、",
+                "is_key": true
+            },
+            {
+                "start_time": 2873,
+                "end_time": 3122,
+                "text": "共に"
+            },
+            {
+                "start_time": 3122,
+                "end_time": 4000,
+                "text": "頑張りましょう",
+                "is_key": true
+            },
+            {
+                "start_time": 4000,
+                "end_time": 4000,
+                "text": "\n"
+            },
+            {
+                "start_time": 4000,
+                "end_time": 4374,
+                "text": "今日も"
+            },
+            {
+                "start_time": 4374,
+                "end_time": 4873,
+                "text": "元気に、",
+                "is_key": true
+            },
+            {
+                "start_time": 4873,
+                "end_time": 5122,
+                "text": "共に"
+            },
+            {
+                "start_time": 5122,
+                "end_time": 6000,
+                "text": "頑張りましょう",
+                "is_key": true
+            }
+        ]
+    }
+]

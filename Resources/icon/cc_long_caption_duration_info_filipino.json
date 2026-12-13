@@ -1,0 +1,349 @@
+[
+    {
+        "end_time": 9000,
+        "start_time": 0,
+        "text": "Tumalon ang mabilis na brown na soro sa tamad na aso\nTumalon ang mabilis na brown na soro sa tamad na aso\nTumalon ang mabilis na brown na soro sa tamad na aso",
+        "words": [
+            {
+                "end_time": 272,
+                "start_time": 0,
+                "text": "Tumalon",
+                "is_key": true
+            },
+            {
+                "end_time": 272,
+                "start_time": 272,
+                "text": " "
+            },
+            {
+                "end_time": 544,
+                "start_time": 272,
+                "text": "ang"
+            },
+            {
+                "end_time": 544,
+                "start_time": 544,
+                "text": " "
+            },
+            {
+                "end_time": 816,
+                "start_time": 544,
+                "text": "mabilis"
+            },
+            {
+                "end_time": 816,
+                "start_time": 816,
+                "text": " "
+            },
+            {
+                "end_time": 1088,
+                "start_time": 816,
+                "text": "na"
+            },
+            {
+                "end_time": 1088,
+                "start_time": 1088,
+                "text": " "
+            },
+            {
+                "end_time": 1360,
+                "start_time": 1088,
+                "text": "brown",
+                "is_key": true
+            },
+            {
+                "end_time": 1360,
+                "start_time": 1360,
+                "text": " "
+            },
+            {
+                "end_time": 1632,
+                "start_time": 1360,
+                "text": "na"
+            },
+            {
+                "end_time": 1632,
+                "start_time": 1632,
+                "text": " "
+            },
+            {
+                "end_time": 1904,
+                "start_time": 1632,
+                "text": "soro"
+            },
+            {
+                "end_time": 1904,
+                "start_time": 1904,
+                "text": " "
+            },
+            {
+                "end_time": 2176,
+                "start_time": 1904,
+                "text": "sa"
+            },
+            {
+                "end_time": 2176,
+                "start_time": 2176,
+                "text": " "
+            },
+            {
+                "end_time": 2448,
+                "start_time": 2176,
+                "text": "tamad",
+                "is_key": true
+            },
+            {
+                "end_time": 2448,
+                "start_time": 2448,
+                "text": " "
+            },
+            {
+                "end_time": 2720,
+                "start_time": 2448,
+                "text": "na",
+                "is_key": true
+            },
+            {
+                "end_time": 2720,
+                "start_time": 2720,
+                "text": " "
+            },
+            {
+                "end_time": 3000,
+                "start_time": 2720,
+                "text": "aso",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 3000,
+                "end_time": 3000
+            },
+            {
+                "end_time": 3272,
+                "start_time": 3000,
+                "text": "Tumalon",
+                "is_key": true
+            },
+            {
+                "end_time": 3272,
+                "start_time": 3272,
+                "text": " "
+            },
+            {
+                "end_time": 3544,
+                "start_time": 3272,
+                "text": "ang"
+            },
+            {
+                "end_time": 3544,
+                "start_time": 3544,
+                "text": " "
+            },
+            {
+                "end_time": 3816,
+                "start_time": 3544,
+                "text": "mabilis"
+            },
+            {
+                "end_time": 3816,
+                "start_time": 3816,
+                "text": " "
+            },
+            {
+                "end_time": 4088,
+                "start_time": 3816,
+                "text": "na"
+            },
+            {
+                "end_time": 4088,
+                "start_time": 4088,
+                "text": " "
+            },
+            {
+                "end_time": 4360,
+                "start_time": 4088,
+                "text": "brown",
+                "is_key": true
+            },
+            {
+                "end_time": 4360,
+                "start_time": 4360,
+                "text": " "
+            },
+            {
+                "end_time": 4632,
+                "start_time": 4360,
+                "text": "na"
+            },
+            {
+                "end_time": 4632,
+                "start_time": 4632,
+                "text": " "
+            },
+            {
+                "end_time": 4904,
+                "start_time": 4632,
+                "text": "soro"
+            },
+            {
+                "end_time": 4904,
+                "start_time": 4904,
+                "text": " "
+            },
+            {
+                "end_time": 5176,
+                "start_time": 4904,
+                "text": "sa"
+            },
+            {
+                "end_time": 5176,
+                "start_time": 5176,
+                "text": " "
+            },
+            {
+                "end_time": 5448,
+                "start_time": 5176,
+                "text": "tamad",
+                "is_key": true
+            },
+            {
+                "end_time": 5448,
+                "start_time": 5448,
+                "text": " "
+            },
+            {
+                "end_time": 5720,
+                "start_time": 5448,
+                "text": "na",
+                "is_key": true
+            },
+            {
+                "end_time": 5720,
+                "start_time": 5720,
+                "text": " "
+            },
+            {
+                "end_time": 6000,
+                "start_time": 5720,
+                "text": "aso",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 6000,
+                "end_time": 6000
+            },
+            {
+                "end_time": 6272,
+                "start_time": 6000,
+                "text": "Tumalon",
+                "is_key": true
+            },
+            {
+                "end_time": 6272,
+                "start_time": 6272,
+                "text": " "
+            },
+            {
+                "end_time": 6544,
+                "start_time": 6272,
+                "text": "ang"
+            },
+            {
+                "end_time": 6544,
+                "start_time": 6544,
+                "text": " "
+            },
+            {
+                "end_time": 6816,
+                "start_time": 6544,
+                "text": "mabilis"
+            },
+            {
+                "end_time": 6816,
+                "start_time": 6816,
+                "text": " "
+            },
+            {
+                "end_time": 7088,
+                "start_time": 6816,
+                "text": "na"
+            },
+            {
+                "end_time": 7088,
+                "start_time": 7088,
+                "text": " "
+            },
+            {
+                "end_time": 7360,
+                "start_time": 7088,
+                "text": "brown",
+                "is_key": true
+            },
+            {
+                "end_time": 7360,
+                "start_time": 7360,
+                "text": " "
+            },
+            {
+                "end_time": 7632,
+                "start_time": 7360,
+                "text": "na"
+            },
+            {
+                "end_time": 7632,
+                "start_time": 7632,
+                "text": " "
+            },
+            {
+                "end_time": 7904,
+                "start_time": 7632,
+                "text": "soro"
+            },
+            {
+                "end_time": 7904,
+                "start_time": 7904,
+                "text": " "
+            },
+            {
+                "end_time": 8176,
+                "start_time": 7904,
+                "text": "sa"
+            },
+            {
+                "end_time": 8176,
+                "start_time": 8176,
+                "text": " "
+            },
+            {
+                "end_time": 8448,
+                "start_time": 8176,
+                "text": "tamad",
+                "is_key": true
+            },
+            {
+                "end_time": 8448,
+                "start_time": 8448,
+                "text": " "
+            },
+            {
+                "end_time": 8720,
+                "start_time": 8448,
+                "text": "na",
+                "is_key": true
+            },
+            {
+                "end_time": 8720,
+                "start_time": 8720,
+                "text": " "
+            },
+            {
+                "end_time": 9000,
+                "start_time": 8720,
+                "text": "aso",
+                "is_key": true
+            }
+        ]
+    }
+]

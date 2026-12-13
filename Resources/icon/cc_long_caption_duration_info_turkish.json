@@ -1,0 +1,226 @@
+[
+    {
+        "end_time": 9000,
+        "start_time": 0,
+        "text": "Hızlı boz tilki tembel köpeğin üstünden atlar\nHızlı boz tilki tembel köpeğin üstünden atlar\nHızlı boz tilki tembel köpeğin üstünden atlar",
+        "words": [
+            {
+                "end_time": 430,
+                "start_time": 0,
+                "text": "Hızlı"
+            },
+            {
+                "end_time": 430,
+                "start_time": 430,
+                "text": " "
+            },
+            {
+                "end_time": 860,
+                "start_time": 430,
+                "text": "boz",
+                "is_key": true
+            },
+            {
+                "end_time": 860,
+                "start_time": 860,
+                "text": " "
+            },
+            {
+                "end_time": 1290,
+                "start_time": 860,
+                "text": "tilki"
+            },
+            {
+                "end_time": 1290,
+                "start_time": 1290,
+                "text": " "
+            },
+            {
+                "end_time": 1720,
+                "start_time": 1290,
+                "text": "tembel",
+                "is_key": true
+            },
+            {
+                "end_time": 1720,
+                "start_time": 1720,
+                "text": " "
+            },
+            {
+                "end_time": 2150,
+                "start_time": 1720,
+                "text": "köpeğin",
+                "is_key": true
+            },
+            {
+                "end_time": 2150,
+                "start_time": 2150,
+                "text": " "
+            },
+            {
+                "end_time": 2580,
+                "start_time": 2150,
+                "text": "üstünden"
+            },
+            {
+                "end_time": 2580,
+                "start_time": 2580,
+                "text": " "
+            },
+            {
+                "end_time": 3000,
+                "start_time": 2580,
+                "text": "atlar",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 3000,
+                "end_time": 3000
+            },
+            {
+                "end_time": 3430,
+                "start_time": 3000,
+                "text": "Hızlı"
+            },
+            {
+                "end_time": 3430,
+                "start_time": 3430,
+                "text": " "
+            },
+            {
+                "end_time": 3860,
+                "start_time": 3430,
+                "text": "boz",
+                "is_key": true
+            },
+            {
+                "end_time": 3860,
+                "start_time": 3860,
+                "text": " "
+            },
+            {
+                "end_time": 4290,
+                "start_time": 3860,
+                "text": "tilki"
+            },
+            {
+                "end_time": 4290,
+                "start_time": 4290,
+                "text": " "
+            },
+            {
+                "end_time": 4720,
+                "start_time": 4290,
+                "text": "tembel",
+                "is_key": true
+            },
+            {
+                "end_time": 4720,
+                "start_time": 4720,
+                "text": " "
+            },
+            {
+                "end_time": 5150,
+                "start_time": 4720,
+                "text": "köpeğin",
+                "is_key": true
+            },
+            {
+                "end_time": 5150,
+                "start_time": 5150,
+                "text": " "
+            },
+            {
+                "end_time": 5580,
+                "start_time": 5150,
+                "text": "üstünden"
+            },
+            {
+                "end_time": 5580,
+                "start_time": 5580,
+                "text": " "
+            },
+            {
+                "end_time": 6000,
+                "start_time": 5580,
+                "text": "atlar",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 6000,
+                "end_time": 6000
+            },
+            {
+                "end_time": 6430,
+                "start_time": 6000,
+                "text": "Hızlı"
+            },
+            {
+                "end_time": 6430,
+                "start_time": 6430,
+                "text": " "
+            },
+            {
+                "end_time": 6860,
+                "start_time": 6430,
+                "text": "boz",
+                "is_key": true
+            },
+            {
+                "end_time": 6860,
+                "start_time": 6860,
+                "text": " "
+            },
+            {
+                "end_time": 7290,
+                "start_time": 6860,
+                "text": "tilki"
+            },
+            {
+                "end_time": 7290,
+                "start_time": 7290,
+                "text": " "
+            },
+            {
+                "end_time": 7720,
+                "start_time": 7290,
+                "text": "tembel",
+                "is_key": true
+            },
+            {
+                "end_time": 7720,
+                "start_time": 7720,
+                "text": " "
+            },
+            {
+                "end_time": 8150,
+                "start_time": 7720,
+                "text": "köpeğin",
+                "is_key": true
+            },
+            {
+                "end_time": 8150,
+                "start_time": 8150,
+                "text": " "
+            },
+            {
+                "end_time": 8580,
+                "start_time": 8150,
+                "text": "üstünden"
+            },
+            {
+                "end_time": 8580,
+                "start_time": 8580,
+                "text": " "
+            },
+            {
+                "end_time": 9000,
+                "start_time": 8580,
+                "text": "atlar",
+                "is_key": true
+            }
+        ]
+    }
+]

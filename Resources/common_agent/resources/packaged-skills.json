@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "skills": [
+    {
+      "skillId": "canvas-node-cli",
+      "path": "skills/canvas-node-cli/SKILL.md"
+    },
+    {
+      "skillId": "capcut-browser",
+      "path": "skills/capcut-browser/SKILL.md"
+    },
+    {
+      "skillId": "lark-doc",
+      "path": "skills/lark-doc/SKILL.md"
+    },
+    {
+      "skillId": "media-preprocess-cli",
+      "path": "skills/media-preprocess-cli/SKILL.md"
+    },
+    {
+      "skillId": "timeline-draft-cli",
+      "path": "skills/timeline-draft-cli/SKILL.md"
+    }
+  ]
+}

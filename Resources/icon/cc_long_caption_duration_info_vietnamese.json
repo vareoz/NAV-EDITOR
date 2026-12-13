@@ -1,0 +1,100 @@
+[
+    {
+        "end_time": 6000,
+        "start_time": 0,
+        "text": "Tràn đầy sức sống mỗi ngày, cố gắng nhé\nTràn đầy sức sống mỗi ngày, cố gắng nhé\nTràn đầy sức sống mỗi ngày, cố gắng nhé",
+        "words": [
+            {
+                "start_time": 0,
+                "end_time": 440,
+                "text": "Tràn đầy "
+            },
+            {
+                "start_time": 440,
+                "end_time": 880,
+                "text": "sức sống ",
+                "is_key": true
+            },
+            {
+                "start_time": 880,
+                "end_time": 1320,
+                "text": "mỗi ngày, "
+            },
+            {
+                "start_time": 1320,
+                "end_time": 1760,
+                "text": "cố gắng ",
+                "is_key": true
+            },
+            {
+                "start_time": 1760,
+                "end_time": 2000,
+                "text": "nhé"
+            },
+            {
+                "start_time": 2000,
+                "end_time": 2000,
+                "text": "\n"
+            },
+            {
+                "start_time": 2000,
+                "end_time": 2440,
+                "text": "Tràn đầy "
+            },
+            {
+                "start_time": 2440,
+                "end_time": 2880,
+                "text": "sức sống ",
+                "is_key": true
+            },
+            {
+                "start_time": 2880,
+                "end_time": 3320,
+                "text": "mỗi ngày, "
+            },
+            {
+                "start_time": 3320,
+                "end_time": 3760,
+                "text": "cố gắng ",
+                "is_key": true
+            },
+            {
+                "start_time": 3760,
+                "end_time": 4000,
+                "text": "nhé"
+            },
+            {
+                "start_time": 4000,
+                "end_time": 4000,
+                "text": "\n"
+            },
+            {
+                "start_time": 4000,
+                "end_time": 4440,
+                "text": "Tràn đầy "
+            },
+            {
+                "start_time": 4440,
+                "end_time": 4880,
+                "text": "sức sống ",
+                "is_key": true
+            },
+            {
+                "start_time": 4880,
+                "end_time": 5320,
+                "text": "mỗi ngày, "
+            },
+            {
+                "start_time": 5320,
+                "end_time": 5760,
+                "text": "cố gắng ",
+                "is_key": true
+            },
+            {
+                "start_time": 5760,
+                "end_time": 6000,
+                "text": "nhé"
+            }
+        ]
+    }
+]

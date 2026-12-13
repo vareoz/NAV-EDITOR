@@ -1,0 +1,18 @@
+{
+  "name": "ccc_segment_js",
+  "version": "202611061435.901.f045cfda.js.feat",
+  "file_list": [
+    {
+      "path": "main.js",
+      "checksum": "2a3a23e5c4465fe1b23d8d49db54865bcfdf7aec425e77b91786e20962805fa2"
+    },
+    {
+      "path": "template\\template.js",
+      "checksum": "7189293205a8ca99df04258cef876185ded3c760dc364b7fccc8f62f6489a038"
+    },
+    {
+      "path": "version.json",
+      "checksum": "65c5b4de2f9cc1a4be3408a0c53e513e7f5a8deec09bba13eb50bfa0dff81871"
+    }
+  ]
+}

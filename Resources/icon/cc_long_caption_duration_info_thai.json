@@ -1,0 +1,100 @@
+[
+    {
+        "end_time": 6000,
+        "start_time": 0,
+        "text": "เติมพลังให้พร้อมวันนี้สู้สุดใจไปด้วยกัน\nเติมพลังให้พร้อมวันนี้สู้สุดใจไปด้วยกัน\nเติมพลังให้พร้อมวันนี้สู้สุดใจไปด้วยกัน",
+        "words": [
+            {
+                "start_time": 0,
+                "end_time": 400,
+                "text": "เติมพลัง",
+                "is_key": true
+            },
+            {
+                "start_time": 400,
+                "end_time": 800,
+                "text": "ให้พร้อม"
+            },
+            {
+                "start_time": 800,
+                "end_time": 1200,
+                "text": "วันนี้"
+            },
+            {
+                "start_time": 1200,
+                "end_time": 1600,
+                "text": "สู้สุดใจ",
+                "is_key": true
+            },
+            {
+                "start_time": 1600,
+                "end_time": 2000,
+                "text": "ไปด้วยกัน"
+            },
+            {
+                "start_time": 2000,
+                "end_time": 2000,
+                "text": "\n"
+            },
+            {
+                "start_time": 2000,
+                "end_time": 2400,
+                "text": "เติมพลัง",
+                "is_key": true
+            },
+            {
+                "start_time": 2400,
+                "end_time": 2800,
+                "text": "ให้พร้อม"
+            },
+            {
+                "start_time": 2800,
+                "end_time": 3200,
+                "text": "วันนี้"
+            },
+            {
+                "start_time": 3200,
+                "end_time": 3600,
+                "text": "สู้สุดใจ",
+                "is_key": true
+            },
+            {
+                "start_time": 3600,
+                "end_time": 4000,
+                "text": "ไปด้วยกัน"
+            },
+            {
+                "start_time": 4000,
+                "end_time": 4000,
+                "text": "\n"
+            },
+            {
+                "start_time": 4000,
+                "end_time": 4400,
+                "text": "เติมพลัง",
+                "is_key": true
+            },
+            {
+                "start_time": 4400,
+                "end_time": 4800,
+                "text": "ให้พร้อม"
+            },
+            {
+                "start_time": 4800,
+                "end_time": 5200,
+                "text": "วันนี้"
+            },
+            {
+                "start_time": 5200,
+                "end_time": 5600,
+                "text": "สู้สุดใจ",
+                "is_key": true
+            },
+            {
+                "start_time": 5600,
+                "end_time": 6000,
+                "text": "ไปด้วยกัน"
+            }
+        ]
+    }
+]

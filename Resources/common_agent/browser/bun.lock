@@ -1,0 +1,18 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 0,
+  "workspaces": {
+    "": {
+      "dependencies": {
+        "@playwright/cli": "0.1.19",
+      },
+    },
+  },
+  "packages": {
+    "@playwright/cli": ["@playwright/cli@0.1.19", "https://anoop.abc.oci.oraclecloud.com/artifactory/api/npm/npm-org-3p/@playwright/cli/-/cli-0.1.19.tgz", { "dependencies": { "playwright": "1.63.0-alpha-2026-08-31", "playwright-core": "1.63.0-alpha-2026-08-31" }, "bin": { "playwright-cli": "playwright-cli.js" } }, "sha512-eGXIsYa5D+dC6wHGf+9uEislhPGip1djK+yiNAD7BVsXN3WzzR1J4ClFAhYhyu7wSEFqhcPrqXAYeBJF1dKJ7A=="],
+
+    "playwright": ["playwright@1.63.0-alpha-2026-08-31", "https://anoop.abc.oci.oraclecloud.com/artifactory/api/npm/npm-org-3p/playwright/-/playwright-1.63.0-alpha-2026-08-31.tgz", { "dependencies": { "playwright-core": "1.63.0-alpha-2026-08-31" }, "bin": "cli.js" }, "sha512-3XAsuznfu8jBVJ4QxdGvBkt0+b8ZFwuwJYyOfiIw5ZjUOrNLNRhKxzLzLuydou3gJ9c6eMwVqgzdiOwhy54Kzw=="],
+
+    "playwright-core": ["playwright-core@1.63.0-alpha-2026-08-31", "https://anoop.abc.oci.oraclecloud.com/artifactory/api/npm/npm-org-3p/playwright-core/-/playwright-core-1.63.0-alpha-2026-08-31.tgz", { "bin": "cli.js" }, "sha512-1ek0Lyr12h6jcs/WTcNoVtzZkQp7D/90PsMuBW/Rm6h3AsWAbzpqj0geMv8+8Tzzr9CSUYvg9kznrVZINQMXXw=="],
+  }
+}

@@ -1,0 +1,11 @@
+{
+    "date": "2026-11-06 00:18:19 +0800",
+    "author": "xuweichao",
+    "source": "f/xuweichao/22.5.0/font_anim_dev_",
+    "branch": "release/22.6.0",
+    "commit": {
+        "id": "f045cfda96f7ba44adb6f3b8ee5cd2614c3f1fa9",
+        "message": "fix: update codes"
+    },
+    "buildingTime": "2026-11-06 06:49:55"
+}

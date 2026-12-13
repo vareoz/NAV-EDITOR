@@ -1,0 +1,77 @@
+[{
+    "end_time": 3000,
+    "start_time": 0,
+    "text": "الكلب الكسول فوق يقفز السريع البني الثعلب",
+    "tex1": "الثعلب البني السريع يقفز فوق الكلب الكسول.",
+    "words": [
+        {
+            "end_time": 430,
+            "start_time": 0,
+            "text": "الكلب",
+            "is_key": true
+        },
+        {
+            "end_time": 430,
+            "start_time": 430,
+            "text": " "
+        },
+        {
+            "end_time": 860,
+            "start_time": 430,
+            "text": "الكسول",
+            "is_key": true
+        },
+        {
+            "end_time": 860,
+            "start_time": 860,
+            "text": " "
+        },
+        {
+            "end_time": 1290,
+            "start_time": 860,
+            "text": "فوق"
+        },
+        {
+            "end_time": 1290,
+            "start_time": 1290,
+            "text": " "
+        },
+        {
+            "end_time": 1720,
+            "start_time": 1290,
+            "text": "يقفز",
+            "is_key": true
+        },
+        {
+            "end_time": 1720,
+            "start_time": 1720,
+            "text": " "
+        },
+        {
+            "end_time": 2150,
+            "start_time": 1720,
+            "text": "السريع"
+        },
+        {
+            "end_time": 2150,
+            "start_time": 2150,
+            "text": " "
+        },
+        {
+            "end_time": 2580,
+            "start_time": 2150,
+            "text": "البني",
+            "is_key": true
+        },
+        {
+            "end_time": 2580,
+            "start_time": 2580,
+            "text": " "
+        },
+        {
+            "end_time": 3000,
+            "start_time": 2580,
+            "text": "الثعلب"
+        }
+    ]
+}]

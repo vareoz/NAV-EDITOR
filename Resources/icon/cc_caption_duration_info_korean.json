@@ -1,0 +1,37 @@
+[
+    {
+        "end_time": 3000,
+        "start_time": 0,
+        "text": "오늘도 원기찬 상태로 함께 힘내봐요",
+        "words": [
+            {
+                "start_time": 0,
+                "end_time": 600,
+                "text": "오늘도 "
+            },
+            {
+                "start_time": 600,
+                "end_time": 1200,
+                "text": "원기찬 ",
+                "is_key": true
+            },
+            {
+                "start_time": 1200,
+                "end_time": 1800,
+                "text": "상태로 ",
+                "is_key": true
+            },
+            {
+                "start_time": 1800,
+                "end_time": 2200,
+                "text": "함께 "
+            },
+            {
+                "start_time": 2200,
+                "end_time": 3000,
+                "text": "힘내봐요",
+                "is_key": true
+            }
+        ]
+    }
+]

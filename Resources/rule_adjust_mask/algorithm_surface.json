@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "mode": 2,
+  "nodes": [
+    {
+      "name": "blit_0",
+      "type": "blit",
+      "config": {
+        "size": {
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "name": "surface_tracker_0",
+      "type": "surface_tracker"
+    }
+  ],
+  "links": [
+    {
+      "fromNode": "blit_0",
+      "fromIndex": 0,
+      "toNode": "surface_tracker_0",
+      "toIndex": 0
+    }
+  ]
+}

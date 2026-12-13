@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CommonAgent Demo</title>
+    <script>
+      performance.mark("agent-hub-html-start");
+      const preventHistoryMouseNavigation = (event) => {
+        if (event.button === 3 || event.button === 4) {
+          event.preventDefault();
+        }
+      };
+      for (const type of ["mousedown", "mouseup", "auxclick"]) {
+        window.addEventListener(type, preventHistoryMouseNavigation, { capture: true, passive: false });
+      }
+      const preventFileDropNavigation = (event) => {
+        const transfer = event.dataTransfer;
+        if (transfer && (
+          Array.from(transfer.types || []).includes("Files")
+          || Array.from(transfer.items || []).some((item) => item.kind === "file")
+          || transfer.files?.length > 0
+        )) {
+          event.preventDefault();
+        }
+      };
+      window.addEventListener("dragover", preventFileDropNavigation, true);
+      window.addEventListener("drop", preventFileDropNavigation, true);
+      const entryParams = new URLSearchParams(window.location.search);
+      if (entryParams.get("nativeShell") === "1") {
+        if (entryParams.get("customAgentModal")) {
+          document.documentElement.classList.add("agent-hub-modal-document");
+        } else {
+          document.documentElement.classList.add("agent-hub-native-document");
+        }
+      }
+    </script>
+    <style>
+      html.agent-hub-modal-document,
+      html.agent-hub-modal-document body,
+      html.agent-hub-modal-document #root,
+      html.agent-hub-native-document,
+      html.agent-hub-native-document body,
+      html.agent-hub-native-document #root {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        background: #1c1c1c;
+        color-scheme: dark;
+        font-synthesis: none;
+      }
+    </style>
+    <script type="module" crossorigin src="/commonagent/assets/main-Bdp4rgrP.js"></script>
+    <link rel="modulepreload" crossorigin href="/commonagent/assets/copy-diagnostics-CCeQKf1k.js">
+    <link rel="stylesheet" crossorigin href="/commonagent/assets/copy-diagnostics-DkHPqkPi.css">
+    <link rel="modulepreload" crossorigin href="/commonagent/assets/renderApp-CLrm54Wd.js">
+    <link rel="modulepreload" crossorigin href="/commonagent/assets/copy-diagnostics-CCeQKf1k.js">
+    <link rel="preload" as="style" crossorigin href="/commonagent/assets/copy-diagnostics-DkHPqkPi.css">
+    <link rel="modulepreload" crossorigin href="/commonagent/assets/CommonAgentI18nContext-D5TDUols.js">
+    <link rel="preload" as="style" crossorigin href="/commonagent/assets/CommonAgentI18nContext-C6x5FiAg.css">
+    <link rel="modulepreload" crossorigin href="/commonagent/assets/main-Bdp4rgrP.js">
+    <link rel="modulepreload" crossorigin href="/commonagent/assets/index-B_mp1j37.js">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

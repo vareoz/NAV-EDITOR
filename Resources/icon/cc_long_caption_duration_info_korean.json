@@ -1,0 +1,103 @@
+[
+    {
+        "end_time": 6000,
+        "start_time": 0,
+        "text": "오늘도 원기찬 상태로 함께 힘내봐요\n오늘도 원기찬 상태로 함께 힘내봐요\n오늘도 원기찬 상태로 함께 힘내봐요",
+        "words": [
+            {
+                "start_time": 0,
+                "end_time": 400,
+                "text": "오늘도 "
+            },
+            {
+                "start_time": 400,
+                "end_time": 800,
+                "text": "원기찬 ",
+                "is_key": true
+            },
+            {
+                "start_time": 800,
+                "end_time": 1200,
+                "text": "상태로 ",
+                "is_key": true
+            },
+            {
+                "start_time": 1200,
+                "end_time": 1466,
+                "text": "함께 "
+            },
+            {
+                "start_time": 1466,
+                "end_time": 2000,
+                "text": "힘내봐요",
+                "is_key": true
+            },
+            {
+                "start_time": 2000,
+                "end_time": 2000,
+                "text": "\n"
+            },
+            {
+                "start_time": 2000,
+                "end_time": 2400,
+                "text": "오늘도 "
+            },
+            {
+                "start_time": 2400,
+                "end_time": 2800,
+                "text": "원기찬 ",
+                "is_key": true
+            },
+            {
+                "start_time": 2800,
+                "end_time": 3200,
+                "text": "상태로 ",
+                "is_key": true
+            },
+            {
+                "start_time": 3200,
+                "end_time": 3466,
+                "text": "함께 "
+            },
+            {
+                "start_time": 3466,
+                "end_time": 4000,
+                "text": "힘내봐요",
+                "is_key": true
+            },
+            {
+                "start_time": 4000,
+                "end_time": 4000,
+                "text": "\n"
+            },
+            {
+                "start_time": 4000,
+                "end_time": 4400,
+                "text": "오늘도 "
+            },
+            {
+                "start_time": 4400,
+                "end_time": 4800,
+                "text": "원기찬 ",
+                "is_key": true
+            },
+            {
+                "start_time": 4800,
+                "end_time": 5200,
+                "text": "상태로 ",
+                "is_key": true
+            },
+            {
+                "start_time": 5200,
+                "end_time": 5466,
+                "text": "함께 "
+            },
+            {
+                "start_time": 5466,
+                "end_time": 6000,
+                "text": "힘내봐요",
+                "is_key": true
+            }
+        ]
+    }
+]

@@ -1,0 +1,286 @@
+[
+    {
+        "end_time": 9000,
+        "start_time": 0,
+        "text": "La rapida volpe bruna salta sopra il cane pigro\nLa rapida volpe bruna salta sopra il cane pigro\nLa rapida volpe bruna salta sopra il cane pigro",
+        "words": [
+            {
+                "end_time": 300,
+                "start_time": 0,
+                "text": "La"
+            },
+            {
+                "end_time": 300,
+                "start_time": 300,
+                "text": " "
+            },
+            {
+                "end_time": 600,
+                "start_time": 300,
+                "text": "rapida"
+            },
+            {
+                "end_time": 600,
+                "start_time": 600,
+                "text": " "
+            },
+            {
+                "end_time": 900,
+                "start_time": 600,
+                "text": "volpe"
+            },
+            {
+                "end_time": 900,
+                "start_time": 900,
+                "text": " "
+            },
+            {
+                "end_time": 1200,
+                "start_time": 900,
+                "text": "bruna",
+                "is_key": true
+            },
+            {
+                "end_time": 1200,
+                "start_time": 1200,
+                "text": " "
+            },
+            {
+                "end_time": 1500,
+                "start_time": 1200,
+                "text": "salta",
+                "is_key": true
+            },
+            {
+                "end_time": 1500,
+                "start_time": 1500,
+                "text": " "
+            },
+            {
+                "end_time": 1800,
+                "start_time": 1500,
+                "text": "sopra"
+            },
+            {
+                "end_time": 1800,
+                "start_time": 1800,
+                "text": " "
+            },
+            {
+                "end_time": 2100,
+                "start_time": 1800,
+                "text": "il"
+            },
+            {
+                "end_time": 2100,
+                "start_time": 2100,
+                "text": " "
+            },
+            {
+                "end_time": 2400,
+                "start_time": 2100,
+                "text": "cane",
+                "is_key": true
+            },
+            {
+                "end_time": 2400,
+                "start_time": 2400,
+                "text": " "
+            },
+            {
+                "end_time": 3000,
+                "start_time": 2400,
+                "text": "pigro",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 3000,
+                "end_time": 3000
+            },
+            {
+                "end_time": 3300,
+                "start_time": 3000,
+                "text": "La"
+            },
+            {
+                "end_time": 3300,
+                "start_time": 3300,
+                "text": " "
+            },
+            {
+                "end_time": 3600,
+                "start_time": 3300,
+                "text": "rapida"
+            },
+            {
+                "end_time": 3600,
+                "start_time": 3600,
+                "text": " "
+            },
+            {
+                "end_time": 3900,
+                "start_time": 3600,
+                "text": "volpe"
+            },
+            {
+                "end_time": 3900,
+                "start_time": 3900,
+                "text": " "
+            },
+            {
+                "end_time": 4200,
+                "start_time": 3900,
+                "text": "bruna",
+                "is_key": true
+            },
+            {
+                "end_time": 4200,
+                "start_time": 4200,
+                "text": " "
+            },
+            {
+                "end_time": 4500,
+                "start_time": 4200,
+                "text": "salta",
+                "is_key": true
+            },
+            {
+                "end_time": 4500,
+                "start_time": 4500,
+                "text": " "
+            },
+            {
+                "end_time": 4800,
+                "start_time": 4500,
+                "text": "sopra"
+            },
+            {
+                "end_time": 4800,
+                "start_time": 4800,
+                "text": " "
+            },
+            {
+                "end_time": 5100,
+                "start_time": 4800,
+                "text": "il"
+            },
+            {
+                "end_time": 5100,
+                "start_time": 5100,
+                "text": " "
+            },
+            {
+                "end_time": 5400,
+                "start_time": 5100,
+                "text": "cane",
+                "is_key": true
+            },
+            {
+                "end_time": 5400,
+                "start_time": 5400,
+                "text": " "
+            },
+            {
+                "end_time": 6000,
+                "start_time": 5400,
+                "text": "pigro",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 6000,
+                "end_time": 6000
+            },
+            {
+                "end_time": 6300,
+                "start_time": 6000,
+                "text": "La"
+            },
+            {
+                "end_time": 6300,
+                "start_time": 6300,
+                "text": " "
+            },
+            {
+                "end_time": 6600,
+                "start_time": 6300,
+                "text": "rapida"
+            },
+            {
+                "end_time": 6600,
+                "start_time": 6600,
+                "text": " "
+            },
+            {
+                "end_time": 6900,
+                "start_time": 6600,
+                "text": "volpe"
+            },
+            {
+                "end_time": 6900,
+                "start_time": 6900,
+                "text": " "
+            },
+            {
+                "end_time": 7200,
+                "start_time": 6900,
+                "text": "bruna",
+                "is_key": true
+            },
+            {
+                "end_time": 7200,
+                "start_time": 7200,
+                "text": " "
+            },
+            {
+                "end_time": 7500,
+                "start_time": 7200,
+                "text": "salta",
+                "is_key": true
+            },
+            {
+                "end_time": 7500,
+                "start_time": 7500,
+                "text": " "
+            },
+            {
+                "end_time": 7800,
+                "start_time": 7500,
+                "text": "sopra"
+            },
+            {
+                "end_time": 7800,
+                "start_time": 7800,
+                "text": " "
+            },
+            {
+                "end_time": 8100,
+                "start_time": 7800,
+                "text": "il"
+            },
+            {
+                "end_time": 8100,
+                "start_time": 8100,
+                "text": " "
+            },
+            {
+                "end_time": 8400,
+                "start_time": 8100,
+                "text": "cane",
+                "is_key": true
+            },
+            {
+                "end_time": 8400,
+                "start_time": 8400,
+                "text": " "
+            },
+            {
+                "end_time": 9000,
+                "start_time": 8400,
+                "text": "pigro",
+                "is_key": true
+            }
+        ]
+    }
+]

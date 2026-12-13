@@ -1,0 +1,86 @@
+[{
+    "end_time": 3000,
+    "start_time": 0,
+    "text": "A rápida raposa marrom pula o cão lerdo",
+    "words": [
+        {
+            "end_time": 300,
+            "start_time": 0,
+            "text": "A"
+        },
+        {
+            "end_time": 300,
+            "start_time": 300,
+            "text": " "
+        },
+        {
+            "end_time": 600,
+            "start_time": 300,
+            "text": "rápida"
+        },
+        {
+            "end_time": 600,
+            "start_time": 600,
+            "text": " "
+        },
+        {
+            "end_time": 1000,
+            "start_time": 600,
+            "text": "raposa"
+        },
+        {
+            "end_time": 1000,
+            "start_time": 1000,
+            "text": " "
+        },
+        {
+            "end_time": 1400,
+            "start_time": 1000,
+            "text": "marrom",
+            "is_key": true
+        },
+        {
+            "end_time": 1400,
+            "start_time": 1400,
+            "text": " "
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1400,
+            "text": "pula",
+            "is_key": true
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1800,
+            "text": " "
+        },
+        {
+            "end_time": 2200,
+            "start_time": 1800,
+            "text": "o"
+        },
+        {
+            "end_time": 2200,
+            "start_time": 2200,
+            "text": " "
+        },
+        {
+            "end_time": 2600,
+            "start_time": 2200,
+            "text": "cão",
+            "is_key": true
+        },
+        {
+            "end_time": 2600,
+            "start_time": 2600,
+            "text": " "
+        },
+        {
+            "end_time": 3000,
+            "start_time": 2600,
+            "text": "lerdo",
+            "is_key": true
+        }
+    ]
+}]

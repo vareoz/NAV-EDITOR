@@ -1,0 +1,106 @@
+[{
+    "end_time": 3000,
+    "start_time": 0,
+    "text": "Le renard brun vif saute et survole le chien paisible",
+    "words": [
+        {
+            "end_time": 300,
+            "start_time": 0,
+            "text": "Le"
+        },
+        {
+            "end_time": 300,
+            "start_time": 300,
+            "text": " "
+        },
+        {
+            "end_time": 600,
+            "start_time": 300,
+            "text": "renard"
+        },
+        {
+            "end_time": 600,
+            "start_time": 600,
+            "text": " "
+        },
+        {
+            "end_time": 900,
+            "start_time": 600,
+            "text": "brun",
+            "is_key": true
+        },
+        {
+            "end_time": 900,
+            "start_time": 900,
+            "text": " "
+        },
+        {
+            "end_time": 1200,
+            "start_time": 900,
+            "text": "vif"
+        },
+        {
+            "end_time": 1200,
+            "start_time": 1200,
+            "text": " "
+        },
+        {
+            "end_time": 1500,
+            "start_time": 1200,
+            "text": "saute",
+            "is_key": true
+        },
+        {
+            "end_time": 1500,
+            "start_time": 1500,
+            "text": " "
+        },
+        {
+            "end_time": 1600,
+            "start_time": 1500,
+            "text": "et"
+        },
+        {
+            "end_time": 1600,
+            "start_time": 1600,
+            "text": " "
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1600,
+            "text": "survole"
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1800,
+            "text": " "
+        },
+        {
+            "end_time": 2100,
+            "start_time": 1800,
+            "text": "le"
+        },
+        {
+            "end_time": 2100,
+            "start_time": 2100,
+            "text": " "
+        },
+        {
+            "end_time": 2400,
+            "start_time": 2100,
+            "text": "chien",
+            "is_key": true
+        },
+        {
+            "end_time": 2400,
+            "start_time": 2400,
+            "text": " "
+        },
+        {
+            "end_time": 3000,
+            "start_time": 2400,
+            "text": "paisible",
+            "is_key": true
+        }
+    ]
+}]

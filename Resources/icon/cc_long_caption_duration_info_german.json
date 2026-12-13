@@ -1,0 +1,226 @@
+[
+    {
+        "end_time": 7200,
+        "start_time": 0,
+        "text": "Schneller brauner Fuchs springt über faulen Hund\nSchneller brauner Fuchs springt über faulen Hund\nSchneller brauner Fuchs springt über faulen Hund",
+        "words": [
+            {
+                "end_time": 300,
+                "start_time": 0,
+                "text": "Schneller"
+            },
+            {
+                "end_time": 300,
+                "start_time": 300,
+                "text": " "
+            },
+            {
+                "end_time": 600,
+                "start_time": 300,
+                "text": "brauner",
+                "is_key": true
+            },
+            {
+                "end_time": 600,
+                "start_time": 600,
+                "text": " "
+            },
+            {
+                "end_time": 900,
+                "start_time": 600,
+                "text": "Fuchs"
+            },
+            {
+                "end_time": 900,
+                "start_time": 900,
+                "text": " "
+            },
+            {
+                "end_time": 1200,
+                "start_time": 900,
+                "text": "springt",
+                "is_key": true
+            },
+            {
+                "end_time": 1200,
+                "start_time": 1200,
+                "text": " "
+            },
+            {
+                "end_time": 1500,
+                "start_time": 1200,
+                "text": "über"
+            },
+            {
+                "end_time": 1500,
+                "start_time": 1500,
+                "text": " "
+            },
+            {
+                "end_time": 1800,
+                "start_time": 1500,
+                "text": "faulen",
+                "is_key": true
+            },
+            {
+                "end_time": 1800,
+                "start_time": 1800,
+                "text": " "
+            },
+            {
+                "end_time": 2400,
+                "start_time": 1800,
+                "text": "Hund",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 2400,
+                "end_time": 2400
+            },
+            {
+                "end_time": 2700,
+                "start_time": 2400,
+                "text": "Schneller"
+            },
+            {
+                "end_time": 2700,
+                "start_time": 2700,
+                "text": " "
+            },
+            {
+                "end_time": 3000,
+                "start_time": 2700,
+                "text": "brauner",
+                "is_key": true
+            },
+            {
+                "end_time": 3000,
+                "start_time": 3000,
+                "text": " "
+            },
+            {
+                "end_time": 3300,
+                "start_time": 3000,
+                "text": "Fuchs"
+            },
+            {
+                "end_time": 3300,
+                "start_time": 3300,
+                "text": " "
+            },
+            {
+                "end_time": 3600,
+                "start_time": 3300,
+                "text": "springt",
+                "is_key": true
+            },
+            {
+                "end_time": 3600,
+                "start_time": 3600,
+                "text": " "
+            },
+            {
+                "end_time": 3900,
+                "start_time": 3600,
+                "text": "über"
+            },
+            {
+                "end_time": 3900,
+                "start_time": 3900,
+                "text": " "
+            },
+            {
+                "end_time": 4200,
+                "start_time": 3900,
+                "text": "faulen",
+                "is_key": true
+            },
+            {
+                "end_time": 4200,
+                "start_time": 4200,
+                "text": " "
+            },
+            {
+                "end_time": 4800,
+                "start_time": 4200,
+                "text": "Hund",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 4800,
+                "end_time": 4800
+            },
+            {
+                "end_time": 5100,
+                "start_time": 4800,
+                "text": "Schneller"
+            },
+            {
+                "end_time": 5100,
+                "start_time": 5100,
+                "text": " "
+            },
+            {
+                "end_time": 5400,
+                "start_time": 5100,
+                "text": "brauner",
+                "is_key": true
+            },
+            {
+                "end_time": 5400,
+                "start_time": 5400,
+                "text": " "
+            },
+            {
+                "end_time": 5700,
+                "start_time": 5400,
+                "text": "Fuchs"
+            },
+            {
+                "end_time": 5700,
+                "start_time": 5700,
+                "text": " "
+            },
+            {
+                "end_time": 6000,
+                "start_time": 5700,
+                "text": "springt",
+                "is_key": true
+            },
+            {
+                "end_time": 6000,
+                "start_time": 6000,
+                "text": " "
+            },
+            {
+                "end_time": 6300,
+                "start_time": 6000,
+                "text": "über"
+            },
+            {
+                "end_time": 6300,
+                "start_time": 6300,
+                "text": " "
+            },
+            {
+                "end_time": 6600,
+                "start_time": 6300,
+                "text": "faulen",
+                "is_key": true
+            },
+            {
+                "end_time": 6600,
+                "start_time": 6600,
+                "text": " "
+            },
+            {
+                "end_time": 7200,
+                "start_time": 6600,
+                "text": "Hund",
+                "is_key": true
+            }
+        ]
+    }
+]

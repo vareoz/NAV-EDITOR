@@ -1,0 +1,96 @@
+[{
+    "end_time": 3000,
+    "start_time": 0,
+    "text": "The quick brown fox jumps over the lazy dog",
+    "words": [
+        {
+            "end_time": 300,
+            "start_time": 0,
+            "text": "The"
+        },
+        {
+            "end_time": 300,
+            "start_time": 300,
+            "text": " "
+        },
+        {
+            "end_time": 600,
+            "start_time": 300,
+            "text": "quick"
+        },
+        {
+            "end_time": 600,
+            "start_time": 600,
+            "text": " "
+        },
+        {
+            "end_time": 900,
+            "start_time": 600,
+            "text": "brown",
+            "is_key": true
+        },
+        {
+            "end_time": 900,
+            "start_time": 900,
+            "text": " "
+        },
+        {
+            "end_time": 1200,
+            "start_time": 900,
+            "text": "fox"
+        },
+        {
+            "end_time": 1200,
+            "start_time": 1200,
+            "text": " "
+        },
+        {
+            "end_time": 1500,
+            "start_time": 1200,
+            "text": "jumps",
+            "is_key": true
+        },
+        {
+            "end_time": 1500,
+            "start_time": 1500,
+            "text": " "
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1500,
+            "text": "over"
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1800,
+            "text": " "
+        },
+        {
+            "end_time": 2100,
+            "start_time": 1800,
+            "text": "the"
+        },
+        {
+            "end_time": 2100,
+            "start_time": 2100,
+            "text": " "
+        },
+        {
+            "end_time": 2400,
+            "start_time": 2100,
+            "text": "lazy",
+            "is_key": true
+        },
+        {
+            "end_time": 2400,
+            "start_time": 2400,
+            "text": " "
+        },
+        {
+            "end_time": 3000,
+            "start_time": 2400,
+            "text": "dog",
+            "is_key": true
+        }
+    ]
+}]

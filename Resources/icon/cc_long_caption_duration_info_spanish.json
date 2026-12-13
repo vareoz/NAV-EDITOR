@@ -1,0 +1,286 @@
+[
+    {
+        "end_time": 9000,
+        "start_time": 0,
+        "text": "El veloz zorro marrón salta sobre el vago perro\nEl veloz zorro marrón salta sobre el vago perro\nEl veloz zorro marrón salta sobre el vago perro",
+        "words": [
+            {
+                "end_time": 300,
+                "start_time": 0,
+                "text": "El"
+            },
+            {
+                "end_time": 300,
+                "start_time": 300,
+                "text": " "
+            },
+            {
+                "end_time": 600,
+                "start_time": 300,
+                "text": "veloz"
+            },
+            {
+                "end_time": 600,
+                "start_time": 600,
+                "text": " "
+            },
+            {
+                "end_time": 900,
+                "start_time": 600,
+                "text": "zorro"
+            },
+            {
+                "end_time": 900,
+                "start_time": 900,
+                "text": " "
+            },
+            {
+                "end_time": 1200,
+                "start_time": 900,
+                "text": "marrón",
+                "is_key": true
+            },
+            {
+                "end_time": 1200,
+                "start_time": 1200,
+                "text": " "
+            },
+            {
+                "end_time": 1500,
+                "start_time": 1200,
+                "text": "salta",
+                "is_key": true
+            },
+            {
+                "end_time": 1500,
+                "start_time": 1500,
+                "text": " "
+            },
+            {
+                "end_time": 1800,
+                "start_time": 1500,
+                "text": "sobre"
+            },
+            {
+                "end_time": 1800,
+                "start_time": 1800,
+                "text": " "
+            },
+            {
+                "end_time": 2100,
+                "start_time": 1800,
+                "text": "el"
+            },
+            {
+                "end_time": 2100,
+                "start_time": 2100,
+                "text": " "
+            },
+            {
+                "end_time": 2400,
+                "start_time": 2100,
+                "text": "vago",
+                "is_key": true
+            },
+            {
+                "end_time": 2400,
+                "start_time": 2400,
+                "text": " "
+            },
+            {
+                "end_time": 3000,
+                "start_time": 2400,
+                "text": "perro",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 3000,
+                "end_time": 3000
+            },
+            {
+                "end_time": 3300,
+                "start_time": 3000,
+                "text": "El"
+            },
+            {
+                "end_time": 3300,
+                "start_time": 3300,
+                "text": " "
+            },
+            {
+                "end_time": 3600,
+                "start_time": 3300,
+                "text": "veloz"
+            },
+            {
+                "end_time": 3600,
+                "start_time": 3600,
+                "text": " "
+            },
+            {
+                "end_time": 3900,
+                "start_time": 3600,
+                "text": "zorro"
+            },
+            {
+                "end_time": 3900,
+                "start_time": 3900,
+                "text": " "
+            },
+            {
+                "end_time": 4200,
+                "start_time": 3900,
+                "text": "marrón",
+                "is_key": true
+            },
+            {
+                "end_time": 4200,
+                "start_time": 4200,
+                "text": " "
+            },
+            {
+                "end_time": 4500,
+                "start_time": 4200,
+                "text": "salta",
+                "is_key": true
+            },
+            {
+                "end_time": 4500,
+                "start_time": 4500,
+                "text": " "
+            },
+            {
+                "end_time": 4800,
+                "start_time": 4500,
+                "text": "sobre"
+            },
+            {
+                "end_time": 4800,
+                "start_time": 4800,
+                "text": " "
+            },
+            {
+                "end_time": 5100,
+                "start_time": 4800,
+                "text": "el"
+            },
+            {
+                "end_time": 5100,
+                "start_time": 5100,
+                "text": " "
+            },
+            {
+                "end_time": 5400,
+                "start_time": 5100,
+                "text": "vago",
+                "is_key": true
+            },
+            {
+                "end_time": 5400,
+                "start_time": 5400,
+                "text": " "
+            },
+            {
+                "end_time": 6000,
+                "start_time": 5400,
+                "text": "perro",
+                "is_key": true
+            },
+            {
+                "text": "\n",
+                "start_time": 6000,
+                "end_time": 6000
+            },
+            {
+                "end_time": 6300,
+                "start_time": 6000,
+                "text": "El"
+            },
+            {
+                "end_time": 6300,
+                "start_time": 6300,
+                "text": " "
+            },
+            {
+                "end_time": 6600,
+                "start_time": 6300,
+                "text": "veloz"
+            },
+            {
+                "end_time": 6600,
+                "start_time": 6600,
+                "text": " "
+            },
+            {
+                "end_time": 6900,
+                "start_time": 6600,
+                "text": "zorro"
+            },
+            {
+                "end_time": 6900,
+                "start_time": 6900,
+                "text": " "
+            },
+            {
+                "end_time": 7200,
+                "start_time": 6900,
+                "text": "marrón",
+                "is_key": true
+            },
+            {
+                "end_time": 7200,
+                "start_time": 7200,
+                "text": " "
+            },
+            {
+                "end_time": 7500,
+                "start_time": 7200,
+                "text": "salta",
+                "is_key": true
+            },
+            {
+                "end_time": 7500,
+                "start_time": 7500,
+                "text": " "
+            },
+            {
+                "end_time": 7800,
+                "start_time": 7500,
+                "text": "sobre"
+            },
+            {
+                "end_time": 7800,
+                "start_time": 7800,
+                "text": " "
+            },
+            {
+                "end_time": 8100,
+                "start_time": 7800,
+                "text": "el"
+            },
+            {
+                "end_time": 8100,
+                "start_time": 8100,
+                "text": " "
+            },
+            {
+                "end_time": 8400,
+                "start_time": 8100,
+                "text": "vago",
+                "is_key": true
+            },
+            {
+                "end_time": 8400,
+                "start_time": 8400,
+                "text": " "
+            },
+            {
+                "end_time": 9000,
+                "start_time": 8400,
+                "text": "perro",
+                "is_key": true
+            }
+        ]
+    }
+]

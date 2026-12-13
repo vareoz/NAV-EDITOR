@@ -1,0 +1,76 @@
+[{
+    "end_time": 2400,
+    "start_time": 0,
+    "text": "Schneller brauner Fuchs springt über faulen Hund",
+    "words": [
+        {
+            "end_time": 300,
+            "start_time": 0,
+            "text": "Schneller"
+        },
+        {
+            "end_time": 300,
+            "start_time": 300,
+            "text": " "
+        },
+        {
+            "end_time": 600,
+            "start_time": 300,
+            "text": "brauner",
+            "is_key": true
+        },
+        {
+            "end_time": 600,
+            "start_time": 600,
+            "text": " "
+        },
+        {
+            "end_time": 900,
+            "start_time": 600,
+            "text": "Fuchs"
+        },
+        {
+            "end_time": 900,
+            "start_time": 900,
+            "text": " "
+        },
+        {
+            "end_time": 1200,
+            "start_time": 900,
+            "text": "springt",
+            "is_key": true
+        },
+        {
+            "end_time": 1200,
+            "start_time": 1200,
+            "text": " "
+        },
+        {
+            "end_time": 1500,
+            "start_time": 1200,
+            "text": "über"
+        },
+        {
+            "end_time": 1500,
+            "start_time": 1500,
+            "text": " "
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1500,
+            "text": "faulen",
+            "is_key": true
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1800,
+            "text": " "
+        },
+        {
+            "end_time": 2400,
+            "start_time": 1800,
+            "text": "Hund",
+            "is_key": true
+        }
+    ]
+}]

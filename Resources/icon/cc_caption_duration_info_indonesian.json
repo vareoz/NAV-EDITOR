@@ -1,0 +1,96 @@
+[{
+    "end_time": 3000,
+    "start_time": 0,
+    "text": "Rubah coklat yang cepat loncat di atas anjing malas",
+    "words": [
+        {
+            "end_time": 333,
+            "start_time": 0,
+            "text": "Rubah"
+        },
+        {
+            "end_time": 333,
+            "start_time": 333,
+            "text": " "
+        },
+        {
+            "end_time": 666,
+            "start_time": 333,
+            "text": "coklat",
+            "is_key": true
+        },
+        {
+            "end_time": 666,
+            "start_time": 666,
+            "text": " "
+        },
+        {
+            "end_time": 999,
+            "start_time": 666,
+            "text": "yang"
+        },
+        {
+            "end_time": 999,
+            "start_time": 999,
+            "text": " "
+        },
+        {
+            "end_time": 1332,
+            "start_time": 999,
+            "text": "cepat"
+        },
+        {
+            "end_time": 1332,
+            "start_time": 1332,
+            "text": " "
+        },
+        {
+            "end_time": 1665,
+            "start_time": 1332,
+            "text": "loncat",
+            "is_key": true
+        },
+        {
+            "end_time": 1665,
+            "start_time": 1665,
+            "text": " "
+        },
+        {
+            "end_time": 1998,
+            "start_time": 1665,
+            "text": "di"
+        },
+        {
+            "end_time": 1998,
+            "start_time": 1998,
+            "text": " "
+        },
+        {
+            "end_time": 2331,
+            "start_time": 1998,
+            "text": "atas"
+        },
+        {
+            "end_time": 2331,
+            "start_time": 2331,
+            "text": " "
+        },
+        {
+            "end_time": 2664,
+            "start_time": 2331,
+            "text": "anjing",
+            "is_key": true
+        },
+        {
+            "end_time": 2664,
+            "start_time": 2664,
+            "text": " "
+        },
+        {
+            "end_time": 3000,
+            "start_time": 2664,
+            "text": "malas",
+            "is_key": true
+        }
+    ]
+}]

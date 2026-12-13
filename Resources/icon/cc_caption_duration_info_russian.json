@@ -1,0 +1,72 @@
+[{
+    "end_time": 3000,
+    "start_time": 0,
+    "text": "Быстрая бурая лиса перепрыгивает через ленивую собаку",
+    "words": [
+        {
+            "end_time": 430,
+            "start_time": 0,
+            "text": "Быстрая"
+        },
+        {
+            "end_time": 430,
+            "start_time": 430,
+            "text": " "
+        },
+        {
+            "end_time": 860,
+            "start_time": 430,
+            "text": "бурая"
+        },
+        {
+            "end_time": 860,
+            "start_time": 860,
+            "text": " "
+        },
+        {
+            "end_time": 1290,
+            "start_time": 860,
+            "text": "лиса"
+        },
+        {
+            "end_time": 1290,
+            "start_time": 1290,
+            "text": " "
+        },
+        {
+            "end_time": 1720,
+            "start_time": 1290,
+            "text": "перепрыгивает"
+        },
+        {
+            "end_time": 1720,
+            "start_time": 1720,
+            "text": " "
+        },
+        {
+            "end_time": 2150,
+            "start_time": 1720,
+            "text": "через"
+        },
+        {
+            "end_time": 2150,
+            "start_time": 2150,
+            "text": " "
+        },
+        {
+            "end_time": 2580,
+            "start_time": 2150,
+            "text": "ленивую"
+        },
+        {
+            "end_time": 2580,
+            "start_time": 2580,
+            "text": " "
+        },
+        {
+            "end_time": 3000,
+            "start_time": 2580,
+            "text": "собаку"
+        }
+    ]
+}]

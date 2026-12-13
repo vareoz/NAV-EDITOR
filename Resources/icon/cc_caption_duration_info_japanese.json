@@ -1,0 +1,31 @@
+[
+    {
+        "end_time": 3000,
+        "start_time": 0,
+        "text": "今日も元気に、共に頑張りましょう",
+        "words": [
+            {
+                "start_time": 0,
+                "end_time": 561,
+                "text": "今日も"
+            },
+            {
+                "start_time": 561,
+                "end_time": 1309,
+                "text": "元気に、",
+                "is_key": true
+            },
+            {
+                "start_time": 1309,
+                "end_time": 1683,
+                "text": "共に"
+            },
+            {
+                "start_time": 1683,
+                "end_time": 3000,
+                "text": "頑張りましょう",
+                "is_key": true
+            }
+        ]
+    }
+]

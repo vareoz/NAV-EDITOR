@@ -1,0 +1,96 @@
+[{
+    "end_time": 3000,
+    "start_time": 0,
+    "text": "La rapida volpe bruna salta sopra il cane pigro",
+    "words": [
+        {
+            "end_time": 300,
+            "start_time": 0,
+            "text": "La"
+        },
+        {
+            "end_time": 300,
+            "start_time": 300,
+            "text": " "
+        },
+        {
+            "end_time": 600,
+            "start_time": 300,
+            "text": "rapida"
+        },
+        {
+            "end_time": 600,
+            "start_time": 600,
+            "text": " "
+        },
+        {
+            "end_time": 900,
+            "start_time": 600,
+            "text": "volpe"
+        },
+        {
+            "end_time": 900,
+            "start_time": 900,
+            "text": " "
+        },
+        {
+            "end_time": 1200,
+            "start_time": 900,
+            "text": "bruna",
+            "is_key": true
+        },
+        {
+            "end_time": 1200,
+            "start_time": 1200,
+            "text": " "
+        },
+        {
+            "end_time": 1500,
+            "start_time": 1200,
+            "text": "salta",
+            "is_key": true
+        },
+        {
+            "end_time": 1500,
+            "start_time": 1500,
+            "text": " "
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1500,
+            "text": "sopra"
+        },
+        {
+            "end_time": 1800,
+            "start_time": 1800,
+            "text": " "
+        },
+        {
+            "end_time": 2100,
+            "start_time": 1800,
+            "text": "il"
+        },
+        {
+            "end_time": 2100,
+            "start_time": 2100,
+            "text": " "
+        },
+        {
+            "end_time": 2400,
+            "start_time": 2100,
+            "text": "cane",
+            "is_key": true
+        },
+        {
+            "end_time": 2400,
+            "start_time": 2400,
+            "text": " "
+        },
+        {
+            "end_time": 3000,
+            "start_time": 2400,
+            "text": "pigro",
+            "is_key": true
+        }
+    ]
+}]

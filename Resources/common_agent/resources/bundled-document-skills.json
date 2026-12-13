@@ -1,0 +1,30 @@
+{
+  "schema": "common-agent.bundled-document-skills.v1",
+  "skills": [
+    {
+      "skillId": "7680538585359060231",
+      "directory": "PDF",
+      "md5": "dd9935e6f7302b1e830396b7fe3b34ea"
+    },
+    {
+      "skillId": "7680542738550590738",
+      "directory": "docx",
+      "md5": "15f93740cfa57e83b063fe57c10fb7bb"
+    },
+    {
+      "skillId": "7680534308439854337",
+      "directory": "xlsx",
+      "md5": "4d710f29a48c0cecb069931580eccb65"
+    },
+    {
+      "skillId": "7680544103599328528",
+      "directory": "pptx",
+      "md5": "ec30d52cca980fbf7a82c7850ee5fcec"
+    },
+    {
+      "skillId": "7677913560445504769",
+      "directory": "capcut-pc-rough-cut",
+      "md5": "578a05d26850d598010c523aae552aa2"
+    }
+  ]
+}

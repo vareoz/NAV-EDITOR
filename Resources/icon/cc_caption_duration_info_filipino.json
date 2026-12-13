@@ -1,0 +1,117 @@
+[{
+    "end_time": 3000,
+    "start_time": 0,
+    "text": "Tumalon ang mabilis na brown na soro sa tamad na aso",
+    "words": [
+        {
+            "end_time": 272,
+            "start_time": 0,
+            "text": "Tumalon",
+            "is_key": true
+        },
+        {
+            "end_time": 272,
+            "start_time": 272,
+            "text": " "
+        },
+        {
+            "end_time": 544,
+            "start_time": 272,
+            "text": "ang"
+        },
+        {
+            "end_time": 544,
+            "start_time": 544,
+            "text": " "
+        },
+        {
+            "end_time": 816,
+            "start_time": 544,
+            "text": "mabilis"
+        },
+        {
+            "end_time": 816,
+            "start_time": 816,
+            "text": " "
+        },
+        {
+            "end_time": 1088,
+            "start_time": 816,
+            "text": "na"
+        },
+        {
+            "end_time": 1088,
+            "start_time": 1088,
+            "text": " "
+        },
+        {
+            "end_time": 1360,
+            "start_time": 1088,
+            "text": "brown",
+            "is_key": true
+        },
+        {
+            "end_time": 1360,
+            "start_time": 1360,
+            "text": " "
+        },
+        {
+            "end_time": 1632,
+            "start_time": 1360,
+            "text": "na"
+        },
+        {
+            "end_time": 1632,
+            "start_time": 1632,
+            "text": " "
+        },
+        {
+            "end_time": 1904,
+            "start_time": 1632,
+            "text": "soro"
+        },
+        {
+            "end_time": 1904,
+            "start_time": 1904,
+            "text": " "
+        },
+        {
+            "end_time": 2176,
+            "start_time": 1904,
+            "text": "sa"
+        },
+        {
+            "end_time": 2176,
+            "start_time": 2176,
+            "text": " "
+        },
+        {
+            "end_time": 2448,
+            "start_time": 2176,
+            "text": "tamad",
+            "is_key": true
+        },
+        {
+            "end_time": 2448,
+            "start_time": 2448,
+            "text": " "
+        },
+        {
+            "end_time": 2720,
+            "start_time": 2448,
+            "text": "na",
+            "is_key": true
+        },
+        {
+            "end_time": 2720,
+            "start_time": 2720,
+            "text": " "
+        },
+        {
+            "end_time": 3000,
+            "start_time": 2720,
+            "text": "aso",
+            "is_key": true
+        }
+    ]
+}]

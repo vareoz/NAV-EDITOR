@@ -1,0 +1,41 @@
+[
+    {
+        "end_time": 3000,
+        "start_time": 0,
+        "text": "今天也要元气满满，一起加油吧",
+        "words": [
+            {
+                "start_time": 0,
+                "end_time": 428,
+                "text": "今天"
+            },
+            {
+                "start_time": 428,
+                "end_time": 856,
+                "text": "也要"
+            },
+            {
+                "start_time": 856,
+                "end_time": 1926,
+                "text": "元气满满，",
+                "is_key": true
+            },
+            {
+                "start_time": 1926,
+                "end_time": 2354,
+                "text": "一起"
+            },
+            {
+                "start_time": 2354,
+                "end_time": 2782,
+                "text": "加油",
+                "is_key": true
+            },
+            {
+                "start_time": 2782,
+                "end_time": 3000,
+                "text": "吧"
+            }
+        ]
+    }
+]

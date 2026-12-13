@@ -1,0 +1,36 @@
+[
+    {
+        "end_time": 3000,
+        "start_time": 0,
+        "text": "เติมพลังให้พร้อมวันนี้สู้สุดใจไปด้วยกัน",
+        "words": [
+            {
+                "start_time": 0,
+                "end_time": 600,
+                "text": "เติมพลัง",
+                "is_key": true
+            },
+            {
+                "start_time": 600,
+                "end_time": 1200,
+                "text": "ให้พร้อม"
+            },
+            {
+                "start_time": 1200,
+                "end_time": 1800,
+                "text": "วันนี้"
+            },
+            {
+                "start_time": 1800,
+                "end_time": 2400,
+                "text": "สู้สุดใจ",
+                "is_key": true
+            },
+            {
+                "start_time": 2400,
+                "end_time": 3000,
+                "text": "ไปด้วยกัน"
+            }
+        ]
+    }
+]
