@@ -1,1 +1,0 @@
-import{j as t}from"./CommonAgentI18nContext-D5TDUols.js";import{$ as r}from"./icons-1ooU3NqG.js";function e(){return t.jsx("img",{src:r,width:"18",height:"18",alt:"","aria-hidden":"true",draggable:!1})}export{e as E};

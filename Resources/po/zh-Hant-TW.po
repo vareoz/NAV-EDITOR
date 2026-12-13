@@ -69,8 +69,8 @@ msgstr "置中"
 msgid "CC_PC_material_text_effect_stroke_position_out"
 msgstr "外部"
 
-msgid "CapCut_Pro_free_trial_message"
-msgstr "取得 CapCut Pro 免費試用"
+msgid "NAV Editor_Pro_free_trial_message"
+msgstr "取得 NAV Editor Pro 免費試用"
 
 msgid "Compliance_title_australianonlinesafety"
 msgstr "澳洲網路安全法"
@@ -85,7 +85,7 @@ msgid "Import_video_vip_useless_month"
 msgstr "您已用完本月的免費分鐘數"
 
 msgid "Jian_yingyun"
-msgstr "CapCut 雲端空間"
+msgstr "NAV Editor 雲端空間"
 
 msgid "Mono_configuration_unsupport"
 msgstr "單色材料無需設定色頻"
@@ -160,7 +160,7 @@ msgid "accept_music_usage"
 msgstr "我接受「音樂使用確認書」"
 
 msgid "access_cloud_drafts_from_others"
-msgstr "您可以使用 CapCut 雲端空間，隨時隨地在手機、平板和電腦上儲存、分享及編輯專案"
+msgstr "您可以使用 NAV Editor 雲端空間，隨時隨地在手機、平板和電腦上儲存、分享及編輯專案"
 
 msgid "access_point_area"
 msgstr "進場"
@@ -172,7 +172,7 @@ msgid "accoun_t"
 msgstr "帳號"
 
 msgid "account_bound_check"
-msgstr "目前的帳號已綁定其他 CapCut 帳號，請檢查後重試。"
+msgstr "目前的帳號已綁定其他 NAV Editor 帳號，請檢查後重試。"
 
 msgid "account_deactivated_novisiable"
 msgstr "您的帳號將會停用 30 天，在這段期間，您的帳號將無法向公眾顯示。過了 30 天後，您的帳號將被永久刪除。"
@@ -196,7 +196,7 @@ msgid "account_restored_failed"
 msgstr "無法恢復帳號，請重試。"
 
 msgid "activate_membership_and_export_resize"
-msgstr "加入 CapCut Pro 即可匯出"
+msgstr "加入 NAV Editor Pro 即可匯出"
 
 msgid "ad_script_upgrade_efficiency"
 msgstr "廣告腳本現已更新為「腳本轉影片」。讓 AI 幫您創作影片。"
@@ -289,7 +289,7 @@ msgid "admission_pc"
 msgstr "進場"
 
 msgid "adobe_material_exported_second"
-msgstr "請勿在 CapCut 上匯出任何未經編輯的原始材料，以免侵犯版權"
+msgstr "請勿在 NAV Editor 上匯出任何未經編輯的原始材料，以免侵犯版權"
 
 msgid "adsorption_switch"
 msgstr "自動貼齊"
@@ -376,7 +376,7 @@ msgid "ai_avatar_change_voice"
 msgstr "聲音"
 
 msgid "ai_avatar_community_uideline"
-msgstr "這是系統根據您的輸入自動建議的內容。使用這項功能的前提是，您同意遵守 CapCut《社群自律公約》[*請新增不同地區適用之 CapCut《社群自律公約》對應的超連結，如果您不知道何處可以找到超連結，請聯絡前端 RD]。您應對使用 CapCut 製作的內容承擔全部責任，包括但不限於使用這項功能，CapCut 不會替這類內容背書、也不會贊助或核准這類內容，現在不會，將來也不會。"
+msgstr "這是系統根據您的輸入自動建議的內容。使用這項功能的前提是，您同意遵守 NAV Editor《社群自律公約》[*請新增不同地區適用之 NAV Editor《社群自律公約》對應的超連結，如果您不知道何處可以找到超連結，請聯絡前端 RD]。您應對使用 NAV Editor 製作的內容承擔全部責任，包括但不限於使用這項功能，NAV Editor 不會替這類內容背書、也不會贊助或核准這類內容，現在不會，將來也不會。"
 
 msgid "ai_avatar_confirm"
 msgstr "確定"
@@ -406,7 +406,7 @@ msgid "ai_avatar_mask"
 msgstr "描邊"
 
 msgid "ai_avatar_need_latest_version"
-msgstr "將 CapCut 更新至最新版本，以使用「AI 虛擬替身」功能"
+msgstr "將 NAV Editor 更新至最新版本，以使用「AI 虛擬替身」功能"
 
 msgid "ai_avatar_nothing"
 msgstr "無"
@@ -529,7 +529,7 @@ msgid "ai_avatar_update_ing"
 msgstr "載入中..."
 
 msgid "ai_avatar_update_to_new_version_use"
-msgstr "將 CapCut 更新至最新版本，以使用「AI 虛擬替身」功能"
+msgstr "將 NAV Editor 更新至最新版本，以使用「AI 虛擬替身」功能"
 
 msgid "ai_avatar_updating"
 msgstr "載入中..."
@@ -556,7 +556,7 @@ msgid "ai_copywiring"
 msgstr "聰明的作家"
 
 msgid "ai_generated_no_view"
-msgstr "腳本由 AI 自動生成，不代表 CapCut 的觀點和立場。"
+msgstr "腳本由 AI 自動生成，不代表 NAV Editor 的觀點和立場。"
 
 msgid "ai_generating"
 msgstr "正在產生..."
@@ -733,7 +733,7 @@ msgid "ai_writer_agree"
 msgstr "允許"
 
 msgid "ai_writer_agree_content"
-msgstr "要允許 CapCut 收集您的輸入和產生的腳本嗎？這些內容將儲存在我們的伺服器上，協助我們改善您的體驗。如果您不允許，您仍然可以繼續使用 CapCut。"
+msgstr "要允許 NAV Editor 收集您的輸入和產生的腳本嗎？這些內容將儲存在我們的伺服器上，協助我們改善您的體驗。如果您不允許，您仍然可以繼續使用 NAV Editor。"
 
 msgid "ai_writer_not_agree"
 msgstr "取消"
@@ -1364,10 +1364,10 @@ msgid "be_added_has_reached_the_upper_limit"
 msgstr "無法加入更多空間。"
 
 msgid "be_pro_member_period"
-msgstr "您已成為 CapCut Pro 訂閱者 {num} 天"
+msgstr "您已成為 NAV Editor Pro 訂閱者 {num} 天"
 
 msgid "be_pro_member_period_num"
-msgstr "您已成為 CapCut Pro 訂閱者 {num} 天"
+msgstr "您已成為 NAV Editor Pro 訂閱者 {num} 天"
 
 msgid "beat_metre_1"
 msgstr "拍子 1"
@@ -1397,7 +1397,7 @@ msgid "beauty_personal_care"
 msgstr "💅 美容與個人保養"
 
 msgid "become_pro"
-msgstr "加入 CapCut Pro"
+msgstr "加入 NAV Editor Pro"
 
 msgid "begin_suscribe"
 msgstr "購買"
@@ -1409,7 +1409,7 @@ msgid "benefit_description"
 msgstr "關於此權益"
 
 msgid "benefits_of_cc_pro"
-msgstr "CapCut Pro 提供的權益"
+msgstr "NAV Editor Pro 提供的權益"
 
 msgid "benefits_restored_choose_exporting"
 msgstr "已恢復購買權限。是否要繼續匯出影片？"
@@ -1631,7 +1631,7 @@ msgid "by_continuing_agree_tos_pp"
 msgstr "繼續即表示您同意我們的《<a target='_blank' data-pp='terms_of_service'>服務條款</a>》，並確認您已閱讀我們的《<a target='_blank' data-pp='privacy_policy'>隱私權政策</a>》，了解我們如何收集、使用及共用您的資料。"
 
 msgid "by_counting_agree_tos_pp"
-msgstr "繼續即表示您同意我們的<a target='_blank' href='https://www.capcut.com/clause/terms-of-service?lang=zh-hant-tw>服務條款</a>並確認您已閱讀我們的<a target='_blank' href='https://www.capcut.com/clause/privacy-policy?lang=zh-hant-tw'>隱私權政策</a>，了解我們如何收集、使用及共用您的資料。"
+msgstr "繼續即表示您同意我們的<a target='_blank' href='https://www.nav-editor.com/clause/terms-of-service?lang=zh-hant-tw>服務條款</a>並確認您已閱讀我們的<a target='_blank' href='https://www.nav-editor.com/clause/privacy-policy?lang=zh-hant-tw'>隱私權政策</a>，了解我們如何收集、使用及共用您的資料。"
 
 msgid "by_sentence"
 msgstr "按句"
@@ -1723,31 +1723,31 @@ msgstr "模糊畫布"
 msgid "canvas_origin_size"
 msgstr "原圖"
 
-msgid "capcut_material_license_agreement"
-msgstr "CapCut 材料授權協議"
+msgid "nav-editor_material_license_agreement"
+msgstr "NAV Editor 材料授權協議"
 
-msgid "capcut_pc_lut_import_failed_exceed_limit_toast"
+msgid "nav-editor_pc_lut_import_failed_exceed_limit_toast"
 msgstr "最多可匯入 %1 個 LUT。超出的部分將略過。"
 
-msgid "capcut_pc_lut_import_failed_unsupported_format_toast"
+msgid "nav-editor_pc_lut_import_failed_unsupported_format_toast"
 msgstr "不支援 %1 格式。請改用 .cube 或 .3dl。"
 
-msgid "capcut_pc_lut_restore"
+msgid "nav-editor_pc_lut_restore"
 msgstr "還原 LUT"
 
-msgid "capcut_pc_material_text_effect_3d_projection"
+msgid "nav-editor_pc_material_text_effect_3d_projection"
 msgstr "3D 陰影"
 
-msgid "capcut_pc_material_text_effect_3d_projection_angle"
+msgid "nav-editor_pc_material_text_effect_3d_projection_angle"
 msgstr "角度"
 
-msgid "capcut_pc_material_text_effect_3d_projection_length"
+msgid "nav-editor_pc_material_text_effect_3d_projection_length"
 msgstr "粗細"
 
-msgid "capcut_pc_material_text_effect_character_background"
+msgid "nav-editor_pc_material_text_effect_character_background"
 msgstr "字母背景"
 
-msgid "capcut_pc_material_text_effect_gradient"
+msgid "nav-editor_pc_material_text_effect_gradient"
 msgstr "行"
 
 msgid "caption_desc_export_error_pc"
@@ -1841,10 +1841,10 @@ msgid "cc_app_compliance_accountenforcement_popup_desc_receivedyourappeal"
 msgstr "我們已收到您的帳號申訴。目前正全力處理中，一有最新進度，我們會立即透過電子郵件通知您。"
 
 msgid "cc_app_compliance_accountenforcement_popup_desc_regretoinformyou"
-msgstr "我們已審查完您的申訴。很遺憾通知您，由於您的帳號違反了我們的社群自律公約，無法恢復使用。您將無法再使用該帳號登入 CapCut。"
+msgstr "我們已審查完您的申訴。很遺憾通知您，由於您的帳號違反了我們的社群自律公約，無法恢復使用。您將無法再使用該帳號登入 NAV Editor。"
 
 msgid "cc_app_compliance_accountenforcement_popup_desc_reviewedyourappeal"
-msgstr "我們已審查完您的申訴，很高興通知您，您的帳號已恢復。對此造成的任何不便，我們深感抱歉。感謝您一直以來對 CapCut 社群的支持！"
+msgstr "我們已審查完您的申訴，很高興通知您，您的帳號已恢復。對此造成的任何不便，我們深感抱歉。感謝您一直以來對 NAV Editor 社群的支持！"
 
 msgid "cc_app_compliance_accountenforcement_popup_desc_youthexploitationandabuse"
 msgstr "青少年剝削與虐待"
@@ -2036,7 +2036,7 @@ msgid "cc_business_template_copyright_issue_popup_topic"
 msgstr "取代有版權限制的材料"
 
 msgid "cc_cap_temp_animation_loss"
-msgstr "動畫資源遺失。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "動畫資源遺失。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "cc_cap_temp_animation_low_readability"
 msgstr "動畫難以辨別。請變更動畫並重新發佈。"
@@ -2045,28 +2045,28 @@ msgid "cc_cap_temp_background_low_readability"
 msgstr "文字難以辨別。請變更背景素材，讓文字容易閱讀。"
 
 msgid "cc_cap_temp_change_text_invalid"
-msgstr "使用者編輯文字後，特效遺失。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "使用者編輯文字後，特效遺失。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "cc_cap_temp_copyright_issue"
 msgstr "版權問題。請詳細檢查，確保未違反版權。"
 
 msgid "cc_cap_temp_font_loss"
-msgstr "字型資源遺失。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "字型資源遺失。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "cc_cap_temp_font_low_readability"
 msgstr "字型難以辨別。請變更字型並重新發佈。"
 
 msgid "cc_cap_temp_icon_size_issue"
-msgstr "圖示太大/太小或未置中。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "圖示太大/太小或未置中。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "cc_cap_temp_icon_speed_issue"
 msgstr "圖示預覽速度過慢/過快。請改善並重新發佈。"
 
 msgid "cc_cap_temp_icon_text_issue"
-msgstr "圖示文字錯誤。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "圖示文字錯誤。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "cc_cap_temp_inconsistent_with_icon"
-msgstr "特效不一致。實際特效與圖示預覽不符。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "特效不一致。實際特效與圖示預覽不符。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "cc_cap_temp_irrelevant_title"
 msgstr "範本名稱與範本本身無關。名稱不能僅由數字、特殊字元、表情符號等組成。"
@@ -2087,19 +2087,19 @@ msgid "cc_cap_temp_out_of_frame"
 msgstr "字幕超出螢幕。使用此範本後，使用者的字幕可能會超出螢幕邊緣。"
 
 msgid "cc_cap_temp_similar_identical"
-msgstr "特效相似或相同。常見原因包括：此字幕範本與 CapCut 現有字幕範本高度相似，或是您已發佈過此字幕範本。"
+msgstr "特效相似或相同。常見原因包括：此字幕範本與 NAV Editor 現有字幕範本高度相似，或是您已發佈過此字幕範本。"
 
 msgid "cc_cap_temp_single_word_in_lines"
-msgstr "文字被拆分到不同行。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "文字被拆分到不同行。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "cc_cap_temp_sticker_loss"
-msgstr "貼圖資源遺失。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "貼圖資源遺失。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "cc_cap_temp_sticker_low_readability"
 msgstr "文字難以辨別。請變更或移除遮擋文字的貼圖，然後重新發佈。"
 
 msgid "cc_cap_temp_text_effect_loss"
-msgstr "特效資源遺失。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "特效資源遺失。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "cc_cap_temp_text_effect_low_readability"
 msgstr "易讀性低。請變更文字特效並重新發佈。"
@@ -2117,7 +2117,7 @@ msgid "cc_cap_temp_unrelated_to event"
 msgstr "與活動無關。若為活動創作此字幕範本，請遵循活動要求。"
 
 msgid "cc_cap_temp_violate_guidelines"
-msgstr "此字幕範本違反了《CapCut 社群自律公約》。"
+msgstr "此字幕範本違反了《NAV Editor 社群自律公約》。"
 
 msgid "cc_cap_temp_wrong_language_information"
 msgstr "語言代碼錯誤。請填寫此字幕範本所用語言的正確代碼。"
@@ -2126,7 +2126,7 @@ msgid "cc_cap_temp_wrong_name_format"
 msgstr "您沒有以正確的格式命名此字幕範本。"
 
 msgid "cc_captain_made_video_with_cc_pc"
-msgstr "我使用 CapCut 美國版製作了這個超棒的影片。快開啟連結試試看："
+msgstr "我使用 NAV Editor 美國版製作了這個超棒的影片。快開啟連結試試看："
 
 msgid "cc_captain_pc_customer_support_macos"
 msgstr "需要客戶支援？{cc_support_email}"
@@ -2141,10 +2141,10 @@ msgid "cc_captain_pc_customer_support_win_with_whatsapp"
 msgstr "需要更多協助？請傳送電子郵件至 {cc_support_email} 與我們聯繫。"
 
 msgid "cc_captain_pc_signin_phone_open"
-msgstr "開啟手機上的 CapCut 美國版應用程式"
+msgstr "開啟手機上的 NAV Editor 美國版應用程式"
 
 msgid "cc_captain_pc_signin_update_version"
-msgstr "若要掃描 QR code，請將 CapCut 美國版更新至 %1 或更高版本。"
+msgstr "若要掃描 QR code，請將 NAV Editor 美國版更新至 %1 或更高版本。"
 
 msgid "cc_captain_transfer_code_title"
 msgstr "驗證碼"
@@ -2156,7 +2156,7 @@ msgid "cc_captain_transfer_enter_code_prompt"
 msgstr "輸入您的 6 位數驗證碼"
 
 msgid "cc_captain_transfer_find_account_desc"
-msgstr "輸入連結至您 CapCut 帳號的電子郵件。"
+msgstr "輸入連結至您 NAV Editor 帳號的電子郵件。"
 
 msgid "cc_captain_transfer_find_account_error_toast"
 msgstr "發生錯誤，請重試。"
@@ -2165,13 +2165,13 @@ msgid "cc_captain_transfer_find_account_new_account_cta"
 msgstr "建立新帳號"
 
 msgid "cc_captain_transfer_find_account_no_error_toast"
-msgstr "找不到與此電子郵件連結的 CapCut 帳號。請嘗試其他方式。"
+msgstr "找不到與此電子郵件連結的 NAV Editor 帳號。請嘗試其他方式。"
 
 msgid "cc_captain_transfer_find_account_or"
 msgstr "或"
 
 msgid "cc_captain_transfer_find_account_title"
-msgstr "尋找您的 CapCut 帳號"
+msgstr "尋找您的 NAV Editor 帳號"
 
 msgid "cc_captain_transfer_find_account_try_other_cta"
 msgstr "嘗試其他登入方式"
@@ -2240,10 +2240,10 @@ msgid "cc_compliance_popup_button_updatenow"
 msgstr "立即更新"
 
 msgid "cc_compliance_popup_desc_updatetolatestversion"
-msgstr "您的 CapCut 版本有點過時。請更新至最新版本以繼續使用。"
+msgstr "您的 NAV Editor 版本有點過時。請更新至最新版本以繼續使用。"
 
-msgid "cc_compliance_popup_title_updatecapcutnow"
-msgstr "立即更新 CapCut"
+msgid "cc_compliance_popup_title_updatenav-editornow"
+msgstr "立即更新 NAV Editor"
 
 msgid "cc_creator_text_make_multilingual_templ"
 msgstr "創作多語版本"
@@ -2258,7 +2258,7 @@ msgid "cc_creator_text_make_multilingual_tooltip"
 msgstr "您只能發佈編輯過的範本。"
 
 msgid "cc_desktop_available_space_100"
-msgstr "近期我們將在未來版本中推出桌面版 CapCut 雲端空間，屆時您將擁有 100GB 的雲端儲存空間。"
+msgstr "近期我們將在未來版本中推出桌面版 NAV Editor 雲端空間，屆時您將擁有 100GB 的雲端儲存空間。"
 
 msgid "cc_giphy_stickers"
 msgstr "貼圖"
@@ -2315,7 +2315,7 @@ msgid "cc_language_zh_tw"
 msgstr "繁體中文"
 
 msgid "cc_lock_on_feature"
-msgstr "CapCut | 鎖定功能"
+msgstr "NAV Editor | 鎖定功能"
 
 msgid "cc_m10n_cancel_plan_first_popup_desc"
 msgstr "您的 Apple 裝置上已有啟用中的訂閱。請先在 App Store 取消訂閱，以免重複扣款。"
@@ -2330,10 +2330,10 @@ msgid "cc_m10n_risk_notification_title"
 msgstr "安全通知"
 
 msgid "cc_m_w"
-msgstr "Windows 版/Mac 版 CapCut 現已推出。請在您的桌上型電腦體驗這個軟體吧。"
+msgstr "Windows 版/Mac 版 NAV Editor 現已推出。請在您的桌上型電腦體驗這個軟體吧。"
 
 msgid "cc_m_w_n"
-msgstr "Windows 版/Mac 版 CapCut 現已推出"
+msgstr "Windows 版/Mac 版 NAV Editor 現已推出"
 
 msgid "cc_material_general_reject_reason_similarity"
 msgstr "與現有內容相似。請進行變更並重新提交。"
@@ -2396,7 +2396,7 @@ msgid "cc_material_review_reject_reason_text_animation_icon_type_gif"
 msgstr "圖示為靜態影像，沒有動畫預覽。"
 
 msgid "cc_material_review_reject_reason_text_animation_icon_violates_guidelines"
-msgstr "動畫違反 CapCut《社群自律公約》。"
+msgstr "動畫違反 NAV Editor《社群自律公約》。"
 
 msgid "cc_material_review_reject_reason_text_animation_layout_problem"
 msgstr "動畫沒有回應或沒有主動調整"
@@ -2459,7 +2459,7 @@ msgid "cc_material_review_reject_reason_text_template_icon_size_unfit"
 msgstr "圖示太大/太小。請確保圖示的邊長介於邊框邊長的 1/3 至 2/3 之間。"
 
 msgid "cc_material_review_reject_reason_text_template_icon_violates_guidelines"
-msgstr "範本違反 CapCut《社群自律公約》。"
+msgstr "範本違反 NAV Editor《社群自律公約》。"
 
 msgid "cc_material_review_reject_reason_text_template_irrelevant_title"
 msgstr "範本名稱與範本本身無關。名稱不能僅由數字、特殊字元、表情符號等組成。"
@@ -2537,11 +2537,11 @@ msgid "cc_mob_VC_export_popup_no_use_btn"
 msgstr "加入 Pro"
 
 msgid "cc_mobile_user"
-msgstr "CapCut 行動版"
+msgstr "NAV Editor 行動版"
 
 msgid "cc_new_subscription_inbox_message_text"
 msgstr ""
-"CapCut 致力於不斷增強使用者的創作體驗，以順應創作與編輯需求的演變。自 {$date$}起，我們將升級訂閱系統，以更好地滿足這些多樣化的需求。\n"
+"NAV Editor 致力於不斷增強使用者的創作體驗，以順應創作與編輯需求的演變。自 {$date$}起，我們將升級訂閱系統，以更好地滿足這些多樣化的需求。\n"
 "\n"
 "全新的訂閱系統將提供兩種靈活的方案等級：Standard 與 Pro。無論您需要簡單的編輯、還是專業製作，我們都能滿足您的需求。\n"
 "\n"
@@ -2553,12 +2553,12 @@ msgstr ""
 "• 如果您擁有自動續訂型訂閱 (無論是月繳型或年繳型)，目前的月繳或年繳費用將維持不變。\n"
 "• 如果您有訂閱但取消了自動續訂，仍可享受升級後的 Pro 方案，直到目前的訂閱結束。\n"
 "\n"
-"感謝您成為我們社群的一員，期待與您一起在 CapCut 中探索更多的可能性！\n"
+"感謝您成為我們社群的一員，期待與您一起在 NAV Editor 中探索更多的可能性！\n"
 "\n"
 "對於新的訂閱系統如有任何疑慮，請開啟「會員中心」分頁，點擊 Pro 圖示，然後前往「管理」>「方案與帳單」，即可輕鬆管理或取消訂閱。點選「查看更多」則可查看我們的《服務條款》與《隱私權政策》。加入或繼續成為訂閱者，即表示您了解並同意《隱私權政策》。"
 
 msgid "cc_new_subscription_inbox_message_title"
-msgstr "CapCut 訂閱系統近期將有變更"
+msgstr "NAV Editor 訂閱系統近期將有變更"
 
 msgid "cc_pc_accountdeactivation_button_deactivate"
 msgstr "停用"
@@ -2573,7 +2573,7 @@ msgid "cc_pc_accountdeactivation_popup_button_gotit"
 msgstr "知道了"
 
 msgid "cc_pc_accountdeactivation_popup_desc_onlyonmobileapp"
-msgstr "目前只能在 CapCut 行動版停用帳號。"
+msgstr "目前只能在 NAV Editor 行動版停用帳號。"
 
 msgid "cc_pc_accountdeactivation_button_reactivatenow"
 msgstr "登出"
@@ -2583,16 +2583,16 @@ msgstr ""
 "如果您停用帳號：\n"
 "• 其他人將無法再看見您的帳號。\n"
 "• 已發佈的 AI 範本將不再公開顯示，也無法用來生成新內容。但其他使用者已使用這些範本創作的內容不受影響。\n"
-"• CapCut 會繼續保留您的資料，以便您重新啟用帳號時復原資料。• 停用帳號並「不」會取消訂閱付款。\n"
+"• NAV Editor 會繼續保留您的資料，以便您重新啟用帳號時復原資料。• 停用帳號並「不」會取消訂閱付款。\n"
 "• 您隨時都可以使用相同的登入詳細資料重新啟用帳號，並復原所有內容。"
 
 msgid "cc_pc_accountdeactivation_desc_reactivateyourccaccount"
 msgstr ""
-"想在 CapCut 上更自由、更有創意地創作嗎？\n"
+"想在 NAV Editor 上更自由、更有創意地創作嗎？\n"
 "立即重新啟用您的帳號，只需幾分鐘即可復原您的所有內容。"
 
 msgid "cc_pc_accountdeactivation_desc_verifyyouraccount"
-msgstr "若要繼續，請登入 CapCut 來驗證您的身分。"
+msgstr "若要繼續，請登入 NAV Editor 來驗證您的身分。"
 
 msgid "cc_pc_accountdeactivation_desc_verifyyouraccount_button"
 msgstr "使用 {platform} 登入"
@@ -2607,7 +2607,7 @@ msgid "cc_pc_accountdeactivation_title_deactivatethisaccount_button"
 msgstr "停用"
 
 msgid "cc_pc_accountdeactivation_title_reactivateyourccaccount"
-msgstr "重新啟用您的 CapCut 帳號"
+msgstr "重新啟用您的 NAV Editor 帳號"
 
 msgid "cc_pc_accountdeactivation_title_suretodeactivate"
 msgstr "確定要停用 {username} 嗎？"
@@ -2787,19 +2787,19 @@ msgid "cc_pc_compliance_age_desc_yourbirthdayindicates"
 msgstr "根據您的生日，您的年齡為 %1 歲。建議您再次確認生日。"
 
 msgid "cc_pc_compliance_age_popup_desc_cannotaccessatthemoment"
-msgstr "您目前無法使用 CapCut。請於 %1 小時後再回來。"
+msgstr "您目前無法使用 NAV Editor。請於 %1 小時後再回來。"
 
 msgid "cc_pc_compliance_age_popup_desc_cannotaccesscc"
-msgstr "由於您所在的國家或地區設有年齡限制，您無法存取 CapCut。"
+msgstr "由於您所在的國家或地區設有年齡限制，您無法存取 NAV Editor。"
 
 msgid "cc_pc_compliance_age_popup_desc_unabletocreateaccount"
 msgstr "由於您所在的國家或地區設有年齡限制，我們無法建立您的帳號。"
 
-msgid "cc_pc_compliance_age_popup_title_cannotaccesscapcutpc1"
-msgstr "無法使用 CapCut"
+msgid "cc_pc_compliance_age_popup_title_cannotaccessnav-editorpc1"
+msgstr "無法使用 NAV Editor"
 
-msgid "cc_pc_compliance_age_popup_title_cannotaccesscapcutpc2"
-msgstr "無法使用 CapCut"
+msgid "cc_pc_compliance_age_popup_title_cannotaccessnav-editorpc2"
+msgstr "無法使用 NAV Editor"
 
 msgid "cc_pc_compliance_age_popup_title_cannotcreateaccount"
 msgstr "無法建立帳號"
@@ -2871,7 +2871,7 @@ msgid "cc_pc_material_visual_effect_publish_authorization_web"
 msgstr "授權"
 
 msgid "cc_pc_material_visual_effect_publish_authorize_desc_web"
-msgstr "允許 CapCut 將其設為付費特效"
+msgstr "允許 NAV Editor 將其設為付費特效"
 
 msgid "cc_pc_material_visual_effect_publish_authorize_hover_web"
 msgstr "授權以繼續發佈"
@@ -2880,7 +2880,7 @@ msgid "cc_pc_material_visual_effect_publish_authorize_web"
 msgstr "授權"
 
 msgid "cc_pc_material_visual_effect_publish_authorized_hover_web"
-msgstr "授權已啟用。若要停用，請造訪 CapCut 行動版 > [我] 標籤 > [創作者中心] > [變現]。"
+msgstr "授權已啟用。若要停用，請造訪 NAV Editor 行動版 > [我] 標籤 > [創作者中心] > [變現]。"
 
 msgid "cc_pc_material_visual_effect_publish_cancel"
 msgstr "取消"
@@ -2889,7 +2889,7 @@ msgid "cc_pc_material_visual_effect_publish_cancel_post"
 msgstr "要取消發佈嗎？"
 
 msgid "cc_pc_material_visual_effect_publish_commercial_desc_web"
-msgstr "允許 CapCut 將其用於商業用途"
+msgstr "允許 NAV Editor 將其用於商業用途"
 
 msgid "cc_pc_material_visual_effect_publish_continue_posting"
 msgstr "繼續發佈"
@@ -2955,7 +2955,7 @@ msgid "cc_pc_material_visual_effect_publish_loading"
 msgstr "如果您現在取消，您的發佈過程將停止。"
 
 msgid "cc_pc_material_visual_effect_publish_manage_rewards"
-msgstr "若要查看您的獎勵，請造訪 CapCut 行動版 > [我] 標籤 > [創作者中心] > [創作獎勵]。"
+msgstr "若要查看您的獎勵，請造訪 NAV Editor 行動版 > [我] 標籤 > [創作者中心] > [創作獎勵]。"
 
 msgid "cc_pc_material_visual_effect_publish_name_grey_web"
 msgstr "名稱應為 1 到 {max} 個字元"
@@ -2988,7 +2988,7 @@ msgid "cc_pc_material_visual_effect_publish_term_link"
 msgstr "創作者協議"
 
 msgid "cc_pc_material_visual_effect_publish_term_topic"
-msgstr "CapCut 創作者服務條款"
+msgstr "NAV Editor 創作者服務條款"
 
 msgid "cc_pc_material_visual_effect_publish_title_web"
 msgstr "創作並發佈"
@@ -3159,7 +3159,7 @@ msgid "cc_pc_media_sync_dreamina_popup_btn_ok"
 msgstr "同步"
 
 msgid "cc_pc_media_sync_dreamina_popup_desc"
-msgstr "在 Dreamina 帳號中，不管是目前或未來的素材，全都會自動同步到 CapCut。"
+msgstr "在 Dreamina 帳號中，不管是目前或未來的素材，全都會自動同步到 NAV Editor。"
 
 msgid "cc_pc_media_sync_dreamina_popup_title"
 msgstr "要同步 Dreamina 中的素材嗎？"
@@ -3186,7 +3186,7 @@ msgid "cc_pc_modelenhancement_settings_desc_allowustouseyourdata"
 msgstr "允許我們使用您的資料來增強模型效能並改善您的使用體驗。我們將採取適當措施保護您的隱私權。"
 
 msgid "cc_pc_modelenhancement_settings_desc_whenenabled"
-msgstr "啟用後，CapCut 可能會在隱私保護措施下，使用您輸入的內容及 AI 生成的回覆來完善模型，並增強使用者體驗。"
+msgstr "啟用後，NAV Editor 可能會在隱私保護措施下，使用您輸入的內容及 AI 生成的回覆來完善模型，並增強使用者體驗。"
 
 msgid "cc_pc_modelenhancement_settings_title_contributetomodelenhancementsforeveryone"
 msgstr "一起增強模型，讓大家都受益"
@@ -3204,7 +3204,7 @@ msgid "cc_pc_open_dreamina_popup_desc"
 msgstr "這將中斷您目前正在編輯的專案。"
 
 msgid "cc_pc_open_dreamina_popup_title"
-msgstr "要在 CapCut 中開啟 Dreamina 嗎？"
+msgstr "要在 NAV Editor 中開啟 Dreamina 嗎？"
 
 msgid "cc_pc_post_to_dreamina_desc"
 msgstr "上傳完成後，按一下 [發佈] 即可在 Dreamina 中發佈。您必須使用同一個帳號登入。"
@@ -3228,7 +3228,7 @@ msgid "cc_pc_sync_dreamina_switch"
 msgstr "Dreamina 同步"
 
 msgid "cc_pc_sync_dreamina_switch_desc"
-msgstr "自動將您的 Dreamina 素材同步到 CapCut"
+msgstr "自動將您的 Dreamina 素材同步到 NAV Editor"
 
 msgid "cc_pro_tag"
 msgstr "Pro"
@@ -3330,7 +3330,7 @@ msgid "cc_ultra_tag"
 msgstr "Ultra"
 
 msgid "cc_version_available"
-msgstr "Windows 版/Mac 版 CapCut 現已推出"
+msgstr "Windows 版/Mac 版 NAV Editor 現已推出"
 
 msgid "cc_vid_fx_magic_cutout"
 msgstr "✨魔法摳圖"
@@ -3399,7 +3399,7 @@ msgid "cc_web_giphy_gif"
 msgstr "GIF"
 
 msgid "cc_webvs_pc_promo_title"
-msgstr "在 <b>CapCut 影片工作室</b>上，使用<b>導演模式</b>創作 AI 劇集與電影，實現專業級敘事、更強的連貫一致性，以及精準的場景控制。"
+msgstr "在 <b>NAV Editor 影片工作室</b>上，使用<b>導演模式</b>創作 AI 劇集與電影，實現專業級敘事、更強的連貫一致性，以及精準的場景控制。"
 
 msgid "cc_webvs_pc_promo_whats_new_desc"
 msgstr "「導演模式」賦予您更強大的掌控力、自由度與創作能量。這是從腳本構思到螢幕呈現的全方位體化解決方案。像專業導演般大展視覺敘事魅力，毫不費力創作出高品質的 AI 劇集與電影。"
@@ -3459,13 +3459,13 @@ msgid "ccpc_referral_downL_banner"
 msgstr "Pro 免費使用 7 天"
 
 msgid "ccpc_referral_exp_bnr_sub"
-msgstr "邀請好友使用 CapCut 桌面版，您與對方都可獲得 Pro 7 天免費使用權！"
+msgstr "邀請好友使用 NAV Editor 桌面版，您與對方都可獲得 Pro 7 天免費使用權！"
 
 msgid "ccpc_referral_exp_bnr_title"
 msgstr "邀請好友。賺取免費 Pro 天數。"
 
 msgid "ccpc_referral_instro_Lsub"
-msgstr "使用 CapCut 的拖放式編輯器，創作吸睛作品不費勁"
+msgstr "使用 NAV Editor 的拖放式編輯器，創作吸睛作品不費勁"
 
 msgid "ccpc_referral_instro_Lttl"
 msgstr "屬於您的全方位創作工作空間"
@@ -3486,10 +3486,10 @@ msgid "ccpc_referral_instro_sub2"
 msgstr "重新下載"
 
 msgid "ccpc_referral_instro_ttl"
-msgstr "取得 CapCut 桌面版非常簡單"
+msgstr "取得 NAV Editor 桌面版非常簡單"
 
 msgid "ccpc_referral_instruc_btn"
-msgstr "下載 CapCut"
+msgstr "下載 NAV Editor"
 
 msgid "ccpc_referral_instruc_desc1"
 msgstr "使用 Seedance 2.0 進行創作"
@@ -3501,7 +3501,7 @@ msgid "ccpc_referral_instruc_desc3"
 msgstr "使用自動剪片，更聰明地編輯"
 
 msgid "ccpc_referral_instruc_step_ctt1"
-msgstr "下載 CapCut 桌面版"
+msgstr "下載 NAV Editor 桌面版"
 
 msgid "ccpc_referral_instruc_step_ctt2"
 msgstr "註冊或登入"
@@ -3512,7 +3512,7 @@ msgstr "您和好友都能獲得 Pro 7 天免費使用權！"
 msgid "ccpc_referral_instruc_step_hover"
 msgstr ""
 "請注意：\n"
-"· 僅適用於首次使用 CapCut 桌面版的使用者。\n"
+"· 僅適用於首次使用 NAV Editor 桌面版的使用者。\n"
 "· 若發現涉及欺詐或可疑活動，參與資格可能會被取消。\n"
 "· 參加即表示您同意條款與細則。"
 
@@ -3529,7 +3529,7 @@ msgid "ccpc_referral_instruc_step_ttl1"
 msgstr "步驟 1"
 
 msgid "ccpc_referral_instruc_sub"
-msgstr "下載 CapCut 桌面版並登入，即可領取 Pro 7 天免費使用權。"
+msgstr "下載 NAV Editor 桌面版並登入，即可領取 Pro 7 天免費使用權。"
 
 msgid "ccpc_referral_invite1_downL_btn"
 msgstr "邀請好友"
@@ -3539,7 +3539,7 @@ msgstr "新增"
 
 msgid "ccpc_referral_popup1_desc"
 msgstr ""
-"1. 您的 Pro 使用權適用於 CapCut 行動版和桌面版\n"
+"1. 您的 Pro 使用權適用於 NAV Editor 行動版和桌面版\n"
 "2. 邀請最多 10 位好友，最高可獲得 Pro 70 天免費使用權\n"
 "3. 無需信用卡。不會自動續訂"
 
@@ -3550,7 +3550,7 @@ msgid "ccpc_referral_popup1_desc_frnd"
 msgstr "成功邀請"
 
 msgid "ccpc_referral_popup1_sub"
-msgstr "每有 1 位好友透過您的連結安裝並開啟 CapCut 桌面版，您與對方都可獲得 Pro 7 天免費使用權"
+msgstr "每有 1 位好友透過您的連結安裝並開啟 NAV Editor 桌面版，您與對方都可獲得 Pro 7 天免費使用權"
 
 msgid "ccpc_referral_popup1_title"
 msgstr "邀請好友，免費賺 Pro"
@@ -3574,7 +3574,7 @@ msgid "ccpc_referral_popup3_title"
 msgstr "您和 @{user} 都解鎖了 Pro 7 天免費使用權！"
 
 msgid "ccpc_referral_popup4_btn"
-msgstr "取得 CapCut Pro"
+msgstr "取得 NAV Editor Pro"
 
 msgid "ccpc_referral_popup4_desc"
 msgstr "此功能需要 {number} 點。升級為 Pro，可獲得更多點數。"
@@ -3589,24 +3589,24 @@ msgid "ccpc_referral_popup_btm_desc1"
 msgstr "@{user} 幫您解鎖了 Pro 天數！"
 
 msgid "ccpc_referral_popup_btm_desc2"
-msgstr "繼續操作，即表示您同意我們的{Terms_of_Service}和{Privacy_Policy}。CapCut Pro 可能在部分國家或地區不支援桌面版。如果無法在電腦上使用，請改用行動裝置。"
+msgstr "繼續操作，即表示您同意我們的{Terms_of_Service}和{Privacy_Policy}。NAV Editor Pro 可能在部分國家或地區不支援桌面版。如果無法在電腦上使用，請改用行動裝置。"
 
 msgid "ccpc_referral_popup_btn"
 msgstr "拷貝邀請連結"
 
 msgid "ccpc_referral_share_desc"
 msgstr ""
-"安裝 CapCut 桌面版即可領取 Pro 7 天免費使用權\n"
-"{www.CapCut.com}"
+"安裝 NAV Editor 桌面版即可領取 Pro 7 天免費使用權\n"
+"{www.NAV Editor.com}"
 
 msgid "ccpc_referral_share_post"
-msgstr "獲得 CapCut Pro 7 天免費使用權"
+msgstr "獲得 NAV Editor Pro 7 天免費使用權"
 
 msgid "ccpc_referral_share_text"
-msgstr "我幫你拿到 CapCut Pro 7 天免費使用權，只要下載 CapCut 桌面版並登入即可領取！🤩"
+msgstr "我幫你拿到 NAV Editor Pro 7 天免費使用權，只要下載 NAV Editor 桌面版並登入即可領取！🤩"
 
 msgid "ccpc_referral_share_title"
-msgstr "免費解鎖 CapCut Pro"
+msgstr "免費解鎖 NAV Editor Pro"
 
 msgid "ccpc_referral_toast_btn"
 msgstr "知道了"
@@ -3624,13 +3624,13 @@ msgid "ccpc_referral_top_toast2"
 msgstr "您仍可透過首頁邀請好友，賺取免費 Pro 天數"
 
 msgid "ccpc_template_trynow_btn"
-msgstr "在 CapCut 中試用範本"
+msgstr "在 NAV Editor 中試用範本"
 
 msgid "cctemp_benefit_content"
 msgstr ""
 "1. 每次有人購買 Pro 範本，您都會獲得佣金。金額視範本價格而定。\n"
 "2. 當您創作範本，然後將其設為 Pro 並設定其價格時，價格將無法在範本發佈後更改。\n"
-"3. 如果您設為 Pro 的範本存在版權問題，CapCut 有權撤銷其 Pro 狀態。\n"
+"3. 如果您設為 Pro 的範本存在版權問題，NAV Editor 有權撤銷其 Pro 狀態。\n"
 "4. 所在國家或地區的稅率、匯率、退款申請都會影響到實際收到的金額。"
 
 msgid "cctemp_limit_free_allow"
@@ -3640,7 +3640,7 @@ msgid "cctemp_limit_free_edit"
 msgstr "可以編輯的範本可能可以增加使用量，其創作者也會獲得更多現金獎勵。"
 
 msgid "cctemp_rule_content"
-msgstr "1. 如果您設定了範本的價格並發佈範本，則人們需要購買或訂閱 CapCut Pro 才能使用。2. 人們可以購買使用該範本，或以 Pro 訂閱者的身分使用它。"
+msgstr "1. 如果您設定了範本的價格並發佈範本，則人們需要購買或訂閱 NAV Editor Pro 才能使用。2. 人們可以購買使用該範本，或以 Pro 訂閱者的身分使用它。"
 
 msgid "cctmpl_publish_auto_fill"
 msgstr "自動填入"
@@ -3648,268 +3648,268 @@ msgstr "自動填入"
 msgid "cctmpl_publish_auto_fill_guide"
 msgstr "使用相同影片的片段將會自動填入。"
 
-msgid "ccug_ASUS_CapCut_activity_7daySub"
-msgstr "在 ASUS PC 上首次下載 CapCut 可享 7 天 Pro 免費使用權。"
+msgid "ccug_ASUS_NAV Editor_activity_7daySub"
+msgstr "在 ASUS PC 上首次下載 NAV Editor 可享 7 天 Pro 免費使用權。"
 
-msgid "ccug_ASUS_CapCut_activity_7dayT"
-msgstr "取得 CapCut Pro 7 天免費使用"
+msgid "ccug_ASUS_NAV Editor_activity_7dayT"
+msgstr "取得 NAV Editor Pro 7 天免費使用"
 
-msgid "ccug_ASUS_CapCut_activity_app_deals_para1"
-msgstr "CapCut 擁有完備的一套工具，讓影片編輯變得格外簡單。享受免費的應用程式內字型和特效，還有超級慢動作和影片穩定等進階功能，幫助您增強創作能力。"
+msgid "ccug_ASUS_NAV Editor_activity_app_deals_para1"
+msgstr "NAV Editor 擁有完備的一套工具，讓影片編輯變得格外簡單。享受免費的應用程式內字型和特效，還有超級慢動作和影片穩定等進階功能，幫助您增強創作能力。"
 
-msgid "ccug_ASUS_CapCut_activity_app_deals_para2"
+msgid "ccug_ASUS_NAV Editor_activity_app_deals_para2"
 msgstr ""
 "基本和進階編輯功能\n"
 "· 輕鬆縮短片段，或分割及合併影片來創作您的故事。\n"
 "· 透過各種引人入勝的轉場，無縫串連片段。\n"
 "· 利用直覺的多軌時間軸，可以整理及完善您的專案。"
 
-msgid "ccug_ASUS_CapCut_activity_app_deals_para3"
+msgid "ccug_ASUS_NAV Editor_activity_app_deals_para3"
 msgstr ""
 "運用 AI 技術的功能\n"
 "· 自動字幕：利用我們的語音辨識技術，輕鬆產生準確的字幕。\n"
 "· 文字轉語音：運用多種語言和聲音風格，增強您的影片。\n"
 "· 移除背景：立即清除影片中的背景，無需額外費用。"
 
-msgid "ccug_ASUS_CapCut_activity_app_deals_para4"
+msgid "ccug_ASUS_NAV Editor_activity_app_deals_para4"
 msgstr ""
 "文字和貼圖\n"
 "· 選擇各種字型和樣式，或使用我們的文字範本，讓您的影片充滿個性。\n"
 "· 直接在影片時間軸上新增及編輯字幕，並可選擇一鍵移動並調整字幕。"
 
-msgid "ccug_ASUS_CapCut_activity_app_deals_para4_pad"
+msgid "ccug_ASUS_NAV Editor_activity_app_deals_para4_pad"
 msgstr ""
 "文字和貼圖\n"
 "· 選擇各種字型和樣式，或使用我們的文字範本，讓您的影片充滿個性。\n"
 "· 直接在影片時間軸上新增及編輯字幕，並可選擇一鍵移動並調整字幕。"
 
-msgid "ccug_ASUS_CapCut_activity_app_deals_para5"
+msgid "ccug_ASUS_NAV Editor_activity_app_deals_para5"
 msgstr ""
 "特效和濾鏡\n"
 "· 使用我們反映最新趨勢的濾鏡，讓您的影片變得生動活潑。\n"
 "· 為您的內容注入數百種特效，例如故障閃爍、模糊和 3D。\n"
 "· 套用電影級濾鏡，或手動微調亮度、對比等設定。"
 
-msgid "ccug_ASUS_CapCut_activity_app_deals_para6"
+msgid "ccug_ASUS_NAV Editor_activity_app_deals_para6"
 msgstr ""
 "音樂和音效\n"
 "· 大量的精選音樂片段和音效，可以增強您的影片。\n"
 "· 直接從影片中輕鬆擷取音訊、片段及錄音。"
 
-msgid "ccug_ASUS_CapCut_activity_dowload"
+msgid "ccug_ASUS_NAV Editor_activity_dowload"
 msgstr "下載中..."
 
-msgid "ccug_ASUS_CapCut_activity_pageFIVE1"
-msgstr "取得 CapCut Pro 1 個月免費使用"
+msgid "ccug_ASUS_NAV Editor_activity_pageFIVE1"
+msgstr "取得 NAV Editor Pro 1 個月免費使用"
 
-msgid "ccug_ASUS_CapCut_activity_pageFIVE2"
-msgstr "在 ASUS PC 上首次下載 CapCut 時，可享有 1 個月的 Pro 免費使用權。"
+msgid "ccug_ASUS_NAV Editor_activity_pageFIVE2"
+msgstr "在 ASUS PC 上首次下載 NAV Editor 時，可享有 1 個月的 Pro 免費使用權。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFIVE3"
-msgstr "取得 CapCut Pro 6 個月免費使用"
+msgid "ccug_ASUS_NAV Editor_activity_pageFIVE3"
+msgstr "取得 NAV Editor Pro 6 個月免費使用"
 
-msgid "ccug_ASUS_CapCut_activity_pageFIVE4"
-msgstr "在 CapCut 桌面版應用程式上註冊，即可享用 6 個月的免費 Pro 使用"
+msgid "ccug_ASUS_NAV Editor_activity_pageFIVE4"
+msgstr "在 NAV Editor 桌面版應用程式上註冊，即可享用 6 個月的免費 Pro 使用"
 
-msgid "ccug_ASUS_CapCut_activity_pageFIVE5"
-msgstr "在 CapCut 桌面版應用程式上註冊，即可享用 1 個月的免費 Pro 使用"
+msgid "ccug_ASUS_NAV Editor_activity_pageFIVE5"
+msgstr "在 NAV Editor 桌面版應用程式上註冊，即可享用 1 個月的免費 Pro 使用"
 
-msgid "ccug_ASUS_CapCut_activity_pageFIVE6"
-msgstr "在 CapCut 桌面版應用程式上註冊，即可享用 6 個月的免費 Pro"
+msgid "ccug_ASUS_NAV Editor_activity_pageFIVE6"
+msgstr "在 NAV Editor 桌面版應用程式上註冊，即可享用 6 個月的免費 Pro"
 
-msgid "ccug_ASUS_CapCut_activity_pageFIVE7"
-msgstr "在 CapCut 桌面版應用程式上註冊，即可享用 1 個月的免費 Pro"
+msgid "ccug_ASUS_NAV Editor_activity_pageFIVE7"
+msgstr "在 NAV Editor 桌面版應用程式上註冊，即可享用 1 個月的免費 Pro"
 
-msgid "ccug_ASUS_CapCut_activity_pageFIVE8"
-msgstr "CapCut"
+msgid "ccug_ASUS_NAV Editor_activity_pageFIVE8"
+msgstr "NAV Editor"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR1"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR1"
 msgstr "活動不適用於您所在的國家或地區"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR10"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR10"
 msgstr "只需每月登入，即可取得免費 Pro。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR11"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR11"
 msgstr "恭喜"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR12"
-msgstr "現在您可以享用 1 個月的免費 Pro。請前往 CapCut 桌面版應用程式，開始創作。"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR12"
+msgstr "現在您可以享用 1 個月的免費 Pro。請前往 NAV Editor 桌面版應用程式，開始創作。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR13"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR13"
 msgstr "立即試用"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR14"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR14"
 msgstr "您的免費 Pro 已在路上"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR15"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR15"
 msgstr "由於需求量大，所以略有延遲。您的 1 個月免費 Pro 將很快自動送到您的帳號。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR16"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR16"
 msgstr "Pro 優惠無法使用"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR17"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR17"
 msgstr "免費 Pro 優惠不適用於您目前的帳號。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR18"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR18"
 msgstr "恭喜獲得 6 個月的免費 Pro 使用權"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR19"
-msgstr "您本月的 Pro 使用權現已生效。從下個月開始，每月登入一次 CapCut 桌面版應用程式，即可啟用一個月的 Pro。"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR19"
+msgstr "您本月的 Pro 使用權現已生效。從下個月開始，每月登入一次 NAV Editor 桌面版應用程式，即可啟用一個月的 Pro。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR2"
-msgstr "前往 CapCut 線上版了解詳情"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR2"
+msgstr "前往 NAV Editor 線上版了解詳情"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR20"
-msgstr "由於需求量大，所以略有延遲。您本月的免費 Pro 將很快自動送到您的帳號。從下個月開始，每月登入一次 CapCut 桌面版應用程式，即可啟用一個月的 Pro。"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR20"
+msgstr "由於需求量大，所以略有延遲。您本月的免費 Pro 將很快自動送到您的帳號。從下個月開始，每月登入一次 NAV Editor 桌面版應用程式，即可啟用一個月的 Pro。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR21"
-msgstr "重新啟動 CapCut 並重試"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR21"
+msgstr "重新啟動 NAV Editor 並重試"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR22"
-msgstr "專屬於 ASUS ProArt PC 使用者的 6 個月免費 CapCut Pro"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR22"
+msgstr "專屬於 ASUS ProArt PC 使用者的 6 個月免費 NAV Editor Pro"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR23"
-msgstr "每月登入 CapCut 桌面版應用程式一次，即可享用 6 個月的免費 Pro。如果您錯過登入，將無法取得該月的 Pro 使用權。"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR23"
+msgstr "每月登入 NAV Editor 桌面版應用程式一次，即可享用 6 個月的免費 Pro。如果您錯過登入，將無法取得該月的 Pro 使用權。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR24"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR24"
 msgstr "Pro 已享用月數：{number}"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR25"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR25"
 msgstr "啟用下個月 Pro 的登入期限：{date} 至 {end_date}"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR26"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR26"
 msgstr "您已享用過 {number} 個月的免費 Pro。該特別優惠現已過期。誠摯邀請您探索我們的免費功能，或透過我們的 Pro 方案進一步發揮您的創造力。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR3"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR3"
 msgstr "開始"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR4"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR4"
 msgstr "活動已結束"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR5"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR5"
 msgstr "網路錯誤"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR6"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR6"
 msgstr "重新整理頁面"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR7"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR7"
 msgstr "確定"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR8"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR8"
 msgstr "若要啟用免費 Pro，請在首次啟動後的 7 天內完成註冊。"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR9"
-msgstr "在 CapCut 桌面版應用程式上註冊，即可享用 <color>6 個月的免費 Pro</color>"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR9"
+msgstr "在 NAV Editor 桌面版應用程式上註冊，即可享用 <color>6 個月的免費 Pro</color>"
 
-msgid "ccug_ASUS_CapCut_activity_pageFOUR9_added"
+msgid "ccug_ASUS_NAV Editor_activity_pageFOUR9_added"
 msgstr ""
-"在 CapCut 桌面版應用程式上註冊\\n"
+"在 NAV Editor 桌面版應用程式上註冊\\n"
 "即可享用 <color>6 個月的免費 Pro</color>"
 
-msgid "ccug_ASUS_CapCut_activity_pageONE1"
+msgid "ccug_ASUS_NAV Editor_activity_pageONE1"
 msgstr ""
 "全功能桌面影片編輯器\\n"
 "讓所有人隨時隨地創作任何內容。"
 
-msgid "ccug_ASUS_CapCut_activity_pageONE2"
+msgid "ccug_ASUS_NAV Editor_activity_pageONE2"
 msgstr "無法下載？<link>按這裡重試<linkend>。"
 
-msgid "ccug_ASUS_CapCut_activity_pageONE2_pad"
+msgid "ccug_ASUS_NAV Editor_activity_pageONE2_pad"
 msgstr "無法下載？<link>點擊這裡重試<linkend>。"
 
-msgid "ccug_ASUS_CapCut_activity_pageONE3"
-msgstr "在 CapCut 桌面版應用程式上註冊，即可享用 <color>1 個月的免費 Pro</color>"
+msgid "ccug_ASUS_NAV Editor_activity_pageONE3"
+msgstr "在 NAV Editor 桌面版應用程式上註冊，即可享用 <color>1 個月的免費 Pro</color>"
 
-msgid "ccug_ASUS_CapCut_activity_pageONE3_added"
+msgid "ccug_ASUS_NAV Editor_activity_pageONE3_added"
 msgstr ""
-"在 CapCut 桌面版應用程式上註冊\\n"
+"在 NAV Editor 桌面版應用程式上註冊\\n"
 "即可享用 <color>1 個月的免費 Pro</color>"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN1"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN1"
 msgstr "自動字幕"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN10"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN10"
 msgstr "透過腳本，輕鬆編輯影片"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN2"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN2"
 msgstr "有效率地產生影片字幕"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN3"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN3"
 msgstr "特效"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN4"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN4"
 msgstr "輕鬆使用多種特效"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN5"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN5"
 msgstr "轉場"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN6"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN6"
 msgstr "平順地套用動態轉場"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN7"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN7"
 msgstr "修飾"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN8"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN8"
 msgstr "毫不費力地進行輕微修飾"
 
-msgid "ccug_ASUS_CapCut_activity_pageSEVEN9"
+msgid "ccug_ASUS_NAV Editor_activity_pageSEVEN9"
 msgstr "口播剪輯"
 
-msgid "ccug_ASUS_CapCut_activity_pageSIX1"
-msgstr "CapCut 桌面應用程式：編輯更輕鬆"
+msgid "ccug_ASUS_NAV Editor_activity_pageSIX1"
+msgstr "NAV Editor 桌面應用程式：編輯更輕鬆"
 
-msgid "ccug_ASUS_CapCut_activity_pageSIX2"
+msgid "ccug_ASUS_NAV Editor_activity_pageSIX2"
 msgstr "全功能桌面影片編輯器，讓所有人隨時隨地創作任何內容。"
 
-msgid "ccug_ASUS_CapCut_activity_pageSIX3"
-msgstr "CapCut 桌面應用程式是全功能桌面影片編輯器，讓所有人隨時隨地創作任何內容。"
+msgid "ccug_ASUS_NAV Editor_activity_pageSIX3"
+msgstr "NAV Editor 桌面應用程式是全功能桌面影片編輯器，讓所有人隨時隨地創作任何內容。"
 
-msgid "ccug_ASUS_CapCut_activity_pageTHREE1"
+msgid "ccug_ASUS_NAV Editor_activity_pageTHREE1"
 msgstr "關於活動"
 
-msgid "ccug_ASUS_CapCut_activity_pageTHREE2"
+msgid "ccug_ASUS_NAV Editor_activity_pageTHREE2"
 msgstr "1. 在您自願參與本活動之前，請仔細閱讀規則及相關條款。一旦參與本活動，即代表您已閱讀、瞭解且同意所有規則。"
 
-msgid "ccug_ASUS_CapCut_activity_pageTHREE3"
-msgstr "2. 在 MyASUS 上找到此活動，然後從那裡前往 CapCut 桌面版應用程式註冊，即可獲得 1 個月的 CapCut Pro 免費使用。"
+msgid "ccug_ASUS_NAV Editor_activity_pageTHREE3"
+msgstr "2. 在 MyASUS 上找到此活動，然後從那裡前往 NAV Editor 桌面版應用程式註冊，即可獲得 1 個月的 NAV Editor Pro 免費使用。"
 
-msgid "ccug_ASUS_CapCut_activity_pageTHREE4"
-msgstr "3. 只有從未在 PC 上安裝過 CapCut 桌面版應用程式的使用者才能以新使用者身分參與此活動。每位新使用者只能領取一次免費的 CapCut Pro 優惠。"
+msgid "ccug_ASUS_NAV Editor_activity_pageTHREE4"
+msgstr "3. 只有從未在 PC 上安裝過 NAV Editor 桌面版應用程式的使用者才能以新使用者身分參與此活動。每位新使用者只能領取一次免費的 NAV Editor Pro 優惠。"
 
-msgid "ccug_ASUS_CapCut_activity_pageTHREE5"
-msgstr "4. 如果您在首次啟動 CapCut 桌面版應用程式後 7 天內註冊，免費的 Pro 將自動啟用。此優惠在此期限結束後到期。"
+msgid "ccug_ASUS_NAV Editor_activity_pageTHREE5"
+msgstr "4. 如果您在首次啟動 NAV Editor 桌面版應用程式後 7 天內註冊，免費的 Pro 將自動啟用。此優惠在此期限結束後到期。"
 
-msgid "ccug_ASUS_CapCut_activity_pageTHREE6"
+msgid "ccug_ASUS_NAV Editor_activity_pageTHREE6"
 msgstr "5. 禁止從事任何影響活動資料的不公平行為。這包括但不限於下載非官方用戶端；利用模擬器、外掛程式、作弊工具或任何未經授權的工具掃描、下載、安裝、註冊、登入、贈送禮物、領取獎金、提領資金或參與活動；代表他人領取獎品；建立多個帳號；篡改裝置資料；買賣帳號或平台認定的任何其他不當方式。最終結果將取決於平台的資料記錄。如發現異常或疑似違規資料，平台有權忽略該資料，並可對違規使用者追究法律責任。"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO1"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO1"
 msgstr "專業調色"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO10"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO10"
 msgstr "閃耀"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO2"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO2"
 msgstr "曲線和色輪"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO3"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO3"
 msgstr "潤飾"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO4"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO4"
 msgstr "膚質均勻"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO5"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO5"
 msgstr "改善影像品質"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO6"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO6"
 msgstr "減少影像雜訊"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO7"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO7"
 msgstr "豐富的文字裝飾"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO8"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO8"
 msgstr "彩虹水滴"
 
-msgid "ccug_ASUS_CapCut_activity_pageTWO9"
+msgid "ccug_ASUS_NAV Editor_activity_pageTWO9"
 msgstr "動畫和特效"
 
 msgid "ccug_app2pc26_PC_toast_draft"
@@ -3976,25 +3976,25 @@ msgid "ccug_app2pcV3_editor_space"
 msgstr "取得桌面版應用程式，<a>即可獲得 10 GB 空間儲存容量</a>"
 
 msgid "ccug_app2pcV3_edm_desktop_subject"
-msgstr "想在更大的螢幕上編輯嗎？試用 CapCut 桌面版應用程式。"
+msgstr "想在更大的螢幕上編輯嗎？試用 NAV Editor 桌面版應用程式。"
 
 msgid "ccug_app2pcV3_edm_pro_link"
-msgstr "取得 CapCut 桌面版"
+msgstr "取得 NAV Editor 桌面版"
 
 msgid "ccug_app2pcV3_edm_pro_para1"
-msgstr "在您的桌面下載 CapCut Pro，即可免費暢享 {x} 天 Pro！"
+msgstr "在您的桌面下載 NAV Editor Pro，即可免費暢享 {x} 天 Pro！"
 
 msgid "ccug_app2pcV3_edm_pro_para2"
 msgstr "只需在您的電腦上開啟下方連結，即可安裝，立即開始享受！"
 
 msgid "ccug_app2pcV3_edm_pro_subject"
-msgstr "取得 CapCut 桌面版應用程式，即可免費使用 {x} 天 Pro"
+msgstr "取得 NAV Editor 桌面版應用程式，即可免費使用 {x} 天 Pro"
 
 msgid "ccug_app2pcV3_edm_space_para1"
-msgstr "在您的桌面下載 CapCut，即可免費暢享 10 GB 空間儲存容量！"
+msgstr "在您的桌面下載 NAV Editor，即可免費暢享 10 GB 空間儲存容量！"
 
 msgid "ccug_app2pcV3_edm_space_subject"
-msgstr "取得 CapCut 桌面版應用程式，即可獲得 10 GB 免費空間儲存容量"
+msgstr "取得 NAV Editor 桌面版應用程式，即可獲得 10 GB 免費空間儲存容量"
 
 msgid "ccug_app2pcV3_entry_aiDesign"
 msgstr "設計工作室"
@@ -4030,7 +4030,7 @@ msgid "ccug_app2pcV3_msg_pro_sub"
 msgstr "在行動版、桌面版和網頁版，隨時使用 Pro。"
 
 msgid "ccug_app2pcV3_msg_pro_title"
-msgstr "取得 CapCut 桌面版應用程式，即可獲得免費 Pro"
+msgstr "取得 NAV Editor 桌面版應用程式，即可獲得免費 Pro"
 
 msgid "ccug_app2pcV3_nth_H5_sub"
 msgstr "螢幕更大，成果更優。"
@@ -4117,19 +4117,19 @@ msgid "ccug_app2pcV3_pro_Lpg_abtBfore"
 msgstr "加入前：請務必先閱讀活動規則與條款。參加即表示您確認了解並接受所有規範。"
 
 msgid "ccug_app2pcV3_pro_Lpg_abtEligible"
-msgstr "參與資格：桌面版的新使用者，或過去一個月內未曾使用 CapCut 桌面版應用程式的任何人。請注意：分享您的下載連結並不會讓其他人可以領取此優惠。"
+msgstr "參與資格：桌面版的新使用者，或過去一個月內未曾使用 NAV Editor 桌面版應用程式的任何人。請注意：分享您的下載連結並不會讓其他人可以領取此優惠。"
 
 msgid "ccug_app2pcV3_pro_Lpg_abtHonest"
 msgstr "誠實參與：禁止任何形式的作弊或企圖操弄系統的行為。我們將審查所有參與名單，任何不誠實的參與行為都將被取消資格。我們亦保留必要時採取進一步行動的權利。"
 
 msgid "ccug_app2pcV3_pro_Lpg_abtHowTo"
-msgstr "如何領取：透過連結下載 CapCut 桌面版應用程式，並使用與行動版應用程式相同的帳號登入，即可獲得免費 Pro。名額有限，先到先得。"
+msgstr "如何領取：透過連結下載 NAV Editor 桌面版應用程式，並使用與行動版應用程式相同的帳號登入，即可獲得免費 Pro。名額有限，先到先得。"
 
 msgid "ccug_app2pcV3_pro_Lpg_btn"
 msgstr "立即下載"
 
 msgid "ccug_app2pcV3_pro_Lpg_sub"
-msgstr "下載 CapCut 桌面版應用程式，並使用您的手機帳號登入，即可在行動版、桌面和網頁版上免費解鎖 Pro 功能。"
+msgstr "下載 NAV Editor 桌面版應用程式，並使用您的手機帳號登入，即可在行動版、桌面和網頁版上免費解鎖 Pro 功能。"
 
 msgid "ccug_app2pcV3_pro_Lpg_title"
 msgstr "立即領取您的 {x} 天免費 Pro"
@@ -4192,10 +4192,10 @@ msgid "ccug_app2pcV3_space_H5_whyPC_title4"
 msgstr "專業級品質的成果"
 
 msgid "ccug_app2pcV3_space_Lpg_abtHowTo"
-msgstr "如何領取：透過連結下載 CapCut 桌面版應用程式，並使用與行動版應用程式相同的帳號登入，即可獲得免費儲存容量。名額有限，先到先得。"
+msgstr "如何領取：透過連結下載 NAV Editor 桌面版應用程式，並使用與行動版應用程式相同的帳號登入，即可獲得免費儲存容量。名額有限，先到先得。"
 
 msgid "ccug_app2pcV3_space_Lpg_sub"
-msgstr "下載 CapCut 桌面版應用程式，並使用您的應用程式帳號登入，即可解鎖 10 GB 空間儲存容量，在行動版、桌面版與網頁版之間同步您的專案。"
+msgstr "下載 NAV Editor 桌面版應用程式，並使用您的應用程式帳號登入，即可解鎖 10 GB 空間儲存容量，在行動版、桌面版與網頁版之間同步您的專案。"
 
 msgid "ccug_app2pcV3_space_Lpg_title"
 msgstr "領取免費的 10 GB 空間儲存容量"
@@ -4274,11 +4274,11 @@ msgstr "Seedream 4.0"
 
 msgid "ccug_app_user_survey_desktopApp_detail"
 msgstr ""
-"本調查是為了瞭解您的 CapCut 桌面版應用程式使用體驗，您的回答將幫助我們改善產品。完成本調查需要約三分鐘。\n"
+"本調查是為了瞭解您的 NAV Editor 桌面版應用程式使用體驗，您的回答將幫助我們改善產品。完成本調查需要約三分鐘。\n"
 "您的回答內容均予保密，且僅供研究之用。參與本調查須遵守我們的《服務條款》和《隱私權政策》。本調查為自願參與。"
 
 msgid "ccug_app_user_survey_desktopApp_inbox_content"
-msgstr "歡迎參與調查，讓我們知道您是如何得知 CapCut 桌面版應用程式的。您的寶貴意見將幫助我們成長！"
+msgstr "歡迎參與調查，讓我們知道您是如何得知 NAV Editor 桌面版應用程式的。您的寶貴意見將幫助我們成長！"
 
 msgid "ccug_app_user_survey_desktopApp_inbox_title1"
 msgstr "我們希望聽到您的意見和想法"
@@ -4287,7 +4287,7 @@ msgid "ccug_app_user_survey_desktopApp_inbox_title2"
 msgstr "幫助我們改進"
 
 msgid "ccug_app_user_survey_desktopApp_inbox_title3"
-msgstr "請問您是如何得知 CapCut 桌面版應用程式？"
+msgstr "請問您是如何得知 NAV Editor 桌面版應用程式？"
 
 msgid "ccug_app_user_survey_desktopApp_question1"
 msgstr ""
@@ -4311,25 +4311,25 @@ msgstr ""
 
 msgid "ccug_app_user_survey_desktopApp_question3"
 msgstr ""
-"您是如何得知 CapCut 桌面版應用程式的？(可複選)\n"
+"您是如何得知 NAV Editor 桌面版應用程式的？(可複選)\n"
 "朋友或同事推薦\n"
-"在 TikTok 上注意到使用 CapCut 範本的類似影片\n"
+"在 TikTok 上注意到使用 NAV Editor 範本的類似影片\n"
 "在瀏覽器 (Chrome 等) 上搜尋編輯工具\n"
 "社群媒體平台 (YouTube、TikTok 等) 上的網紅推薦\n"
 "應用程式商店推薦\n"
-"CapCut 行動版應用程式內的促銷\n"
+"NAV Editor 行動版應用程式內的促銷\n"
 "其他"
 
 msgid "ccug_app_user_survey_desktopApp_question4"
 msgstr ""
-"您是從哪裡下載 CapCut 桌面版應用程式？\n"
+"您是從哪裡下載 NAV Editor 桌面版應用程式？\n"
 "PC 應用程式商店 (Microsoft Store、Apple Store 等)\n"
-"CapCut 官方網站\n"
+"NAV Editor 官方網站\n"
 "第三方軟體下載網站"
 
 msgid "ccug_app_user_survey_desktopApp_question5"
 msgstr ""
-"是什麼讓 CapCut 桌面版應用程式在眾多桌面編輯應用程式中脫穎而出？\n"
+"是什麼讓 NAV Editor 桌面版應用程式在眾多桌面編輯應用程式中脫穎而出？\n"
 "豐富的免費文字樣式、動畫與轉場效果\n"
 "免費編輯功能\n"
 "進階 Pro 訂閱功能\n"
@@ -4338,7 +4338,7 @@ msgstr ""
 
 msgid "ccug_app_user_survey_desktopApp_question6"
 msgstr ""
-"在編輯過程中，您會使用哪些產品或平台搭配 CapCut 桌面版應用程式？(可複選)\n"
+"在編輯過程中，您會使用哪些產品或平台搭配 NAV Editor 桌面版應用程式？(可複選)\n"
 "Adobe 套裝軟體 (Photoshop、After Effects 等)\n"
 "影像編輯軟體 (DaVinci Resolve 等)\n"
 "雲端儲存服務 (Dropbox、Google 雲端硬碟等)\n"
@@ -4349,7 +4349,7 @@ msgstr ""
 "其他"
 
 msgid "ccug_app_user_survey_desktopApp_title"
-msgstr "CapCut 桌面版應用程式使用者調查"
+msgstr "NAV Editor 桌面版應用程式使用者調查"
 
 msgid "ccug_ccpc2dreamina_exst_btn"
 msgstr "立即領取"
@@ -4415,34 +4415,34 @@ msgid "ccug_pad_PC_btmL_sub"
 msgstr "快速、免費、便攜。"
 
 msgid "ccug_pad_PC_btmL_title"
-msgstr "CapCut Pad"
+msgstr "NAV Editor Pad"
 
 msgid "ccug_pad_PC_expTT_title"
-msgstr "CapCut Pad：隨時隨地，輕鬆編輯。"
+msgstr "NAV Editor Pad：隨時隨地，輕鬆編輯。"
 
 msgid "ccug_pad_PC_inbox_sub"
 msgstr "現在您可以在平板上使用進階桌面工具。優惠期間免費享用！"
 
 msgid "ccug_pad_PC_inbox_title"
-msgstr "試用 CapCut Pad 😎"
+msgstr "試用 NAV Editor Pad 😎"
 
 msgid "ccug_pad_PC_shareTT_sub"
 msgstr "無論身在何處，都能編輯假期內容。"
 
 msgid "ccug_pad_PC_shareTT_title"
-msgstr "試用 CapCut Pad"
+msgstr "試用 NAV Editor Pad"
 
 msgid "ccug_pad_PC_shareYTB_sub"
 msgstr "無論身在何處，都能編輯假期影片。"
 
 msgid "ccug_pad_PC_shareYTB_title"
-msgstr "試用 CapCut Pad"
+msgstr "試用 NAV Editor Pad"
 
 msgid "ccug_pad_PC_topR_sub"
 msgstr "隨時隨地編輯假期內容"
 
 msgid "ccug_pad_PC_topR_title"
-msgstr "試用 CapCut Pad"
+msgstr "試用 NAV Editor Pad"
 
 msgid "ccug_pc2dreamina_imageGenerator"
 msgstr "AI 影像產生器"
@@ -4457,7 +4457,7 @@ msgid "ccug_pc_co_wps_banner_title"
 msgstr "辦公室套件"
 
 msgid "ccug_pc_co_wps_promospot_desc"
-msgstr "CapCut 是全功能影片編輯器，讓所有人可以隨時隨地創作。這個工具提供腳本轉影片、文字轉語音、自動字幕等功能，讓編輯過程順暢簡單。"
+msgstr "NAV Editor 是全功能影片編輯器，讓所有人可以隨時隨地創作。這個工具提供腳本轉影片、文字轉語音、自動字幕等功能，讓編輯過程順暢簡單。"
 
 msgid "ccug_pc_co_wps_promospot_point1"
 msgstr "功能強大、介面人性化"
@@ -4526,7 +4526,7 @@ msgid "ccug_web_wtsNew_aividmk2_title"
 msgstr "升級版影片工作室登場"
 
 msgid "ccxtt_share_joinActivity_body1"
-msgstr "加入<a style='color:#00c1cd' href=\"%1\">分享到 TikTok 活動</a>以贏得個人資料相框、TikTok 推廣優惠券，以及 CapCut Pro！"
+msgstr "加入<a style='color:#00c1cd' href=\"%1\">分享到 TikTok 活動</a>以贏得個人資料相框、TikTok 推廣優惠券，以及 NAV Editor Pro！"
 
 msgid "ccxtt_share_joinActivitytoast"
 msgstr "您已加入活動！您分享到 TikTok 的所有 1 分鐘以上發佈內容皆屬於您的活動進度。"
@@ -4598,7 +4598,7 @@ msgstr ""
 msgid "changelog_200"
 msgstr ""
 "我們已推出並升級了一些功能，有助於您製作更精彩的影片\n"
-"1. 您現在可以透過桌上型電腦和行動裝置，存取 CapCut 雲端空間上的專案。\n"
+"1. 您現在可以透過桌上型電腦和行動裝置，存取 NAV Editor 雲端空間上的專案。\n"
 "2. 自動字幕現在支援義大利文、法文、土耳其文、中文、荷蘭文、越南文、泰文、馬來文和羅馬尼亞文。\n"
 "3. 推出「分割場景」功能，按一下滑鼠右鍵即可試用，您可以在視訊軌和材料面板分割視訊的場景，讓您的再創作更有效率。\n"
 "4. 您現在可以在本機復原匯入材料和刪除材料。\n"
@@ -4672,7 +4672,7 @@ msgid "check_pro_date"
 msgstr "檢查您的 Pro 到期日並管理訂閱"
 
 msgid "check_temple_for_potential_issues"
-msgstr "在發佈到 CapCut 之前，檢查您的範本所用的音樂是否存在潛在的版權問題"
+msgstr "在發佈到 NAV Editor 之前，檢查您的範本所用的音樂是否存在潛在的版權問題"
 
 msgid "checking_pc_stickers"
 msgstr "上傳中..."
@@ -4777,10 +4777,10 @@ msgid "click_start_watch_video"
 msgstr "播放並預覽"
 
 msgid "click_submit_data_log"
-msgstr "點擊 [送出] 後，包括記錄和當機資料在內的資料就會傳送到 CapCut，以協助解決問題、改進我們的服務，唯須遵守我們的"
+msgstr "點擊 [送出] 後，包括記錄和當機資料在內的資料就會傳送到 NAV Editor，以協助解決問題、改進我們的服務，唯須遵守我們的"
 
 msgid "click_submit_data_log_pad"
-msgstr "點擊「提交」後，包括記錄和當機資料在內的資料就會傳送到 CapCut，以協助解決問題、改善我們的服務，唯須遵守我們的"
+msgstr "點擊「提交」後，包括記錄和當機資料在內的資料就會傳送到 NAV Editor，以協助解決問題、改善我們的服務，唯須遵守我們的"
 
 msgid "click_to_add_keyframes"
 msgstr "您可以新增關鍵影格至影片。試試看！"
@@ -4837,13 +4837,13 @@ msgid "clipping_does_support_cutting"
 msgstr "無法切除匯出的影片"
 
 msgid "clipping_installed_fonts"
-msgstr "CapCut 已安裝的字型"
+msgstr "NAV Editor 已安裝的字型"
 
 msgid "clipping_presets"
 msgstr "預設組"
 
 msgid "clipping_pro"
-msgstr "CapCut"
+msgstr "NAV Editor"
 
 msgid "clips_amount_template"
 msgstr "片段"
@@ -4933,7 +4933,7 @@ msgid "cold_whiteness"
 msgstr "冷白色"
 
 msgid "collaboration_version_more_brand_resources"
-msgstr "您最多可以免費新增 %1 個品牌素材。請加入 CapCut Pro 以新增更多品牌素材。"
+msgstr "您最多可以免費新增 %1 個品牌素材。請加入 NAV Editor Pro 以新增更多品牌素材。"
 
 msgid "collaborator_space"
 msgstr "協作者"
@@ -5045,14 +5045,14 @@ msgstr "商業音樂"
 
 msgid "commercial_music_all_users_tt"
 msgstr ""
-"CapCut 音效資料庫中的商業音樂可供所有使用者使用。\n"
-"您已預先取得授權，可在 CapCut 和 TikTok 的廣告影片中使用「商業音樂」。"
+"NAV Editor 音效資料庫中的商業音樂可供所有使用者使用。\n"
+"您已預先取得授權，可在 NAV Editor 和 TikTok 的廣告影片中使用「商業音樂」。"
 
 msgid "commercial_music_sounds_worldwide_library"
-msgstr "「商業音樂」精選了全球超過 500,000 種不同風格和流派的音樂。所有「商業音樂」都經過預先授權，可在 CapCut 和 TikTok 平台上用於商業用途，因此 CapCut 使用者無需經歷自行取得授權的冗長程序。"
+msgstr "「商業音樂」精選了全球超過 500,000 種不同風格和流派的音樂。所有「商業音樂」都經過預先授權，可在 NAV Editor 和 TikTok 平台上用於商業用途，因此 NAV Editor 使用者無需經歷自行取得授權的冗長程序。"
 
 msgid "commercial_purposes_use_original_music"
-msgstr "請注意，CapCut 尚未授權將此音樂用於商業目的。如果您選擇在有機或商業內容中使用原創音樂，請諮詢您的法務團隊，確保您已取得適當授權。"
+msgstr "請注意，NAV Editor 尚未授權將此音樂用於商業目的。如果您選擇在有機或商業內容中使用原創音樂，請諮詢您的法務團隊，確保您已取得適當授權。"
 
 msgid "commercial_stickers_pc"
 msgstr "商業"
@@ -5070,25 +5070,25 @@ msgid "complete_the_cancellation"
 msgstr "請進入 Google Play 取消"
 
 msgid "completed_payment_choose_exporting"
-msgstr "您已成為 CapCut Pro 訂閱者。是否要繼續匯出影片？"
+msgstr "您已成為 NAV Editor Pro 訂閱者。是否要繼續匯出影片？"
 
 msgid "completed_payment_choose_whether_continue"
-msgstr "您已成為 CapCut Pro 訂閱者。是否要繼續編輯影片？"
+msgstr "您已成為 NAV Editor Pro 訂閱者。是否要繼續編輯影片？"
 
-msgid "compliance_button1_phase1_capcut_PC"
+msgid "compliance_button1_phase1_nav-editor_PC"
 msgstr "知道了"
 
-msgid "compliance_button1_phase2_capcut_PC"
-msgstr "關閉 CapCut"
+msgid "compliance_button1_phase2_nav-editor_PC"
+msgstr "關閉 NAV Editor"
 
-msgid "compliance_button2_phase1_capcut_PC"
+msgid "compliance_button2_phase1_nav-editor_PC"
 msgstr "取消"
 
-msgid "compliance_button2_phase2_capcut_PC"
+msgid "compliance_button2_phase2_nav-editor_PC"
 msgstr "取消"
 
 msgid "compliance_delete_account_instruction1"
-msgstr "帳號一經刪除，即無法再用於登入 CapCut 網頁版、CapCut 行動版、CapCut 桌面版、Dreamina、CapCut Commerce Pro，或與此帳號綁定的任何其他服務。"
+msgstr "帳號一經刪除，即無法再用於登入 NAV Editor 網頁版、NAV Editor 行動版、NAV Editor 桌面版、Dreamina、NAV Editor Commerce Pro，或與此帳號綁定的任何其他服務。"
 
 msgid "compliance_delete_account_instruction2"
 msgstr "您將無法存取已上傳或已發佈的所有內容。"
@@ -5097,7 +5097,7 @@ msgid "compliance_delete_account_instruction3"
 msgstr "已購買的項目或付費服務無法退款。"
 
 msgid "compliance_delete_account_instruction4"
-msgstr "CapCut 錢包中任何未領取的餘額將被沒收。請先提領所有資金，再刪除您的帳號。"
+msgstr "NAV Editor 錢包中任何未領取的餘額將被沒收。請先提領所有資金，再刪除您的帳號。"
 
 msgid "compliance_delete_account_instruction5"
 msgstr "透過活動獲得的權益 (例如禮物卡) 將無法再使用。"
@@ -5117,17 +5117,17 @@ msgstr "我們已驗證您的帳號並將繼續刪除作業。請仔細檢查以
 msgid "compliance_delete_account_title"
 msgstr "刪除帳號？"
 
-msgid "compliance_highlight_phase1_capcut_PC"
+msgid "compliance_highlight_phase1_nav-editor_PC"
 msgstr "法規遵循要求"
 
-msgid "compliance_highlight_phase2_capcut_PC"
+msgid "compliance_highlight_phase2_nav-editor_PC"
 msgstr "法規遵循要求"
 
-msgid "compliance_link_phase1_capcut_PC"
-msgstr "連結：https://www.capcut.com/legal/webform/privacy-request/en"
+msgid "compliance_link_phase1_nav-editor_PC"
+msgstr "連結：https://www.nav-editor.com/legal/webform/privacy-request/en"
 
-msgid "compliance_link_phase2_capcut_PC"
-msgstr "連結：https://www.capcut.com/legal/webform/privacy-request/en"
+msgid "compliance_link_phase2_nav-editor_PC"
+msgstr "連結：https://www.nav-editor.com/legal/webform/privacy-request/en"
 
 msgid "compliance_pc_age_popup_button_appeal"
 msgstr "申訴"
@@ -5143,7 +5143,7 @@ msgstr "知道了"
 
 msgid "compliance_pc_age_popup_desc_accountloggedout"
 msgstr ""
-"您的帳號已被禁用，並將於 %1 刪除，因為您似乎不符合使用 CapCut 的年齡要求。如果您認為其中有誤，請在 %2 之前透過 CapCut 行動應用程式提出申訴。\n"
+"您的帳號已被禁用，並將於 %1 刪除，因為您似乎不符合使用 NAV Editor 的年齡要求。如果您認為其中有誤，請在 %2 之前透過 NAV Editor 行動應用程式提出申訴。\n"
 "如有需要，您可以使用%3下載自己的資料。\n"
 "如果您已訂閱：\n"
 "- iOS/macOS 使用者：請透過 App Store 取消自動續訂，否則您的訂閱將繼續續訂。\n"
@@ -5151,7 +5151,7 @@ msgstr ""
 
 msgid "compliance_pc_age_popup_desc_accountremoved"
 msgstr ""
-"您的帳號已被禁用，並將於 %1 刪除，因為您似乎不符合使用 CapCut 的年齡要求。如有需要，您可以使用%2下載自己的資料。如果您已訂閱：\n"
+"您的帳號已被禁用，並將於 %1 刪除，因為您似乎不符合使用 NAV Editor 的年齡要求。如有需要，您可以使用%2下載自己的資料。如果您已訂閱：\n"
 "- iOS/macOS 使用者：請透過 App Store 取消自動續訂，否則您的訂閱將繼續續訂。\n"
 "- 其他使用者：您的訂閱續訂將自動停止。"
 
@@ -5165,7 +5165,7 @@ msgstr ""
 "- 其他使用者：您將在 7 天內收到退款。"
 
 msgid "compliance_pc_age_popup_desc_fillindateofbirth"
-msgstr "若要繼續使用 CapCut，您需要先填寫出生日期。您的生日不會公開顯示。"
+msgstr "若要繼續使用 NAV Editor，您需要先填寫出生日期。您的生日不會公開顯示。"
 
 msgid "compliance_pc_age_popup_desc_thislink"
 msgstr "這個連結"
@@ -5185,17 +5185,17 @@ msgstr "填寫您的出生日期"
 msgid "compliance_pc_age_popup_toast_ageinfosubmitted"
 msgstr "年齡資訊已提交"
 
-msgid "compliance_text__phase1_capcut_PC"
-msgstr "由於<b>法規遵循要求</b>，您所在的地區無法使用這項服務，如要管理您的資料，請按一下<a href=\\\"https://www.capcut.com/legal/webform/privacy-request/en\\\">這裡</a>。由於<b>法規遵循要求</b>，您所在的地區無法使用這項服務，如要管理您的資料，請按一下<a href=\\\"https://www.capcut.com/legal/webform/privacy-request/en\\\">這裡</a>。由於<b>法規遵循要求</b>，您所在的地區無法使用這項服務，如要管理您的資料，請按一下<a href=\\\"https://www.capcut.com/legal/webform/privacy-request/en\\\">這裡</a>。如有其他問題，請透過 capcut.support@bytedance.com 與我們聯絡。"
+msgid "compliance_text__phase1_nav-editor_PC"
+msgstr "由於<b>法規遵循要求</b>，您所在的地區無法使用這項服務，如要管理您的資料，請按一下<a href=\\\"https://www.nav-editor.com/legal/webform/privacy-request/en\\\">這裡</a>。由於<b>法規遵循要求</b>，您所在的地區無法使用這項服務，如要管理您的資料，請按一下<a href=\\\"https://www.nav-editor.com/legal/webform/privacy-request/en\\\">這裡</a>。由於<b>法規遵循要求</b>，您所在的地區無法使用這項服務，如要管理您的資料，請按一下<a href=\\\"https://www.nav-editor.com/legal/webform/privacy-request/en\\\">這裡</a>。如有其他問題，請透過 nav-editor.support@bytedance.com 與我們聯絡。"
 
-msgid "compliance_text__phase2_capcut_PC"
-msgstr "2025 年 1 月 19 日生效的一項法律禁止美國使用者使用 CapCut。在這項法律廢除之前，您將無法存取 CapCut。我們將繼續抗告這項違憲禁令，並盡快恢復服務。<b><a style='color:#00c1cd;text-decoration:none' href='https://www.capcut.com/clause/capcut-us-compliance-page'>了解更多</a></b>"
+msgid "compliance_text__phase2_nav-editor_PC"
+msgstr "2025 年 1 月 19 日生效的一項法律禁止美國使用者使用 NAV Editor。在這項法律廢除之前，您將無法存取 NAV Editor。我們將繼續抗告這項違憲禁令，並盡快恢復服務。<b><a style='color:#00c1cd;text-decoration:none' href='https://www.nav-editor.com/clause/nav-editor-us-compliance-page'>了解更多</a></b>"
 
-msgid "compliance_title_phase1_capcut_PC"
+msgid "compliance_title_phase1_nav-editor_PC"
 msgstr "温馨提示"
 
-msgid "compliance_title_phase2_capcut_PC"
-msgstr "CapCut 無法使用"
+msgid "compliance_title_phase2_nav-editor_PC"
+msgstr "NAV Editor 無法使用"
 
 msgid "compound_fragment_dismiss_failed"
 msgstr "無法關閉複合式片段"
@@ -5264,10 +5264,10 @@ msgid "consider_again"
 msgstr "以後再說"
 
 msgid "contact_group_creator_subscribe_collaboration_version_enjoy_resources"
-msgstr "您最多可以免費新增 %1 個品牌素材。請聯絡空間擁有者 %2 加入 CapCut Pro 以新增更多品牌素材。"
+msgstr "您最多可以免費新增 %1 個品牌素材。請聯絡空間擁有者 %2 加入 NAV Editor Pro 以新增更多品牌素材。"
 
 msgid "contains_lower_version_mobile_draft"
-msgstr "您的資料夾包含使用舊版 CapCut 行動版建立的專案。"
+msgstr "您的資料夾包含使用舊版 NAV Editor 行動版建立的專案。"
 
 msgid "contains_not_support_download_draft"
 msgstr "不支援的專案"
@@ -5372,7 +5372,7 @@ msgid "copy_successfully"
 msgstr "已拷貝"
 
 msgid "copy_this_password_cc_cloud"
-msgstr "拷貝邀請連結並開啟最新版的 CapCut 以加入空間「%3」$ %1 $。此連結於 %2 到期。"
+msgstr "拷貝邀請連結並開啟最新版的 NAV Editor 以加入空間「%3」$ %1 $。此連結於 %2 到期。"
 
 msgid "copy_to_draft"
 msgstr "拷貝到專案"
@@ -5474,7 +5474,7 @@ msgid "credits_pc"
 msgstr "片尾"
 
 msgid "cribe_collaboration_version_enjoy_resources"
-msgstr "您最多可以免費新增 %1 個品牌素材。請聯絡空間擁有者 %2 加入 CapCut Pro 以新增更多品牌素材。"
+msgstr "您最多可以免費新增 %1 個品牌素材。請聯絡空間擁有者 %2 加入 NAV Editor Pro 以新增更多品牌素材。"
 
 msgid "croatian_pc"
 msgstr "克羅埃西亞文"
@@ -5573,7 +5573,7 @@ msgid "custome_rate"
 msgstr "自定"
 
 msgid "customer_service_message_pc"
-msgstr "CapCut 團隊"
+msgstr "NAV Editor 團隊"
 
 msgid "customer_success"
 msgstr "客戶成功"
@@ -5765,7 +5765,7 @@ msgid "detected_that_the_current_draft_contains"
 msgstr "目前的專案未含任何資訊"
 
 msgid "detected_the_video_card_is_disabled_and_the_clipping_performance_reduced_enable_the_video_card_in_the_device_manager_restart_the_clipping_to_take_effect_after_setting"
-msgstr "偵測到目前的裝置不允許使用顯示卡，編輯時可能會出現問題。請進入裝置管理員來允許使用顯示卡。重新啟動 CapCut 後即可使用顯示卡。"
+msgstr "偵測到目前的裝置不允許使用顯示卡，編輯時可能會出現問題。請進入裝置管理員來允許使用顯示卡。重新啟動 NAV Editor 後即可使用顯示卡。"
 
 msgid "detection__commercial_copyright"
 msgstr "查看"
@@ -5819,7 +5819,7 @@ msgid "do_you_want_download__following_drafts"
 msgstr "要下載這些專案嗎？"
 
 msgid "do_you_want_to_install_the_current_fonts_into"
-msgstr "將目前的字型安裝到 CapCut？"
+msgstr "將目前的字型安裝到 NAV Editor？"
 
 msgid "done_pc"
 msgstr "完成"
@@ -5849,7 +5849,7 @@ msgid "download_and_install"
 msgstr "下載並安裝"
 
 msgid "download_and_install_cc"
-msgstr "下載並安裝到 CapCut？"
+msgstr "下載並安裝到 NAV Editor？"
 
 msgid "download_drafts_cause_data_consumption"
 msgstr "下載草稿可能需要耗用許多數據傳輸量"
@@ -5990,7 +5990,7 @@ msgid "draft_upload_failed"
 msgstr "無法上傳草稿"
 
 msgid "draft_uploaded_to_the_space"
-msgstr "上傳到空間的專案可以在 CapCut 應用程式 8.1.0 以上版本中查看。"
+msgstr "上傳到空間的專案可以在 NAV Editor 應用程式 8.1.0 以上版本中查看。"
 
 msgid "drag_select_display"
 msgstr "拖曳選取影片顯示區域"
@@ -6470,7 +6470,7 @@ msgid "english_pc"
 msgstr "英文"
 
 msgid "enjoying_cc"
-msgstr "喜歡 CapCut 嗎？"
+msgstr "喜歡 NAV Editor 嗎？"
 
 msgid "enter_copy_information"
 msgstr "輸入文字"
@@ -6954,7 +6954,7 @@ msgstr "無法拷貝資料夾"
 msgid "folders_support_copying_groups"
 msgstr "無法將資料夾拷貝到空間"
 
-msgid "follow_capcut_official_account_on_tiktok"
+msgid "follow_nav-editor_official_account_on_tiktok"
 msgstr "在 TikTok 上關注我們"
 
 msgid "following_materials_not_commercial_copyright"
@@ -7057,10 +7057,10 @@ msgid "formerly_ai_vid_maker"
 msgstr "原稱 AI 影片製作工具"
 
 msgid "found_template_in_cc"
-msgstr "我在 CapCut 發現這個超棒的範本。馬上點擊連結，快去試試吧！"
+msgstr "我在 NAV Editor 發現這個超棒的範本。馬上點擊連結，快去試試吧！"
 
 msgid "found_tutorial_in_cc"
-msgstr "我在 CapCut 發現這個有趣的教學課程。請點擊連結了解更多！"
+msgstr "我在 NAV Editor 發現這個有趣的教學課程。請點擊連結了解更多！"
 
 msgid "fps_settings_pc_stickers"
 msgstr "FPS"
@@ -7099,7 +7099,7 @@ msgid "free_for_first_time"
 msgstr "首次免費"
 
 msgid "free_limit_has_end_after_use"
-msgstr "請登入並加入 CapCut Pro 以使用 AI 寫手功能"
+msgstr "請登入並加入 NAV Editor Pro 以使用 AI 寫手功能"
 
 msgid "free_n"
 msgstr "自由"
@@ -7108,7 +7108,7 @@ msgid "free_space_backup_draft"
 msgstr "1 GB免費備份空間"
 
 msgid "free_space_support_multiple_devices"
-msgstr "CapCut提供512 MB的免費儲存空間來備份您的草稿。這表示您登入其他裝置後也可以繼續編輯草稿。"
+msgstr "NAV Editor提供512 MB的免費儲存空間來備份您的草稿。這表示您登入其他裝置後也可以繼續編輯草稿。"
 
 msgid "free_storage_space"
 msgstr "免費儲存空間"
@@ -7143,14 +7143,14 @@ msgstr "步驟 1"
 msgid "from_author_name_owner"
 msgstr "來自 %1"
 
-msgid "from_desktop_capcut_tabfrom"
+msgid "from_desktop_nav-editor_tabfrom"
 msgstr ""
-"1. 在桌面上的 CapCut 中，按一下 [音訊] 按鈕，然後按一下 [商業音樂] 標籤。\n"
+"1. 在桌面上的 NAV Editor 中，按一下 [音訊] 按鈕，然後按一下 [商業音樂] 標籤。\n"
 "2. 在 [商業音樂] 標籤中，您將看到各種音樂主題卡，如「時尚」和「開箱」，然後選取您想要的音樂。"
 
-msgid "from_desktop_capcut_tabfrom_pad"
+msgid "from_desktop_nav-editor_tabfrom_pad"
 msgstr ""
-"1. 在桌面版 CapCut 中，點擊「音訊」按鈕，然後點擊「商業音樂」分頁。\n"
+"1. 在桌面版 NAV Editor 中，點擊「音訊」按鈕，然後點擊「商業音樂」分頁。\n"
 "2. 在「商業音樂」分頁中，您將看到各種音樂主題卡，如「時尚」和「開箱」，然後選取您想要的聲音。"
 
 msgid "full_draft_continue_upload"
@@ -7163,13 +7163,13 @@ msgid "full_social_media_creator"
 msgstr "全職社群媒體創作者"
 
 msgid "function_be_exported_paying_confirm_whether"
-msgstr "只有成為 CapCut Pro 訂閱者，才能匯出影片。是否要繼續？"
+msgstr "只有成為 NAV Editor Pro 訂閱者，才能匯出影片。是否要繼續？"
 
 msgid "function_check_fonts_sticker"
 msgstr ""
-"此功能可以偵測 CapCut 提供的字型、貼圖、音樂、音效是否可以在您的影片中用於商業用途。請注意：\n"
-"1. 商用音樂和音效只能在 CapCut 和 TikTok 上使用。\n"
-"2. 此功能無法從您自己建立的材料或 CapCut 上的第三方材料中偵測商用材料。\n"
+"此功能可以偵測 NAV Editor 提供的字型、貼圖、音樂、音效是否可以在您的影片中用於商業用途。請注意：\n"
+"1. 商用音樂和音效只能在 NAV Editor 和 TikTok 上使用。\n"
+"2. 此功能無法從您自己建立的材料或 NAV Editor 上的第三方材料中偵測商用材料。\n"
 "及時更換非商用材料，可降低侵權風險。"
 
 msgid "function_leading"
@@ -7395,7 +7395,7 @@ msgid "hip_pc"
 msgstr "臀部"
 
 msgid "home_page_cc"
-msgstr "首頁：capcut.com"
+msgstr "首頁：nav-editor.com"
 
 msgid "homepage_ai_creative_suite_title"
 msgstr "採用 AI 技術的創意套件"
@@ -7416,7 +7416,7 @@ msgid "homepage_pc"
 msgstr "創作者中心"
 
 msgid "homepage_update_popup_desc"
-msgstr "您需要使用最新版的 CapCut 才能使用此功能。"
+msgstr "您需要使用最新版的 NAV Editor 才能使用此功能。"
 
 msgid "homepage_update_popup_not_now_cta"
 msgstr "暫時不要"
@@ -7464,10 +7464,10 @@ msgid "hot_word_white"
 msgstr "白色"
 
 msgid "how_find_commercial_music_cc"
-msgstr "如何在 CapCut 中找到「商業音樂」？"
+msgstr "如何在 NAV Editor 中找到「商業音樂」？"
 
 msgid "how_know_cc_pc"
-msgstr "您是如何得知 CapCut 桌機版？"
+msgstr "您是如何得知 NAV Editor 桌機版？"
 
 msgid "how_to_expand_storage_space"
 msgstr "如何獲得更多空間"
@@ -7674,7 +7674,7 @@ msgid "intelligent_ai_function_only_use"
 msgstr "智慧文案撰寫功能支援每天使用 %1 次"
 
 msgid "intelligent_content_view"
-msgstr "AI 生成內容僅供參考，不代表 CapCut 的立場。"
+msgstr "AI 生成內容僅供參考，不代表 NAV Editor 的立場。"
 
 msgid "intelligent_copyright"
 msgstr "AI 寫手"
@@ -7848,28 +7848,28 @@ msgid "jianying_homepage_professional_upgrade"
 msgstr "none"
 
 msgid "jianying_preset"
-msgstr "CapCut 預設組"
+msgstr "NAV Editor 預設組"
 
 msgid "jianying_professional_edition"
-msgstr "CapCut"
+msgstr "NAV Editor"
 
 msgid "job_infor_perfect"
 msgstr "選取您的角色"
 
-msgid "join_capcut_pro"
-msgstr "加入 CapCut Pro"
+msgid "join_nav-editor_pro"
+msgstr "加入 NAV Editor Pro"
 
-msgid "join_capcut_pro_to_unlock_all_the_features"
-msgstr "加入 CapCut Pro 解鎖所有功能"
+msgid "join_nav-editor_pro_to_unlock_all_the_features"
+msgstr "加入 NAV Editor Pro 解鎖所有功能"
 
 msgid "join_cc_pro"
-msgstr "加入 CapCut Pro"
+msgstr "加入 NAV Editor Pro"
 
 msgid "join_ccpro_enjoy_all"
-msgstr "加入 CapCut Pro 即可享用所有功能和材料"
+msgstr "加入 NAV Editor Pro 即可享用所有功能和材料"
 
 msgid "join_ccpro_use_pro"
-msgstr "加入 CapCut Pro 後，您可以使用 Pro 功能和 Pro 材料，並匯出使用這些內容的影片。"
+msgstr "加入 NAV Editor Pro 後，您可以使用 Pro 功能和 Pro 材料，並匯出使用這些內容的影片。"
 
 msgid "join_group_failed"
 msgstr "無法加入這個空間"
@@ -7884,7 +7884,7 @@ msgid "join_pro_to_export"
 msgstr "加入 Pro 即可進行匯出"
 
 msgid "join_pro_unlock"
-msgstr "加入 CapCut Pro 解鎖所有 Pro 功能和材料"
+msgstr "加入 NAV Editor Pro 解鎖所有 Pro 功能和材料"
 
 msgid "join_space"
 msgstr "加入空間"
@@ -7986,7 +7986,7 @@ msgid "last_modified_"
 msgstr "上次編輯時間"
 
 msgid "launch_cc"
-msgstr "開啟CapCut"
+msgstr "開啟NAV Editor"
 
 msgid "launch_tiktok_music_copyright_detection_function"
 msgstr "在發佈到 TikTok 之前執行版權檢查"
@@ -8193,7 +8193,7 @@ msgid "log_in_pc"
 msgstr "登入"
 
 msgid "log_in_rights_no_wm"
-msgstr "登入 CapCut 限時免費移除浮水印"
+msgstr "登入 NAV Editor 限時免費移除浮水印"
 
 msgid "log_success"
 msgstr "已登入"
@@ -8292,10 +8292,10 @@ msgid "m10n_receipt_tax_notice"
 msgstr "可能會收取稅金，並在付款時加上。"
 
 msgid "made_video_with_cc"
-msgstr "我使用 CapCut 製作了這個超棒的影片。馬上點擊連結，快去試試吧！"
+msgstr "我使用 NAV Editor 製作了這個超棒的影片。馬上點擊連結，快去試試吧！"
 
 msgid "made_video_with_cc_pc"
-msgstr "我使用 CapCut 製作了這個超棒的影片。馬上開啟連結，快去試試："
+msgstr "我使用 NAV Editor 製作了這個超棒的影片。馬上開啟連結，快去試試："
 
 msgid "main_back_modify_duplicate"
 msgstr "取消"
@@ -8446,8 +8446,8 @@ msgstr "正在產生..."
 msgid "make_a_video_but_only_have_text_duplicate"
 msgstr "腳本轉影片功能可以根據您輸入的文字為您產生影片。"
 
-msgid "make_amazing_videos_with_capcut"
-msgstr "用 CapCut 創造精彩影片！"
+msgid "make_amazing_videos_with_nav-editor"
+msgstr "用 NAV Editor 創造精彩影片！"
 
 msgid "make_cover_without_photo"
 msgstr "新增"
@@ -8807,7 +8807,7 @@ msgid "mob_auto_packaging_succeed"
 msgstr "已包裝影片"
 
 msgid "mob_autorenew_old_pro_notify_popup_des1"
-msgstr "• 希望您喜歡 CapCut 提供的一切！CapCut 正在更新訂閱方案和定價，以更好地滿足創作者的多樣化需求。"
+msgstr "• 希望您喜歡 NAV Editor 提供的一切！NAV Editor 正在更新訂閱方案和定價，以更好地滿足創作者的多樣化需求。"
 
 msgid "mob_autorenew_old_pro_notify_popup_des2"
 msgstr "• 您目前的月繳或年繳費用將維持不變。"
@@ -8873,10 +8873,10 @@ msgid "mob_feature_unavailable_title"
 msgstr "功能無法使用"
 
 msgid "mob_feedback_submit_note"
-msgstr "按一下 [提交] 後，您的意見回饋詳情和記錄將會分享給 CapCut，以協助解決問題，這些內容之後會刪除。"
+msgstr "按一下 [提交] 後，您的意見回饋詳情和記錄將會分享給 NAV Editor，以協助解決問題，這些內容之後會刪除。"
 
 msgid "mob_feedback_submit_note_pad"
-msgstr "點擊「提交」後，您的意見回饋詳情和記錄將會分享給 CapCut，以協助解決問題，這些內容之後會刪除。"
+msgstr "點擊「提交」後，您的意見回饋詳情和記錄將會分享給 NAV Editor，以協助解決問題，這些內容之後會刪除。"
 
 msgid "mob_filter_all"
 msgstr "全部"
@@ -8927,7 +8927,7 @@ msgid "mob_omni_onboarding_tip_cta"
 msgstr "知道了"
 
 msgid "mob_oneoff_old_pro_free_extension_desc1"
-msgstr "• 希望您喜歡 CapCut 提供的一切！CapCut 正在更新訂閱方案和定價，以更好地滿足創作者的多樣化需求。"
+msgstr "• 希望您喜歡 NAV Editor 提供的一切！NAV Editor 正在更新訂閱方案和定價，以更好地滿足創作者的多樣化需求。"
 
 msgid "mob_oneoff_old_pro_free_extension_desc2"
 msgstr "• 您可以繼續享受升級後的 Pro 方案，直到目前的訂閱結束，我們很高興能為您免費延長至 {$pro_expire_date$}，以便您充分探索所有新功能。"
@@ -8936,7 +8936,7 @@ msgid "mob_oneoff_old_pro_free_extension_desc3"
 msgstr "• 當您續訂時，將適用新的定價。"
 
 msgid "mob_oneoff_old_pro_notify_popup_des1"
-msgstr "• 希望您喜歡 CapCut 提供的一切！CapCut 正在更新訂閱方案和定價，以更好地滿足創作者的多樣化需求。"
+msgstr "• 希望您喜歡 NAV Editor 提供的一切！NAV Editor 正在更新訂閱方案和定價，以更好地滿足創作者的多樣化需求。"
 
 msgid "mob_oneoff_old_pro_notify_popup_des2"
 msgstr "• 您可以繼續享受升級後的 Pro 方案，直到目前的訂閱結束。當您續訂時，將適用新的定價。"
@@ -9150,8 +9150,8 @@ msgstr "取消"
 
 msgid "mob_watermark_remove_disclaimer_desc"
 msgstr ""
-"CapCut 平台 (以下簡稱「平台」) 提供 AI 合成服務。為提升透明度，平台所生成的合成內容會預設加上可見的「CapCut AI」浮水印。若您啟用「移除浮水印」選項，可見的「CapCut AI」浮水印將不會套用於生成的內容。\n"
-"您確認，若您在未加上「CapCut AI」浮水印的情況下使用或散佈此類內容，您需自行承擔全部責任，包括遵守適用法律及平台標籤規範，並正確揭露其為 AI 生成內容的性質。"
+"NAV Editor 平台 (以下簡稱「平台」) 提供 AI 合成服務。為提升透明度，平台所生成的合成內容會預設加上可見的「NAV Editor AI」浮水印。若您啟用「移除浮水印」選項，可見的「NAV Editor AI」浮水印將不會套用於生成的內容。\n"
+"您確認，若您在未加上「NAV Editor AI」浮水印的情況下使用或散佈此類內容，您需自行承擔全部責任，包括遵守適用法律及平台標籤規範，並正確揭露其為 AI 生成內容的性質。"
 
 msgid "mob_watermark_remove_disclaimer_title"
 msgstr "服務條款"
@@ -9162,8 +9162,8 @@ msgstr "移除浮水印"
 msgid "mob_watermark_remove_unavailable_hover"
 msgstr "AI 虛擬替身影片不支援移除浮水印"
 
-msgid "mob_watermark_text_capcutai"
-msgstr "CapCut AI"
+msgid "mob_watermark_text_nav-editorai"
+msgstr "NAV Editor AI"
 
 msgid "mobile_copywriting_enter"
 msgstr "輸入腳本"
@@ -9190,7 +9190,7 @@ msgid "mobile_copywriting_local_use"
 msgstr "本機材料"
 
 msgid "mobile_copywriting_match_material"
-msgstr "使用 CapCut 中的材料產生影片"
+msgstr "使用 NAV Editor 中的材料產生影片"
 
 msgid "mobile_copywriting_match_video"
 msgstr "根據您的想法編寫腳本，並使用談話腳本和各種材料製作影片"
@@ -9229,7 +9229,7 @@ msgid "mobile_material_match"
 msgstr "聰明生成"
 
 msgid "mobile_rich_material_video"
-msgstr "使用 CapCut 中的材料產生影片"
+msgstr "使用 NAV Editor 中的材料產生影片"
 
 msgid "mobile_script_business"
 msgstr "腳本"
@@ -9241,7 +9241,7 @@ msgid "mobile_supplort_local_improve_create"
 msgstr "使用您裝置上的材料產生影片"
 
 msgid "mobile_terminal_not_support_tracking_effect"
-msgstr "CapCut 行動版不支援在影片和照片中使用追蹤功能"
+msgstr "NAV Editor 行動版不支援在影片和照片中使用追蹤功能"
 
 msgid "modal_p_c"
 msgstr "填充詞"
@@ -9289,7 +9289,7 @@ msgid "more_than_three_adding_failed"
 msgstr "無法新增。片段超過 3 秒。"
 
 msgid "most_convenient_vedieo"
-msgstr "CapCut 桌面應用程式是一個易於使用的影片編輯器。簡單的介面和方便的鍵盤快速鍵，讓您創作影片更有效率。"
+msgstr "NAV Editor 桌面應用程式是一個易於使用的影片編輯器。簡單的介面和方便的鍵盤快速鍵，讓您創作影片更有效率。"
 
 msgid "most_stable"
 msgstr "最穩定"
@@ -9637,7 +9637,7 @@ msgid "new_version_update"
 msgstr "版本更新"
 
 msgid "newer_draft_version_detected"
-msgstr "該資料夾含有使用新版 CapCut 建立的專案。您需要更新 CapCut。"
+msgstr "該資料夾含有使用新版 NAV Editor 建立的專案。您需要更新 NAV Editor。"
 
 msgid "next_debit_amount"
 msgstr "下次續約金額"
@@ -9664,7 +9664,7 @@ msgid "no_able_backup_draft"
 msgstr "無可用的草稿"
 
 msgid "no_auto_click_button"
-msgstr "如果 CapCut 沒有自動啟動，請點選下面的按鈕在您的桌面上開啟 CapCut"
+msgstr "如果 NAV Editor 沒有自動啟動，請點選下面的按鈕在您的桌面上開啟 NAV Editor"
 
 msgid "no_backup_draft"
 msgstr "您並未備份任何草稿"
@@ -9796,7 +9796,7 @@ msgid "not_search_relevent_draft"
 msgstr "找不到相關專案"
 
 msgid "not_support_cc_features"
-msgstr "影片會從 CapCut 行動應用程式同步，並保留已套用的功能，例如樣式，但無法在桌面應用程式上編輯影片。"
+msgstr "影片會從 NAV Editor 行動應用程式同步，並保留已套用的功能，例如樣式，但無法在桌面應用程式上編輯影片。"
 
 msgid "not_support_deleting_clipping_preset_colors"
 msgstr "無法刪除預設組顏色"
@@ -9817,7 +9817,7 @@ msgid "not_yet_pause_discover"
 msgstr "未識別到停頓"
 
 msgid "not_yet_pc_upgrade"
-msgstr "無法在 CapCut 桌面版上進行升級。請開啟 CapCut 應用程式進行升級。"
+msgstr "無法在 NAV Editor 桌面版上進行升級。請開啟 NAV Editor 應用程式進行升級。"
 
 msgid "not_yet_receive_any_news"
 msgstr "暫無訊息"
@@ -9826,13 +9826,13 @@ msgid "not_yet_repeat_discover"
 msgstr "未識別到重複"
 
 msgid "not_yet_support_template_ccmobile"
-msgstr "無法開啟此範本。請在 CapCut 行動版中開啟。"
+msgstr "無法開啟此範本。請在 NAV Editor 行動版中開啟。"
 
 msgid "not_yet_this_format"
 msgstr "不支援的格式"
 
 msgid "not_yet_tt_method"
-msgstr "如果您已在 CapCut 上使用 TikTok 帳號登入並完成購買，請在 CapCut 上綁定新帳號，然後在 PC 上使用此新帳號登入。"
+msgstr "如果您已在 NAV Editor 上使用 TikTok 帳號登入並完成購買，請在 NAV Editor 上綁定新帳號，然後在 PC 上使用此新帳號登入。"
 
 msgid "not_yet_upgrade_cloud"
 msgstr "否"
@@ -9859,7 +9859,7 @@ msgid "number_words_exceeds_limit_duplicate"
 msgstr "已達到字元數上限。請縮短腳本並重試。"
 
 msgid "oc_push_notice_open_allow"
-msgstr "允許 CapCut 傳送通知給您"
+msgstr "允許 NAV Editor 傳送通知給您"
 
 msgid "offset_ugc"
 msgstr "距離"
@@ -9901,7 +9901,7 @@ msgid "only_photo_video_source"
 msgstr "僅新增圖片或影片"
 
 msgid "only_showing_music_licensed"
-msgstr "僅顯示授權在 CapCut 和 TikTok 上進行商業使用的音樂。"
+msgstr "僅顯示授權在 NAV Editor 和 TikTok 上進行商業使用的音樂。"
 
 msgid "opacity"
 msgstr "不透明度"
@@ -9909,8 +9909,8 @@ msgstr "不透明度"
 msgid "open"
 msgstr "開幕"
 
-msgid "open_capcut_app_xx_pc_xx_before_xx"
-msgstr "拷貝邀請連結並開啟 CapCut 行動版 (%1 以上版本) 或 CapCut 桌面版 (%2 以上版本) 以加入空間。此連結於 %3 到期。"
+msgid "open_nav-editor_app_xx_pc_xx_before_xx"
+msgstr "拷貝邀請連結並開啟 NAV Editor 行動版 (%1 以上版本) 或 NAV Editor 桌面版 (%2 以上版本) 以加入空間。此連結於 %3 到期。"
 
 msgid "open_coding_more_space_saving_new"
 msgstr "高效率的壓縮與相容性，有效節省空間"
@@ -9922,7 +9922,7 @@ msgid "open_fail_try_again"
 msgstr "無法開啟專案，請稍後重試。"
 
 msgid "open_membership_export_videos"
-msgstr "加入 CapCut Pro 即可匯出影片"
+msgstr "加入 NAV Editor Pro 即可匯出影片"
 
 msgid "open_page_btn_down"
 msgstr "7 天免費試用至 {date} 為止，之後收取 {price}"
@@ -9931,23 +9931,23 @@ msgid "open_page_btn_free_trail"
 msgstr "獲取免費試用"
 
 msgid "open_page_inbox_message_content"
-msgstr "您的 CapCut Pro 訂閱將於 {date} 到期，在到期日期前 24 小時內將會自動續訂。您可以隨時取消續訂。"
+msgstr "您的 NAV Editor Pro 訂閱將於 {date} 到期，在到期日期前 24 小時內將會自動續訂。您可以隨時取消續訂。"
 
 msgid "open_page_law_free_trail"
 msgstr ""
 "點擊 [立即獲得免費試用]，\\n"
-"即表示您同意 CapCut 的{Terms of Service}和{Privacy Policy}。"
+"即表示您同意 NAV Editor 的{Terms of Service}和{Privacy Policy}。"
 
 msgid "open_page_law_free_trail_pc"
 msgstr ""
 "點擊 [%1]，\\n"
-"即表示您同意 CapCut 的{Terms of Service}和{Privacy Policy}。"
+"即表示您同意 NAV Editor 的{Terms of Service}和{Privacy Policy}。"
 
 msgid "open_page_law_no_free_trail"
-msgstr "點擊 [立即加入] 即表示您同意 CapCut 的{Terms of Service}和{Privacy Policy}。"
+msgstr "點擊 [立即加入] 即表示您同意 NAV Editor 的{Terms of Service}和{Privacy Policy}。"
 
 msgid "open_page_message_1"
-msgstr "加入 CapCut Pro 即可解鎖所有 Pro 範本、特效、濾鏡、轉場等。"
+msgstr "加入 NAV Editor Pro 即可解鎖所有 Pro 範本、特效、濾鏡、轉場等。"
 
 msgid "open_page_privacy_policy"
 msgstr "隱私權政策"
@@ -10069,8 +10069,8 @@ msgstr "收合"
 msgid "pad_all_projects_ready_import"
 msgstr "已選取所有專案。可以立即開始傳輸。"
 
-msgid "pad_download_capcut_pad"
-msgstr "取得 CapCut Pad 以繼續"
+msgid "pad_download_nav-editor_pad"
+msgstr "取得 NAV Editor Pad 以繼續"
 
 msgid "pad_draft_migration"
 msgstr "傳輸"
@@ -10081,8 +10081,8 @@ msgstr "匯入專案"
 msgid "pad_import_failed_keep_app_open"
 msgstr "無法傳輸專案。請再試一次。"
 
-msgid "pad_import_to_capcut_pad"
-msgstr "傳輸到 CapCut Pad"
+msgid "pad_import_to_nav-editor_pad"
+msgstr "傳輸到 NAV Editor Pad"
 
 msgid "pad_m10n_free_use_runout_popup_btn"
 msgstr "知道了"
@@ -10094,13 +10094,13 @@ msgid "pad_m10n_free_use_runout_popup_title"
 msgstr "您已達免費使用上限"
 
 msgid "pad_m10n_free_use_runout_upgrade_popup_desc"
-msgstr "升級至 Pro，即可繼續在 CapCut Pad 上使用此功能。您可以在 CapCut 行動版或網頁版中進行升級。"
+msgstr "升級至 Pro，即可繼續在 NAV Editor Pad 上使用此功能。您可以在 NAV Editor 行動版或網頁版中進行升級。"
 
 msgid "pad_m10n_inbox_renew_pro_desc"
-msgstr "到目前為止，CapCut Pad 用得開心嗎？在 CapCut 行動版或網頁版中升級至 Pro，即可繼續享受完整體驗。"
+msgstr "到目前為止，NAV Editor Pad 用得開心嗎？在 NAV Editor 行動版或網頁版中升級至 Pro，即可繼續享受完整體驗。"
 
 msgid "pad_m10n_inbox_renew_pro_title"
-msgstr "繼續在 CapCut Pad 上創作"
+msgstr "繼續在 NAV Editor Pad 上創作"
 
 msgid "pad_m10n_version_outdated_popup_btn_later"
 msgstr "暫時不要"
@@ -10115,13 +10115,13 @@ msgid "pad_m10n_version_outdated_popup_title"
 msgstr "有新版本可用"
 
 msgid "pad_projects_import_success"
-msgstr "傳輸完成。請開啟 CapCut Pad 開始編輯。"
+msgstr "傳輸完成。請開啟 NAV Editor Pad 開始編輯。"
 
 msgid "pad_tablet_pro_editing_experience"
-msgstr "CapCut Pad 專為平板最佳化。傳輸您的專案，在更大的螢幕上高效編輯。"
+msgstr "NAV Editor Pad 專為平板最佳化。傳輸您的專案，在更大的螢幕上高效編輯。"
 
 msgid "pad_to_pad_local_transfer"
-msgstr "從 CapCut 行動版匯入專案到這裡，在更大的螢幕上進行編輯。"
+msgstr "從 NAV Editor 行動版匯入專案到這裡，在更大的螢幕上進行編輯。"
 
 msgid "paid_draft_expired_cannot_edited"
 msgstr "付費草稿已過期，不能進行編輯"
@@ -10254,7 +10254,7 @@ msgid "pc_30.00_frames_per_second"
 msgstr "30.00fps"
 
 msgid "pc_3rd_modules_injection_exception"
-msgstr "第三方模組注入異常。CapCut 無法穩定執行。"
+msgstr "第三方模組注入異常。NAV Editor 無法穩定執行。"
 
 msgid "pc_Can't_export_timeline_is_empty"
 msgstr "無法匯出。時間軸是空的。"
@@ -10287,7 +10287,7 @@ msgid "pc_abnormal_equipment_environment"
 msgstr "裝置環境異常"
 
 msgid "pc_abnormal_exit_detected"
-msgstr "CapCut 異常退出"
+msgstr "NAV Editor 異常退出"
 
 msgid "pc_abnormal_network_connection"
 msgstr "網路錯誤"
@@ -10341,7 +10341,7 @@ msgid "pc_ad_maker_add_product_title"
 msgstr "新增您的產品"
 
 msgid "pc_ad_maker_analyze_failed_login_info"
-msgstr "登入您的 CapCut 帳號後再試一次。"
+msgstr "登入您的 NAV Editor 帳號後再試一次。"
 
 msgid "pc_ad_maker_analyze_failed_login_ok_btn"
 msgstr "確定"
@@ -10713,7 +10713,7 @@ msgid "pc_add_character_page_library_header"
 msgstr "資料庫"
 
 msgid "pc_add_character_page_my_chars_empty_state"
-msgstr "在 CapCut 行動版應用程式中透過 AI 影片建立角色，即可在這裡使用。"
+msgstr "在 NAV Editor 行動版應用程式中透過 AI 影片建立角色，即可在這裡使用。"
 
 msgid "pc_add_character_page_my_chars_header"
 msgstr "我的角色"
@@ -11762,7 +11762,7 @@ msgid "pc_ai_effect_apply"
 msgstr "套用"
 
 msgid "pc_ai_effect_authorization"
-msgstr "允許 CapCut 儲存您的提示以及產生的內容嗎？"
+msgstr "允許 NAV Editor 儲存您的提示以及產生的內容嗎？"
 
 msgid "pc_ai_effect_cancel"
 msgstr "取消"
@@ -11771,7 +11771,7 @@ msgid "pc_ai_effect_cancel_confirm"
 msgstr "目前套用的 AI 特效將被移除。"
 
 msgid "pc_ai_effect_cloud_store"
-msgstr "<p>您的提示以及產生的影像和影片將會儲存在我們的伺服器上，這些內容只會用於協助我們改善您在套用這項功能時的體驗。您應對根據您的輸入內容和指示自動建議的內容承擔全部責任。使用這項功能即表示您同意遵守《<a style='color:#00c1cd' href='statement'>CapCut 社群自律公約</a>》。</p>"
+msgstr "<p>您的提示以及產生的影像和影片將會儲存在我們的伺服器上，這些內容只會用於協助我們改善您在套用這項功能時的體驗。您應對根據您的輸入內容和指示自動建議的內容承擔全部責任。使用這項功能即表示您同意遵守《<a style='color:#00c1cd' href='statement'>NAV Editor 社群自律公約</a>》。</p>"
 
 msgid "pc_ai_effect_confirm"
 msgstr "重設"
@@ -11855,7 +11855,7 @@ msgid "pc_ai_effect_pic_free_single"
 msgstr "剩下 %1 次使用"
 
 msgid "pc_ai_effect_pic_pro"
-msgstr "加入 CapCut Pro"
+msgstr "加入 NAV Editor Pro"
 
 msgid "pc_ai_effect_pro"
 msgstr "立即加入 Pro"
@@ -11867,7 +11867,7 @@ msgid "pc_ai_effect_pro_more"
 msgstr "Pro AI 特效的免費使用次數已經用罄。加入 Pro，就能每月使用 Pro AI 特效創作 {times} 個影片。"
 
 msgid "pc_ai_effect_pro_style"
-msgstr "加入 CapCut Pro"
+msgstr "加入 NAV Editor Pro"
 
 msgid "pc_ai_effect_prompt"
 msgstr "提示"
@@ -11990,7 +11990,7 @@ msgid "pc_ai_expand_m10n_popup_credits_left"
 msgstr "剩餘點數"
 
 msgid "pc_ai_expand_m10n_popup_desc_buy_on_mobile"
-msgstr "若要購買點數，請開啟 CapCut 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]。"
+msgstr "若要購買點數，請開啟 NAV Editor 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]。"
 
 msgid "pc_ai_expand_m10n_popup_desc_credits_consume"
 msgstr "產生影像將消耗 %1 點。您還剩 %2 點。"
@@ -12263,7 +12263,7 @@ msgid "pc_ai_media_add_image"
 msgstr "新增影像"
 
 msgid "pc_ai_media_compliance"
-msgstr "使用此服務即表示您確認並同意允許 CapCut 將您選取的媒體上傳到我們的伺服器。系統會根據您的輸入自動建議內容。CapCut 不對任何內容的合法性或適當性做出任何承諾或保證。您應對使用 CapCut 製作的內容承擔全部責任，CapCut 不會替這類內容背書、也不會贊助或核准這類內容，現在不會，將來也不會。"
+msgstr "使用此服務即表示您確認並同意允許 NAV Editor 將您選取的媒體上傳到我們的伺服器。系統會根據您的輸入自動建議內容。NAV Editor 不對任何內容的合法性或適當性做出任何承諾或保證。您應對使用 NAV Editor 製作的內容承擔全部責任，NAV Editor 不會替這類內容背書、也不會贊助或核准這類內容，現在不會，將來也不會。"
 
 msgid "pc_ai_media_compliance_agree_btn"
 msgstr "同意"
@@ -12377,10 +12377,10 @@ msgid "pc_ai_packaging_broll_waiting"
 msgstr "正在產生 B-roll... 請稍後再試。"
 
 msgid "pc_ai_packaging_legal_info"
-msgstr "允許 CapCut 上傳您的媒體和專案資訊以使用 AI 包裝功能。"
+msgstr "允許 NAV Editor 上傳您的媒體和專案資訊以使用 AI 包裝功能。"
 
 msgid "pc_ai_packaging_legal_info_detail"
-msgstr "內容是根據您輸入的內容自動產生的。CapCut 對此功能產生的內容不做任何承諾或保證。"
+msgstr "內容是根據您輸入的內容自動產生的。NAV Editor 對此功能產生的內容不做任何承諾或保證。"
 
 msgid "pc_ai_packaging_new"
 msgstr "AI 包裝"
@@ -12584,7 +12584,7 @@ msgid "pc_ai_text_feedback_suicide"
 msgstr "自殺、自殘和危險行為"
 
 msgid "pc_ai_text_feedback_thank_your_feedback"
-msgstr "謝謝提交您的寶貴意見，我們會根據您的意見，更新您的 CapCut 體驗。"
+msgstr "謝謝提交您的寶貴意見，我們會根據您的意見，更新您的 NAV Editor 體驗。"
 
 msgid "pc_ai_text_feedback_understanding"
 msgstr "有相關性問題"
@@ -12713,7 +12713,7 @@ msgid "pc_ai_video_use_as_reference_btn"
 msgstr "用作參考"
 
 msgid "pc_ai_writer_agree_content"
-msgstr "要允許 CapCut 收集您的輸入和產生的腳本嗎？這些內容將儲存在我們的伺服器上，協助我們改善您的體驗。如果您不允許，您仍然可以繼續使用 CapCut。"
+msgstr "要允許 NAV Editor 收集您的輸入和產生的腳本嗎？這些內容將儲存在我們的伺服器上，協助我們改善您的體驗。如果您不允許，您仍然可以繼續使用 NAV Editor。"
 
 msgid "pc_ai_writer_capition"
 msgstr "AI 寫手"
@@ -12749,7 +12749,7 @@ msgid "pc_ai_writing_ads"
 msgstr "廣告"
 
 msgid "pc_ai_writing_content_generated_ai"
-msgstr "文字由 AI 自動產生，不代表 CapCut 的觀點和立場。"
+msgstr "文字由 AI 自動產生，不代表 NAV Editor 的觀點和立場。"
 
 msgid "pc_ai_writing_generate_failed_retry"
 msgstr "無法產生，請重試。"
@@ -12863,10 +12863,10 @@ msgid "pc_aigc_credit_buy_btn"
 msgstr "購買"
 
 msgid "pc_aigc_credit_buy_legal_terms"
-msgstr "我已閱讀並同意 CapCut 的《%1》。"
+msgstr "我已閱讀並同意 NAV Editor 的《%1》。"
 
 msgid "pc_aigc_credit_buy_notes"
-msgstr "附註：購買的點數有效期限為 2 年，且不可退款。所有點數 (包括購買及訂閱取得的點數) 僅限用於 CapCut，部分地區亦可用於 TikTok。點數不得用於購買訂閱方案或空間方案，也不得轉移至其他帳號或兌換成現金提領。"
+msgstr "附註：購買的點數有效期限為 2 年，且不可退款。所有點數 (包括購買及訂閱取得的點數) 僅限用於 NAV Editor，部分地區亦可用於 TikTok。點數不得用於購買訂閱方案或空間方案，也不得轉移至其他帳號或兌換成現金提領。"
 
 msgid "pc_aigc_credit_buy_popup_desc1"
 msgstr "您需要 %1 點才能套用此功能。"
@@ -12908,7 +12908,7 @@ msgid "pc_aigc_credit_check"
 msgstr "購買並檢查點數"
 
 msgid "pc_aigc_credit_check_balance_more_soon"
-msgstr "在 CapCut 行動版中購買點數"
+msgstr "在 NAV Editor 行動版中購買點數"
 
 msgid "pc_aigc_credit_check_entry"
 msgstr "購買並檢查點數"
@@ -12923,7 +12923,7 @@ msgid "pc_aigc_credit_consume_purchase"
 msgstr "套用此功能將消耗 %1 點。"
 
 msgid "pc_aigc_credit_consume_purchase2"
-msgstr "您可以加入 Pro 來免費獲得點數。您也可以開啟 CapCut 行動版應用程式 > [我] 標籤 > [Pro] >[購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]，藉此獲得點數。"
+msgstr "您可以加入 Pro 來免費獲得點數。您也可以開啟 NAV Editor 行動版應用程式 > [我] 標籤 > [Pro] >[購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]，藉此獲得點數。"
 
 msgid "pc_aigc_credit_consume_purchase_n"
 msgstr "您還剩 %2 點。"
@@ -12989,10 +12989,10 @@ msgid "pc_aigc_credit_mine_left"
 msgstr "剩餘點數"
 
 msgid "pc_aigc_credit_more_check"
-msgstr "有關 AI 功能的 Pro 權益即將改變。若要查看明細，請開啟 CapCut 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能] > [規則]。"
+msgstr "有關 AI 功能的 Pro 權益即將改變。若要查看明細，請開啟 NAV Editor 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能] > [規則]。"
 
 msgid "pc_aigc_credit_more_check_n"
-msgstr "若要查看明細，請開啟 CapCut 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能] > [規則]。"
+msgstr "若要查看明細，請開啟 NAV Editor 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能] > [規則]。"
 
 msgid "pc_aigc_credit_more_feature"
 msgstr "您將可以在越來越多的 Pro AI 功能上使用點數。"
@@ -13031,10 +13031,10 @@ msgid "pc_aigc_credit_purchase_motion_effects"
 msgstr "動感特效"
 
 msgid "pc_aigc_credit_purchase_n"
-msgstr "您可以開啟 CapCut 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]，然後購買點數"
+msgstr "您可以開啟 NAV Editor 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]，然後購買點數"
 
 msgid "pc_aigc_credit_purchase_path"
-msgstr "若要購買點數，請開啟 CapCut 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]。"
+msgstr "若要購買點數，請開啟 NAV Editor 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]。"
 
 msgid "pc_aigc_credit_s_d_pointstime"
 msgstr "使用點數來購買 Pro AI 功能"
@@ -13061,7 +13061,7 @@ msgid "pc_aigc_credit_title"
 msgstr "點數現已可用"
 
 msgid "pc_aigc_credit_version_available"
-msgstr "請將您的 CapCut 桌面版應用程式更新至 5.8.0 或更高版本，以使用點數。"
+msgstr "請將您的 NAV Editor 桌面版應用程式更新至 5.8.0 或更高版本，以使用點數。"
 
 msgid "pc_aigc_credit_vip_bar"
 msgstr "Standard 方案：{number} 個點數，每月重設"
@@ -13127,7 +13127,7 @@ msgid "pc_aimusic_generate"
 msgstr "產生"
 
 msgid "pc_aimusic_generate_author"
-msgstr "CapCut AI"
+msgstr "NAV Editor AI"
 
 msgid "pc_aimusic_generating"
 msgstr "正在產生... %1%"
@@ -13265,7 +13265,7 @@ msgid "pc_allow"
 msgstr "允許"
 
 msgid "pc_allow_cutscene_pro_to_read_files"
-msgstr "允許 CapCut 讀取檔案"
+msgstr "允許 NAV Editor 讀取檔案"
 
 msgid "pc_allow_read_access_to_mobile_hard_disk"
 msgstr "允許讀取行動硬碟"
@@ -13283,7 +13283,7 @@ msgid "pc_already_exists_please_change_the_name"
 msgstr "此名稱已存在。請嘗試其他名稱。"
 
 msgid "pc_an_abnormality_of_the_graphics_card_driver_module_is_detected"
-msgstr "顯示卡驅動程式發生錯誤。CapCut 無法穩定執行。"
+msgstr "顯示卡驅動程式發生錯誤。NAV Editor 無法穩定執行。"
 
 msgid "pc_an_error_occurred_while_copying_the_draf"
 msgstr "拷貝專案時發生問題。請檢查磁碟或目錄結構。"
@@ -13328,7 +13328,7 @@ msgid "pc_app_privacy_policy"
 msgstr "隱私權政策"
 
 msgid "pc_apple_demo_landscape_toast"
-msgstr "請展開視窗以繼續使用 CapCut"
+msgstr "請展開視窗以繼續使用 NAV Editor"
 
 msgid "pc_apple_demo_not_available_toast"
 msgstr "此示範版本未啟用此功能"
@@ -13639,13 +13639,13 @@ msgid "pc_auto_packaging_analysis_picture_scene"
 msgstr "場景分析中..."
 
 msgid "pc_auto_packaging_app_text"
-msgstr "內容是根據您輸入的內容自動產生的。CapCut 對此功能產生的內容不做任何承諾或保證。"
+msgstr "內容是根據您輸入的內容自動產生的。NAV Editor 對此功能產生的內容不做任何承諾或保證。"
 
 msgid "pc_auto_packaging_app_text_new"
-msgstr "內容是根據您輸入的內容自動產生的。CapCut 對此功能產生的內容不做任何承諾或保證。"
+msgstr "內容是根據您輸入的內容自動產生的。NAV Editor 對此功能產生的內容不做任何承諾或保證。"
 
 msgid "pc_auto_packaging_app_text_new_main"
-msgstr "允許 CapCut 上傳您的媒體和專案資訊以使用 AI 包裝功能。"
+msgstr "允許 NAV Editor 上傳您的媒體和專案資訊以使用 AI 包裝功能。"
 
 msgid "pc_auto_packaging_auto_gen_chapter_transfer"
 msgstr "各種轉場"
@@ -13729,7 +13729,7 @@ msgid "pc_auto_packaging_provide_two_effects"
 msgstr "您可以為所有言語內容新增字幕，也可以僅為關鍵字新增字幕"
 
 msgid "pc_auto_packaging_request_authorization"
-msgstr "允許 CapCut 上傳您的媒體和專案資訊以使用 AI 包裝功能？"
+msgstr "允許 NAV Editor 上傳您的媒體和專案資訊以使用 AI 包裝功能？"
 
 msgid "pc_auto_packaging_retstart_info"
 msgstr "目前的 AI 包裝將被移除。"
@@ -13819,7 +13819,7 @@ msgid "pc_auto_sub_title_pad"
 msgstr "一鍵新增字幕、音效等。"
 
 msgid "pc_auto_upgrade_latest"
-msgstr "將 CapCut 更新至最新版本，以使用 AI 包裝功能"
+msgstr "將 NAV Editor 更新至最新版本，以使用 AI 包裝功能"
 
 msgid "pc_auto_upload_access_unavailable"
 msgstr "無法使用自動上傳。您是目前空間的檢視者，沒有上傳權限。請選取其他空間。"
@@ -13856,13 +13856,13 @@ msgstr "知道了"
 
 msgid "pc_automatic_updates_popup_freepro_desc"
 msgstr ""
-"您的 CapCut 版本已過時。為了獲得更順暢、更安全的體驗，我們將在 3 月 10 日之後將您的應用程式更新到最新版本。\n"
+"您的 NAV Editor 版本已過時。為了獲得更順暢、更安全的體驗，我們將在 3 月 10 日之後將您的應用程式更新到最新版本。\n"
 "\n"
 "更新後，您將在有限的時間內享受 Pro 權益。如有任何疑問，請透過首頁右上角的 [意見回饋] 與我們聯絡。謝謝！"
 
 msgid "pc_automatic_updates_popup_freepro_desc_july"
 msgstr ""
-"您的 CapCut 版本已過時。為了獲得更順暢、更安全的體驗，我們將在 7 月 30 日之後將您的應用程式更新到最新版本。\n"
+"您的 NAV Editor 版本已過時。為了獲得更順暢、更安全的體驗，我們將在 7 月 30 日之後將您的應用程式更新到最新版本。\n"
 "\n"
 "更新後，您將在有限的時間內享受 Pro 權益。如有任何疑問，請透過首頁右上角的 [意見回饋] 與我們聯絡。謝謝！"
 
@@ -13916,7 +13916,7 @@ msgstr "了解更多"
 
 msgid "pc_autorenew_old_pro_notify_popup_des"
 msgstr ""
-"• 希望您喜歡 CapCut 提供的一切！我們正在更新 CapCut 的訂閱方案和定價，以更好地滿足創作者的多樣化需求。\n"
+"• 希望您喜歡 NAV Editor 提供的一切！我們正在更新 NAV Editor 的訂閱方案和定價，以更好地滿足創作者的多樣化需求。\n"
 "• 您目前的月繳或年繳費用將維持不變。\n"
 "• 如果您取消自動續訂，當您再次訂閱時將會使用新的定價。"
 
@@ -13927,7 +13927,7 @@ msgid "pc_autorenew_old_pro_notify_popup_title"
 msgstr "🎉 Pro 方案更新"
 
 msgid "pc_avatar_account"
-msgstr "若要繼續，請開啟 CapCut 行動應用程式，並將您的電話號碼新增到您的帳號"
+msgstr "若要繼續，請開啟 NAV Editor 行動應用程式，並將您的電話號碼新增到您的帳號"
 
 msgid "pc_avatar_act_immediately"
 msgstr "續訂"
@@ -13985,7 +13985,7 @@ msgid "pc_avatar_audio_confirm"
 msgstr "新增"
 
 msgid "pc_avatar_audio_copyright"
-msgstr "是否要允許 CapCut 上傳您的媒體？"
+msgstr "是否要允許 NAV Editor 上傳您的媒體？"
 
 msgid "pc_avatar_audio_failed_none"
 msgstr "無法套用 AI 虛擬替身。匯出的影片不會包含未套用的 AI 虛擬替身。"
@@ -14009,7 +14009,7 @@ msgid "pc_avatar_audio_period"
 msgstr "%1:%2"
 
 msgid "pc_avatar_audio_policy"
-msgstr "套用特效後，您的內容將從我們的伺服器中刪除。您應對使用抽樣 AI 虛擬替身製作的內容承擔全部責任。使用這項功能即表示您同意遵守 <a style='color:#00c1cd;text-decoration:none' href='statement'>CapCut 社群自律公約</a>。"
+msgstr "套用特效後，您的內容將從我們的伺服器中刪除。您應對使用抽樣 AI 虛擬替身製作的內容承擔全部責任。使用這項功能即表示您同意遵守 <a style='color:#00c1cd;text-decoration:none' href='statement'>NAV Editor 社群自律公約</a>。"
 
 msgid "pc_avatar_audio_recognize_retry"
 msgstr "無法辨識音訊中的語音"
@@ -14162,7 +14162,7 @@ msgid "pc_avatar_confirm_submission"
 msgstr "確定要上傳您的同意影片嗎？"
 
 msgid "pc_avatar_current_version_low"
-msgstr "請更新 CapCut 以繼續操作。更新期間務必連線到網際網路。"
+msgstr "請更新 NAV Editor 以繼續操作。更新期間務必連線到網際網路。"
 
 msgid "pc_avatar_cus"
 msgstr "無法變更自訂 AI 虛擬替身的背景"
@@ -14174,7 +14174,7 @@ msgid "pc_avatar_custom"
 msgstr "製作中"
 
 msgid "pc_avatar_custom_authorization"
-msgstr "我的名字是[全名]。我謹此同意授權 CapCut 使用此影片產生自訂 AI 虛擬替身和 AI 合成語音，並且我進一步同意對我提供的影片及使用此功能產生的任何內容和活動負責。"
+msgstr "我的名字是[全名]。我謹此同意授權 NAV Editor 使用此影片產生自訂 AI 虛擬替身和 AI 合成語音，並且我進一步同意對我提供的影片及使用此功能產生的任何內容和活動負責。"
 
 msgid "pc_avatar_customization"
 msgstr "製作 AI 虛擬替身"
@@ -14222,7 +14222,7 @@ msgid "pc_avatar_desc_photo"
 msgstr "讓您的照片開口說話或唱歌。"
 
 msgid "pc_avatar_desc_photo_use"
-msgstr "使用此功能，即表示您確認您擁有或有權使用上傳的照片、影片或音訊。您同意您的內容將遵守法律、不侵犯第三方權利，並遵守 CapCut 的《社群自律公約》。您對任何侵權或濫用行為承擔全部責任。對於未經授權使用上傳內容的行為，我們概不負責。使用此功能即表示您同意我們的<a href=\"%1\">服務條款</a>和<a href=\"%2\">隱私權政策</a>，包括賠償條款。"
+msgstr "使用此功能，即表示您確認您擁有或有權使用上傳的照片、影片或音訊。您同意您的內容將遵守法律、不侵犯第三方權利，並遵守 NAV Editor 的《社群自律公約》。您對任何侵權或濫用行為承擔全部責任。對於未經授權使用上傳內容的行為，我們概不負責。使用此功能即表示您同意我們的<a href=\"%1\">服務條款</a>和<a href=\"%2\">隱私權政策</a>，包括賠償條款。"
 
 msgid "pc_avatar_download_pdf"
 msgstr "下載"
@@ -14478,7 +14478,7 @@ msgid "pc_avatar_template_creation"
 msgstr "無法在範本中使用自訂 AI 虛擬替身"
 
 msgid "pc_avatar_text"
-msgstr "我的名字是[全名]。我謹此同意授權 CapCut 使用此影片產生自訂 AI 虛擬替身和 AI 合成語音，並且我進一步同意對我提供的影片及使用此功能產生的任何內容和活動負責。"
+msgstr "我的名字是[全名]。我謹此同意授權 NAV Editor 使用此影片產生自訂 AI 虛擬替身和 AI 合成語音，並且我進一步同意對我提供的影片及使用此功能產生的任何內容和活動負責。"
 
 msgid "pc_avatar_text_full_name"
 msgstr "[完整名稱]"
@@ -14616,7 +14616,7 @@ msgid "pc_avatar_upgrade"
 msgstr "更新"
 
 msgid "pc_avatar_upgraded"
-msgstr "更新 CapCut"
+msgstr "更新 NAV Editor"
 
 msgid "pc_avatar_upload_consent_video_first"
 msgstr "影片長度不得超過 45 秒"
@@ -14661,7 +14661,7 @@ msgid "pc_avatar_upload_video_time_subtitle"
 msgstr "用 10 秒的影片製作您的 AI 虛擬替身"
 
 msgid "pc_avatar_uploading_dont_close"
-msgstr "上傳期間請勿關閉 CapCut。這個視窗可隨時關閉。"
+msgstr "上傳期間請勿關閉 NAV Editor。這個視窗可隨時關閉。"
 
 msgid "pc_avatar_uploading_dont_close_title"
 msgstr "正在上傳您的影片…%1%"
@@ -14850,7 +14850,7 @@ msgid "pc_backup_auto"
 msgstr "自動上傳"
 
 msgid "pc_backup_auto_open"
-msgstr "開啟此功能即可自動將您的專案上傳到空間。您也可以在 CapCut 行動版和 CapCut 線上版中找到最新的專案。"
+msgstr "開啟此功能即可自動將您的專案上傳到空間。您也可以在 NAV Editor 行動版和 NAV Editor 線上版中找到最新的專案。"
 
 msgid "pc_backup_auto_path"
 msgstr "上傳到"
@@ -14955,13 +14955,13 @@ msgid "pc_backup_upload_file_none_pad"
 msgstr "還沒有檔案。請點擊「上傳」來上傳檔案。"
 
 msgid "pc_banner_download"
-msgstr "為了獲得更好的編輯體驗，請下載 CapCut 桌面版。"
+msgstr "為了獲得更好的編輯體驗，請下載 NAV Editor 桌面版。"
 
 msgid "pc_banner_here"
-msgstr "CapCut 桌面版推出囉"
+msgstr "NAV Editor 桌面版推出囉"
 
 msgid "pc_banner_ques"
-msgstr "CapCut 調查問卷"
+msgstr "NAV Editor 調查問卷"
 
 msgid "pc_banner_try"
 msgstr "立即試用"
@@ -15091,7 +15091,7 @@ msgid "pc_birthday_info_remove_account_button"
 msgstr "登出"
 
 msgid "pc_birthday_info_remove_account_desc"
-msgstr "您的帳號已被禁用，並將於 %1 刪除，因為您似乎不符合使用 CapCut 的年齡要求。如果您認為其中有誤，可以在 %2 之前透過 CapCut 應用程式提出申訴。"
+msgstr "您的帳號已被禁用，並將於 %1 刪除，因為您似乎不符合使用 NAV Editor 的年齡要求。如果您認為其中有誤，可以在 %2 之前透過 NAV Editor 應用程式提出申訴。"
 
 msgid "pc_birthday_info_remove_account_title"
 msgstr "您的帳號將於 %1 刪除"
@@ -15148,7 +15148,7 @@ msgid "pc_brand_adjust_preset_twohundred"
 msgstr "您最多可以新增 200 個調整預設組"
 
 msgid "pc_brand_app_unavailable"
-msgstr "目前 CapCut 行動版不提供品牌套件。無法在 CapCut 行動版中開啟使用品牌素材的專案。"
+msgstr "目前 NAV Editor 行動版不提供品牌套件。無法在 NAV Editor 行動版中開啟使用品牌素材的專案。"
 
 msgid "pc_brand_awareness"
 msgstr "品牌知名度"
@@ -15277,10 +15277,10 @@ msgid "pc_brand_pro"
 msgstr "加入"
 
 msgid "pc_brand_pro_available"
-msgstr "您必須升級到 CapCut Pro 才能使用品牌套件。"
+msgstr "您必須升級到 NAV Editor Pro 才能使用品牌套件。"
 
 msgid "pc_brand_pro_available_n"
-msgstr "您必須升級到 CapCut Pro 才能使用品牌套件。"
+msgstr "您必須升級到 NAV Editor Pro 才能使用品牌套件。"
 
 msgid "pc_brand_pro_cancel"
 msgstr "取消"
@@ -15310,10 +15310,10 @@ msgid "pc_brand_space_share"
 msgstr "將預設組新增至您空間內的品牌套件中，供所有空間成員使用。"
 
 msgid "pc_brand_space_subscribe"
-msgstr "如要使用品牌套件，請聯絡您的空間擁有者升級到 CapCut Pro。"
+msgstr "如要使用品牌套件，請聯絡您的空間擁有者升級到 NAV Editor Pro。"
 
 msgid "pc_brand_space_subscribe_n"
-msgstr "如要使用品牌套件，請聯絡您的空間擁有者升級到 CapCut Pro。"
+msgstr "如要使用品牌套件，請聯絡您的空間擁有者升級到 NAV Editor Pro。"
 
 msgid "pc_brand_start"
 msgstr "開始使用品牌套件"
@@ -15421,7 +15421,7 @@ msgid "pc_bw_clear"
 msgstr "清晰度"
 
 msgid "pc_bw_update"
-msgstr "將 CapCut 更新至最新版本，以使用預設組。"
+msgstr "將 NAV Editor 更新至最新版本，以使用預設組。"
 
 msgid "pc_bw_white"
 msgstr "白色"
@@ -15493,7 +15493,7 @@ msgid "pc_cannot_apply_all_while_other_clips_keyframed"
 msgstr "其他片段是新增的影格時，無法套用到所有關鍵影格"
 
 msgid "pc_cannot_buy_storage_desc"
-msgstr "您可以前往 CapCut 行動應用程式來為這個空間取得儲存量。"
+msgstr "您可以前往 NAV Editor 行動應用程式來為這個空間取得儲存量。"
 
 msgid "pc_cannot_buy_storage_title"
 msgstr "無法升級"
@@ -15510,28 +15510,28 @@ msgstr "無法在目前的點選取時間範圍"
 msgid "pc_canvas_settings"
 msgstr "畫布設定"
 
-msgid "pc_capcut_1min_jointowin_checked"
-msgstr "您已加入活動。現在從 CapCut 分享到 TikTok 的所有 1 分鐘以上影片都會計入您的活動進度。"
+msgid "pc_nav-editor_1min_jointowin_checked"
+msgstr "您已加入活動。現在從 NAV Editor 分享到 TikTok 的所有 1 分鐘以上影片都會計入您的活動進度。"
 
-msgid "pc_capcut_1min_jointowin_notcheck"
-msgstr "加入 <a style='color:#00c1cd' href=\"%1\">#CapCut1min+</a> 贏取免費 Pro 和禮品卡。🎁"
+msgid "pc_nav-editor_1min_jointowin_notcheck"
+msgstr "加入 <a style='color:#00c1cd' href=\"%1\">#NAV Editor1min+</a> 贏取免費 Pro 和禮品卡。🎁"
 
-msgid "pc_capcut_bug_report"
-msgstr "CapCut - 錯誤報告"
+msgid "pc_nav-editor_bug_report"
+msgstr "NAV Editor - 錯誤報告"
 
-msgid "pc_capcut_creator_agreement_web"
-msgstr "CapCut 創作者服務條款"
+msgid "pc_nav-editor_creator_agreement_web"
+msgstr "NAV Editor 創作者服務條款"
 
-msgid "pc_capcut_download_mac"
+msgid "pc_nav-editor_download_mac"
 msgstr "下載 Mac 版"
 
-msgid "pc_capcut_download_win"
+msgid "pc_nav-editor_download_win"
 msgstr "下載 Windows 版"
 
-msgid "pc_capcut_privacy_choices"
+msgid "pc_nav-editor_privacy_choices"
 msgstr "您的隱私權選擇"
 
-msgid "pc_capcut_privacy_notice"
+msgid "pc_nav-editor_privacy_notice"
 msgstr ""
 "我們更新了《隱私權政策》以納入更多資訊，例如：\n"
 "- 您根據適用法律享有的權利以及如何行使這些權利的說明；\n"
@@ -15539,7 +15539,7 @@ msgstr ""
 "- 我們如何使用您的資訊。\n"
 "按一下這裡查看我們更新後的《隱私權政策》。"
 
-msgid "pc_capcut_privacy_notice_pad"
+msgid "pc_nav-editor_privacy_notice_pad"
 msgstr ""
 "我們更新了《隱私權政策》以納入更多資訊，例如：\n"
 "- 您根據適用法律享有的權利以及如何行使這些權利的說明；\n"
@@ -15547,11 +15547,11 @@ msgstr ""
 "- 我們如何使用您的資訊。\n"
 "請點擊這裡查看我們更新後的《隱私權政策》。"
 
-msgid "pc_capcut_request_collection"
-msgstr "是否要允許 CapCut 收集您的輸入內容和產生的腳本？"
+msgid "pc_nav-editor_request_collection"
+msgstr "是否要允許 NAV Editor 收集您的輸入內容和產生的腳本？"
 
-msgid "pc_capcut_tool"
-msgstr "CapCut 桌面版是一款專業且易於使用的影片編輯器。"
+msgid "pc_nav-editor_tool"
+msgstr "NAV Editor 桌面版是一款專業且易於使用的影片編輯器。"
 
 msgid "pc_capitalization_all_lowercase"
 msgstr "小寫"
@@ -15572,7 +15572,7 @@ msgid "pc_captain_apply_cc_settings_cancel_cta"
 msgstr "取消"
 
 msgid "pc_captain_apply_cc_settings_desc"
-msgstr "系統會將您在 CapCut 中的語言和編輯設定匯入這個新的桌面版應用程式，以提供順暢無縫的體驗。"
+msgstr "系統會將您在 NAV Editor 中的語言和編輯設定匯入這個新的桌面版應用程式，以提供順暢無縫的體驗。"
 
 msgid "pc_captain_apply_cc_settings_done_restart_later_cta"
 msgstr "稍後重新啟動"
@@ -15581,10 +15581,10 @@ msgid "pc_captain_apply_cc_settings_done_restart_now_cta"
 msgstr "立即重新啟動"
 
 msgid "pc_captain_apply_cc_settings_done_title"
-msgstr "CapCut 設定已匯入。請重新啟動以套用變更。"
+msgstr "NAV Editor 設定已匯入。請重新啟動以套用變更。"
 
 msgid "pc_captain_apply_cc_settings_title"
-msgstr "是否要匯入您的 CapCut 設定？"
+msgstr "是否要匯入您的 NAV Editor 設定？"
 
 msgid "pc_captain_apply_cc_settings_wip_popup_cta"
 msgstr "取消"
@@ -15596,13 +15596,13 @@ msgid "pc_captain_new_app_import_projects_cta"
 msgstr "匯入"
 
 msgid "pc_captain_new_app_import_projects_desc"
-msgstr "存取您的 CapCut 專案位置並選取要匯入專案的位置"
+msgstr "存取您的 NAV Editor 專案位置並選取要匯入專案的位置"
 
 msgid "pc_captain_new_app_import_projects_done_toast"
 msgstr "已匯入 %1 個專案"
 
 msgid "pc_captain_new_app_import_projects_entry"
-msgstr "匯入 CapCut 專案"
+msgstr "匯入 NAV Editor 專案"
 
 msgid "pc_captain_new_app_import_projects_error"
 msgstr "沒有可匯入的專案"
@@ -15647,7 +15647,7 @@ msgid "pc_captain_new_project_popup_cta2"
 msgstr "開啟專案"
 
 msgid "pc_captain_new_project_popup_desc"
-msgstr "這個專案是從更高版本的 CapCut 桌面版匯入的。開啟時某些元素可能無法使用。"
+msgstr "這個專案是從更高版本的 NAV Editor 桌面版匯入的。開啟時某些元素可能無法使用。"
 
 msgid "pc_captain_new_project_popup_title"
 msgstr "要開啟這個專案嗎？"
@@ -15656,10 +15656,10 @@ msgid "pc_captain_transfer_create_new_account_cta"
 msgstr "建立新帳號"
 
 msgid "pc_captain_transfer_find_account_error_popup_desc"
-msgstr "請登入 CapCut 來識別您的帳號，然後我們將在新桌面版本中復原您的 CapCut 帳號。在完成復原後，您將無法使用此帳號登入先前的桌面版本。"
+msgstr "請登入 NAV Editor 來識別您的帳號，然後我們將在新桌面版本中復原您的 NAV Editor 帳號。在完成復原後，您將無法使用此帳號登入先前的桌面版本。"
 
 msgid "pc_captain_transfer_find_account_error_popup_title"
-msgstr "已經是 CapCut 使用者？"
+msgstr "已經是 NAV Editor 使用者？"
 
 msgid "pc_captain_transfer_get_new_version_cta_cancel"
 msgstr "取消"
@@ -15668,16 +15668,16 @@ msgid "pc_captain_transfer_get_new_version_cta_download"
 msgstr "立即下載"
 
 msgid "pc_captain_transfer_get_new_version_desc_split1"
-msgstr "全新「CapCut 美國版」將在美國推出。從 2025 年 4 月 5 日起，[OpCo] 將是您個人資料的控管者。您的個人資料的儲存位置將於 2025 年 12 月 31 日左右變更為包括馬來西亞。"
+msgstr "全新「NAV Editor 美國版」將在美國推出。從 2025 年 4 月 5 日起，[OpCo] 將是您個人資料的控管者。您的個人資料的儲存位置將於 2025 年 12 月 31 日左右變更為包括馬來西亞。"
 
 msgid "pc_captain_transfer_get_new_version_desc_split2"
 msgstr "您可以在 2026 年 12 月 31 日之前造訪<here>這裡</here>存取及下載您的個人資料。我們已更新<privacy-policy>隱私權政策</privacy-policy>和<terms-of-service>服務條款</terms-of-service>，並自 2025 年 4 月 5 日起生效。"
 
 msgid "pc_captain_transfer_get_new_version_desc_split3"
-msgstr "下載新的桌面版本以繼續在美國存取 CapCut！"
+msgstr "下載新的桌面版本以繼續在美國存取 NAV Editor！"
 
 msgid "pc_captain_transfer_get_new_version_desc_splitnew"
-msgstr "如果您一直是透過 App Store 或 Google Play 支付 CapCut 自動續訂型訂閱的費用，請在新的桌面版中復原您的帳號後取消，以免發生重複扣款的情況。如需協助，請聯絡 capcut.support@bytedance.com。"
+msgstr "如果您一直是透過 App Store 或 Google Play 支付 NAV Editor 自動續訂型訂閱的費用，請在新的桌面版中復原您的帳號後取消，以免發生重複扣款的情況。如需協助，請聯絡 nav-editor.support@bytedance.com。"
 
 msgid "pc_captain_transfer_get_new_version_title"
 msgstr "取得新的桌面版本"
@@ -15698,7 +15698,7 @@ msgid "pc_captain_transfer_link_email_desc"
 msgstr "您的帳號可能存在風險。請連結您的電子郵件，以確保帳號安全並輕鬆復原。"
 
 msgid "pc_captain_transfer_link_email_m10n_desc2"
-msgstr "請連結您的電子郵件以便復原帳號，當 CapCut 有任何更新時，也能保留訂閱權益。"
+msgstr "請連結您的電子郵件以便復原帳號，當 NAV Editor 有任何更新時，也能保留訂閱權益。"
 
 msgid "pc_captain_transfer_link_email_title"
 msgstr "將電子郵件連結到您的帳號"
@@ -15707,13 +15707,13 @@ msgid "pc_captain_transfer_maybe_later_cta"
 msgstr "以後再說"
 
 msgid "pc_captain_transfer_new_app_new_account_done_toast"
-msgstr "您的新帳號已準備就緒。歡迎使用 CapCut 美國版！"
+msgstr "您的新帳號已準備就緒。歡迎使用 NAV Editor 美國版！"
 
 msgid "pc_captain_transfer_new_app_welcome_header"
 msgstr "歡迎回來！"
 
 msgid "pc_captain_transfer_new_app_welcome_phone_email_desc"
-msgstr "您有多個現有 CapCut 帳號已連結至這個登入方式。請選取一個帳號 (包括相關專案和資料) 以復原到 CapCut 美國版。在完成復原後，您將無法使用這個帳號登入先前的 CapCut 桌面版本。"
+msgstr "您有多個現有 NAV Editor 帳號已連結至這個登入方式。請選取一個帳號 (包括相關專案和資料) 以復原到 NAV Editor 美國版。在完成復原後，您將無法使用這個帳號登入先前的 NAV Editor 桌面版本。"
 
 msgid "pc_captain_transfer_new_app_welcome_signedup_date"
 msgstr "註冊日期"
@@ -15722,16 +15722,16 @@ msgid "pc_captain_transfer_new_app_welcome_small_title"
 msgstr "選取要復原的帳號"
 
 msgid "pc_captain_transfer_new_app_welcome_third_party_desc_split1"
-msgstr "您有一個現有 CapCut 帳號已連結至這個登入方式。如果您選擇復原 CapCut 美國版的帳號 (包括專案和資料)，您將無法使用這個帳號登入先前的 CapCut 桌面版本。"
+msgstr "您有一個現有 NAV Editor 帳號已連結至這個登入方式。如果您選擇復原 NAV Editor 美國版的帳號 (包括專案和資料)，您將無法使用這個帳號登入先前的 NAV Editor 桌面版本。"
 
 msgid "pc_captain_transfer_new_app_welcome_third_party_desc_split2"
-msgstr "如果您暫時不想在 CapCut 美國版中復原現有帳號，您可以在 2026 年 12 月 31 日之前建立一個新帳號，或者稍後在新桌面版本的 [設定] > [管理帳號] 中進行復原，在完成復原後，您先前的 CapCut 帳號將被刪除。"
+msgstr "如果您暫時不想在 NAV Editor 美國版中復原現有帳號，您可以在 2026 年 12 月 31 日之前建立一個新帳號，或者稍後在新桌面版本的 [設定] > [管理帳號] 中進行復原，在完成復原後，您先前的 NAV Editor 帳號將被刪除。"
 
 msgid "pc_captain_transfer_new_app_welcome_title"
-msgstr "歡迎使用 CapCut 美國版！"
+msgstr "歡迎使用 NAV Editor 美國版！"
 
 msgid "pc_captain_transfer_old_signin_fail_toast"
-msgstr "已在 CapCut 美國版中復原此帳號。您無法再使用此帳號登入 CapCut。"
+msgstr "已在 NAV Editor 美國版中復原此帳號。您無法再使用此帳號登入 NAV Editor。"
 
 msgid "pc_captain_transfer_recover_account_cta"
 msgstr "復原帳號"
@@ -15740,13 +15740,13 @@ msgid "pc_captain_transfer_recover_account_error_toast"
 msgstr "無法復原帳號，請重試。"
 
 msgid "pc_captain_transfer_recover_account_popup_desc"
-msgstr "請登入 CapCut 來識別您的帳號，然後我們將在新的桌面版本中復原您的 CapCut 帳號。在完成復原後，您將無法使用這個帳號登入先前的桌面版本。如果這個帳號使用相同的登入方式，那麼您現有的專案和資料將會被已復原 CapCut 帳號中的專案和資料所取代。"
+msgstr "請登入 NAV Editor 來識別您的帳號，然後我們將在新的桌面版本中復原您的 NAV Editor 帳號。在完成復原後，您將無法使用這個帳號登入先前的桌面版本。如果這個帳號使用相同的登入方式，那麼您現有的專案和資料將會被已復原 NAV Editor 帳號中的專案和資料所取代。"
 
 msgid "pc_captain_transfer_recover_account_popup_title"
-msgstr "復原您的 CapCut 帳號"
+msgstr "復原您的 NAV Editor 帳號"
 
 msgid "pc_captain_transfer_recover_account_title"
-msgstr "復原 CapCut 帳號"
+msgstr "復原 NAV Editor 帳號"
 
 msgid "pc_captain_transfer_recover_done_toast"
 msgstr "已復原帳號"
@@ -16160,29 +16160,29 @@ msgid "pc_cbr"
 msgstr "CBR (靜態位元率)"
 
 msgid "pc_cc_commercial_music_definition_a"
-msgstr "「商用音樂」包含全球超過 520,000 種不同風格和流派的音樂素材。資料庫中的所有音樂都經過預先授權，可用於商業用途，因此 CapCut 使用者無需自行經歷漫長的獲取授權過程。商用音樂有不同類型的授權，有的只適用於 CapCut 使用者在 CapCut 和 TikTok 上的商業內容，有的適用於其他社群平台。請按一下每個特定聲音以查看版權資訊和授權詳情。「商用音樂」提供搖滾、嘻哈、電子和民俗音樂等各種流派的純音樂與有歌詞音樂，內容將會持續擴充。"
+msgstr "「商用音樂」包含全球超過 520,000 種不同風格和流派的音樂素材。資料庫中的所有音樂都經過預先授權，可用於商業用途，因此 NAV Editor 使用者無需自行經歷漫長的獲取授權過程。商用音樂有不同類型的授權，有的只適用於 NAV Editor 使用者在 NAV Editor 和 TikTok 上的商業內容，有的適用於其他社群平台。請按一下每個特定聲音以查看版權資訊和授權詳情。「商用音樂」提供搖滾、嘻哈、電子和民俗音樂等各種流派的純音樂與有歌詞音樂，內容將會持續擴充。"
 
 msgid "pc_cc_commercial_music_definition_a_pad"
-msgstr "「商業音樂」包含全球超過 520,000 個不同風格和流派的音樂素材。資料庫中的所有音樂都經過預先授權，可用於商業用途，因此 CapCut 使用者無需自行經歷漫長的獲取授權過程。商業音樂有不同類型的授權，有的只適用於 CapCut 使用者在 CapCut 和 TikTok 上的商業內容，有的適用於其他社群平台。請點擊每個特定聲音以查看版權資訊和授權詳情。「商業音樂」提供搖滾、嘻哈、電子和民俗音樂等各種流派的純音樂與有歌詞音樂，內容將會持續擴充。"
+msgstr "「商業音樂」包含全球超過 520,000 個不同風格和流派的音樂素材。資料庫中的所有音樂都經過預先授權，可用於商業用途，因此 NAV Editor 使用者無需自行經歷漫長的獲取授權過程。商業音樂有不同類型的授權，有的只適用於 NAV Editor 使用者在 NAV Editor 和 TikTok 上的商業內容，有的適用於其他社群平台。請點擊每個特定聲音以查看版權資訊和授權詳情。「商業音樂」提供搖滾、嘻哈、電子和民俗音樂等各種流派的純音樂與有歌詞音樂，內容將會持續擴充。"
 
 msgid "pc_cc_commercial_music_definition_q"
 msgstr "什麼是商用音樂？"
 
 msgid "pc_cc_commercial_music_free_a"
-msgstr "在某些情況下，CapCut 可能會提供商用音樂，供使用者免費將其放入商用影片一段指定時間。CapCut 有權隨時自行決定將免費期限終止。如要免費使用這類音樂，請確保在指定的免費期限內，按照 CapCut 材料授權協議下的所有指示發佈您的創作"
+msgstr "在某些情況下，NAV Editor 可能會提供商用音樂，供使用者免費將其放入商用影片一段指定時間。NAV Editor 有權隨時自行決定將免費期限終止。如要免費使用這類音樂，請確保在指定的免費期限內，按照 NAV Editor 材料授權協議下的所有指示發佈您的創作"
 
 msgid "pc_cc_commercial_music_free_q"
 msgstr "什麼是限時免費的商用音樂？"
 
 msgid "pc_cc_commercial_music_other_source_a"
-msgstr "請注意，CapCut 尚未授權將其用於商業目的。如果您選擇在有機或商業內容中使用原創音樂，請諮詢您的法務團隊，確保您已取得適當授權。"
+msgstr "請注意，NAV Editor 尚未授權將其用於商業目的。如果您選擇在有機或商業內容中使用原創音樂，請諮詢您的法務團隊，確保您已取得適當授權。"
 
 msgid "pc_cc_commercial_music_other_source_q"
 msgstr "我還可以使用原創音樂或從其他地方獲得授權的商用音樂嗎？"
 
 msgid "pc_cc_commercial_music_path_a"
 msgstr ""
-"若要在 CapCut 電腦版應用程式中尋找商用音樂：\n"
+"若要在 NAV Editor 電腦版應用程式中尋找商用音樂：\n"
 "1. 開啟一個專案。\n"
 "2. 按一下 [音訊]，然後按一下 [音樂]。\n"
 "3. 按一下搜尋方塊附近的篩選圖示，然後選取 [商用]。 \n"
@@ -16190,7 +16190,7 @@ msgstr ""
 
 msgid "pc_cc_commercial_music_path_a_pad"
 msgstr ""
-"若要在 CapCut 電腦版應用程式中尋找商業音樂：\n"
+"若要在 NAV Editor 電腦版應用程式中尋找商業音樂：\n"
 "1. 開啟一個專案。\n"
 "2. 點擊「音訊」，然後點擊「音樂」。\n"
 "3. 點擊搜尋方塊附近的篩選圖示，然後選取「商業」。\n"
@@ -16203,17 +16203,17 @@ msgid "pc_cc_commercial_music_terms"
 msgstr "商用音樂條款"
 
 msgid "pc_cc_commercial_music_terms_desc"
-msgstr "CapCut 材料授權協議"
+msgstr "NAV Editor 材料授權協議"
 
 msgid "pc_cc_commercial_music_use_method_a"
 msgstr ""
-"CapCut 音樂資料庫中提供的商用音樂可供所有使用者使用。\n"
-"您已預先獲得授權，可在 CapCut 和 TikTok 及其他社交平台上的影片廣告中使用資料庫中的商用音樂。請按一下各個音樂來查看版權資訊和授權詳情。"
+"NAV Editor 音樂資料庫中提供的商用音樂可供所有使用者使用。\n"
+"您已預先獲得授權，可在 NAV Editor 和 TikTok 及其他社交平台上的影片廣告中使用資料庫中的商用音樂。請按一下各個音樂來查看版權資訊和授權詳情。"
 
 msgid "pc_cc_commercial_music_use_method_a_pad"
 msgstr ""
-"CapCut 音樂資料庫中提供的商業音樂可供所有使用者使用。\n"
-"您已預先獲得授權，可在 CapCut 和 TikTok 及其他社群平台上的影片廣告中使用資料庫中的商業音樂。請點擊各個音樂來查看版權資訊和授權詳情。"
+"NAV Editor 音樂資料庫中提供的商業音樂可供所有使用者使用。\n"
+"您已預先獲得授權，可在 NAV Editor 和 TikTok 及其他社群平台上的影片廣告中使用資料庫中的商業音樂。請點擊各個音樂來查看版權資訊和授權詳情。"
 
 msgid "pc_cc_commercial_music_use_method_q"
 msgstr "我可以將商用音樂用於何處以及如何使用？"
@@ -16228,13 +16228,13 @@ msgid "pc_cc_language_type_title"
 msgstr "語言"
 
 msgid "pc_cc_pro_running_close_before_continuing"
-msgstr "CapCut 正在執行。請先結束，再開啟新版本。"
+msgstr "NAV Editor 正在執行。請先結束，再開啟新版本。"
 
 msgid "pc_cc_pro_running_close_before_uninstall"
-msgstr "CapCut 正在執行。請先結束，再取消安裝。"
+msgstr "NAV Editor 正在執行。請先結束，再取消安裝。"
 
 msgid "pc_cc_prohibited_running_lower_win7"
-msgstr "無法在低於 Windows 7 的系統相容模式下執行 CapCut"
+msgstr "無法在低於 Windows 7 的系統相容模式下執行 NAV Editor"
 
 msgid "pc_cc_text_effect_beyond_the_page"
 msgstr "描邊或陰影太大，無法完整顯示在螢幕上"
@@ -16252,16 +16252,16 @@ msgid "pc_cc_text_effect_edit_stuck"
 msgstr "紋理影像過大或過多，導致特效不流暢"
 
 msgid "pc_cc_text_effect_homogeneous_effect"
-msgstr "特效相似或相同。常見原因包括：此文字特效與 CapCut 現有文字特效高度相似，或是您已發佈過此文字特效。"
+msgstr "特效相似或相同。常見原因包括：此文字特效與 NAV Editor 現有文字特效高度相似，或是您已發佈過此文字特效。"
 
 msgid "pc_cc_text_effect_icon_overlap"
-msgstr "特效重疊。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "特效重疊。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "pc_cc_text_effect_icon_size"
-msgstr "圖示太大/太小。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "圖示太大/太小。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "pc_cc_text_effect_icon_text"
-msgstr "圖示文字錯誤。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "圖示文字錯誤。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "pc_cc_text_effect_low_ fitness"
 msgstr "圖示不合適。常見原因包括：此文字特效的圖示過大或過小，或字母/文字重疊。"
@@ -16299,7 +16299,7 @@ msgstr ""
 "-描邊粗細度 > 100"
 
 msgid "pc_cc_text_effect_resource_loss"
-msgstr "特效遺失。套用時，有一個或多個特效無法正確載入。請嘗試使用最新版本的 CapCut 桌面版重新發佈。"
+msgstr "特效遺失。套用時，有一個或多個特效無法正確載入。請嘗試使用最新版本的 NAV Editor 桌面版重新發佈。"
 
 msgid "pc_cc_text_effect_shadow_blur_issue"
 msgstr "外部陰影模糊不平順，模糊區與背景之間出現明顯邊界"
@@ -16326,10 +16326,10 @@ msgid "pc_cc_text_effect_thin_font_low_readability"
 msgstr "字型過細，導致易讀性低"
 
 msgid "pc_cc_text_effect_violate_community_norms"
-msgstr "此文字特效違反了《CapCut 社群自律公約》。"
+msgstr "此文字特效違反了《NAV Editor 社群自律公約》。"
 
 msgid "pc_cc_x_dreamina_m10n_account_unmatch_hover"
-msgstr "請使用相同帳號領取您的 CapCut 福利。請切換帳號並重試。"
+msgstr "請使用相同帳號領取您的 NAV Editor 福利。請切換帳號並重試。"
 
 msgid "pc_cc_x_dreamina_m10n_claim_popup_btn1"
 msgstr "立即領取"
@@ -16365,14 +16365,14 @@ msgstr "知道了"
 
 msgid "pc_cc_x_dreamina_m10n_free_days_intro_popup_desc"
 msgstr ""
-"• 享有 %1 天的 Dreamina Basic 免費使用權，另可獲得 CapCut 訂閱內含的 %2 點額度。請在升級後 15 天內領取。\n"
+"• 享有 %1 天的 Dreamina Basic 免費使用權，另可獲得 NAV Editor 訂閱內含的 %2 點額度。請在升級後 15 天內領取。\n"
 "• 探索代理、畫布等功能，所有功能均由 Dreamina Seedance 2.0 提供技術支援。"
 
 msgid "pc_cc_x_dreamina_m10n_free_days_intro_popup_title"
 msgstr "一次升級。兩種創作體驗。"
 
 msgid "pc_cc_x_dreamina_m10n_received_hover"
-msgstr "您的 CapCut 訂閱福利已送達。立即開始創作！"
+msgstr "您的 NAV Editor 訂閱福利已送達。立即開始創作！"
 
 msgid "pc_cc_x_dreamina_m10n_received_popup_btn"
 msgstr "解鎖更多"
@@ -16381,7 +16381,7 @@ msgid "pc_cc_x_dreamina_m10n_received_popup_desc"
 msgstr "您已獲得 %1 天 Basic。立即體驗 Dreamina Seedance 2.0！"
 
 msgid "pc_cc_x_dreamina_m10n_received_popup_title"
-msgstr "您的 CapCut 訂閱福利已送達 🎉"
+msgstr "您的 NAV Editor 訂閱福利已送達 🎉"
 
 msgid "pc_cc_x_dreamina_m10n_to_claim_profile_banner"
 msgstr "領取您的 %1 天 Dreamina Basic 使用權"
@@ -17132,7 +17132,7 @@ msgid "pc_claim_fail_popup"
 msgstr "您無法獲得免費的 Pro 訂閱。因為您未符合部分要求，或活動已結束。"
 
 msgid "pc_claim_fail_tittle"
-msgstr "無法免費取得 CapCut Pro"
+msgstr "無法免費取得 NAV Editor Pro"
 
 msgid "pc_claim_succ_tittle"
 msgstr "您已獲得免費的 Pro 訂閱"
@@ -17228,10 +17228,10 @@ msgid "pc_click_sign"
 msgstr "立即登入"
 
 msgid "pc_click_submit_data_log"
-msgstr "點擊 [提交] 後，包括記錄和當機資料在內的資料就會傳送到 CapCut，以協助解決問題、改進我們的服務，唯須遵守我們的%1。"
+msgstr "點擊 [提交] 後，包括記錄和當機資料在內的資料就會傳送到 NAV Editor，以協助解決問題、改進我們的服務，唯須遵守我們的%1。"
 
 msgid "pc_click_submit_data_log_pad"
-msgstr "點擊「提交」後，包括記錄和當機資料在內的資料就會傳送到 CapCut，以協助解決問題、改善我們的服務，唯須遵守我們的%1。"
+msgstr "點擊「提交」後，包括記錄和當機資料在內的資料就會傳送到 NAV Editor，以協助解決問題、改善我們的服務，唯須遵守我們的%1。"
 
 msgid "pc_click_the_image_above_to_learn_more_and_make_video"
 msgstr "點選上方的影像，來瞭解如何更輕鬆地創作影片"
@@ -17261,7 +17261,7 @@ msgid "pc_clip_name_multi_camera"
 msgstr "多機剪輯片段 %1"
 
 msgid "pc_clip_profession_edition_not_display"
-msgstr "無法執行 CapCut。請更新顯示卡驅動程式或換另一台電腦試試。"
+msgstr "無法執行 NAV Editor。請更新顯示卡驅動程式或換另一台電腦試試。"
 
 msgid "pc_clip_select_region"
 msgstr "選取有片段的區域"
@@ -17786,7 +17786,7 @@ msgid "pc_closed_beta_can_set_in_version_num"
 msgstr "測試版測試版本已關閉。您可以在 [設定] > [版本] 中開啟此功能。"
 
 msgid "pc_closing_window_will_not_affect_upgrade"
-msgstr "CapCut 正在升級中。關閉此視窗不會影響升級。"
+msgstr "NAV Editor 正在升級中。關閉此視窗不會影響升級。"
 
 msgid "pc_clothvideo_action_choose"
 msgstr "選擇動作"
@@ -17828,7 +17828,7 @@ msgid "pc_clothvideo_failed_toast"
 msgstr "無法產生"
 
 msgid "pc_clothvideo_legal"
-msgstr "您應對根據您的輸入產生的內容承擔全部責任。您確認此功能可能會提供由 AI 模型根據您的輸入產生的內容。使用此功能，即表示您確認擁有使用輸入內容所需的所有必要權利、授權和權限，並且不會侵犯任何第三方的權利。此外，您同意遵守 <a style='color:#00C1CD;text-decoration:none' href='statement1'>CapCut 社群自律公約</a>。您應對此圖片及影片內容的最終版本承擔最終責任。CapCut 不對使用此功能產生的任何內容提供背書、贊助或核准。"
+msgstr "您應對根據您的輸入產生的內容承擔全部責任。您確認此功能可能會提供由 AI 模型根據您的輸入產生的內容。使用此功能，即表示您確認擁有使用輸入內容所需的所有必要權利、授權和權限，並且不會侵犯任何第三方的權利。此外，您同意遵守 <a style='color:#00C1CD;text-decoration:none' href='statement1'>NAV Editor 社群自律公約</a>。您應對此圖片及影片內容的最終版本承擔最終責任。NAV Editor 不對使用此功能產生的任何內容提供背書、贊助或核准。"
 
 msgid "pc_clothvideo_name"
 msgstr "時裝模特兒影片"
@@ -18007,7 +18007,7 @@ msgid "pc_cloud_space_reached_limit"
 msgstr "儲存空間不足"
 
 msgid "pc_cloud_space_reached_limit_n"
-msgstr "加入 CapCut Pro 即可獲得更多儲存空間。"
+msgstr "加入 NAV Editor Pro 即可獲得更多儲存空間。"
 
 msgid "pc_cloud_time_created"
 msgstr "建立時間"
@@ -18343,7 +18343,7 @@ msgid "pc_color_temperature"
 msgstr "色溫"
 
 msgid "pc_color_vip_unavailable"
-msgstr "無法將顏色一致套用於 CapCut Pro 材料"
+msgstr "無法將顏色一致套用於 NAV Editor Pro 材料"
 
 msgid "pc_color_wheel"
 msgstr "色輪"
@@ -18373,7 +18373,7 @@ msgid "pc_comma_expire_date"
 msgstr "過期日"
 
 msgid "pc_commercial_cc_creator"
-msgstr "CapCut 創作者"
+msgstr "NAV Editor 創作者"
 
 msgid "pc_commercial_copyright_party"
 msgstr "版權持有人"
@@ -18421,13 +18421,13 @@ msgid "pc_commercial_tooltip_only_for"
 msgstr "%1 上的商業用途"
 
 msgid "pc_commercial_tooltip_policy"
-msgstr "CapCut 材料使用協議"
+msgstr "NAV Editor 材料使用協議"
 
 msgid "pc_commercial_tooltip_tt_cc"
-msgstr "在 TikTok 和 CapCut 上的商業用途"
+msgstr "在 TikTok 和 NAV Editor 上的商業用途"
 
 msgid "pc_commercial_tooltip_tt_cc_other"
-msgstr "TikTok 和 CapCut"
+msgstr "TikTok 和 NAV Editor"
 
 msgid "pc_community_convention"
 msgstr "社群自律公約"
@@ -18535,10 +18535,10 @@ msgid "pc_context_menu_download_btn"
 msgstr "下載"
 
 msgid "pc_context_menu_download_title"
-msgstr "請下載 CapCut 來快速匯入和編輯您的媒體。"
+msgstr "請下載 NAV Editor 來快速匯入和編輯您的媒體。"
 
 msgid "pc_context_menu_edit_in_cc"
-msgstr "在 CapCut 中編輯"
+msgstr "在 NAV Editor 中編輯"
 
 msgid "pc_context_menu_less_btn"
 msgstr "收合"
@@ -18550,7 +18550,7 @@ msgid "pc_context_menu_pad"
 msgstr "內容選單"
 
 msgid "pc_context_menu_setting"
-msgstr "新增 CapCut 至 Windows 右鍵選單"
+msgstr "新增 NAV Editor 至 Windows 右鍵選單"
 
 msgid "pc_context_menu_setting_info"
 msgstr "快速匯入和編輯您的媒體。"
@@ -18723,7 +18723,7 @@ msgid "pc_copyright_cannot_synchronization"
 msgstr "由於版權問題，部分歌曲可能無法播放"
 
 msgid "pc_copyright_hover_similar_search"
-msgstr "在 CapCut 上搜尋具有版權的相似音樂"
+msgstr "在 NAV Editor 上搜尋具有版權的相似音樂"
 
 msgid "pc_copyright_hover_timeline"
 msgstr "在時間軸上找到音樂"
@@ -18891,7 +18891,7 @@ msgid "pc_copywriting_recommend"
 msgstr "根據片段編寫腳本"
 
 msgid "pc_copywriting_reference_only"
-msgstr "腳本由 AI 自動產生，不代表 CapCut 的觀點和立場。"
+msgstr "腳本由 AI 自動產生，不代表 NAV Editor 的觀點和立場。"
 
 msgid "pc_copywriting_requirement_import_n"
 msgstr "輸入您的腳本構想"
@@ -19134,10 +19134,10 @@ msgid "pc_current_progress"
 msgstr "目前進度:"
 
 msgid "pc_current_software_needs_to_be_upgraded"
-msgstr "CapCut 需要升級"
+msgstr "NAV Editor 需要升級"
 
 msgid "pc_current_software_needs_to_be_upgraded_tips"
-msgstr "目前的 CapCut 版本太舊，無法開啟更高版本的專案。CapCut 需要升級才能繼續操作。升級不會影響專案。"
+msgstr "目前的 NAV Editor 版本太舊，無法開啟更高版本的專案。NAV Editor 需要升級才能繼續操作。升級不會影響專案。"
 
 msgid "pc_current_version"
 msgstr "目前版本"
@@ -19176,16 +19176,16 @@ msgid "pc_customer_success"
 msgstr "客戶成功"
 
 msgid "pc_customer_support_macos"
-msgstr "需要協助嗎？如果您位於美國，請透過 support@us.capcut.com 聯絡我們。若在其他地區，請透過 capcut.support@bytedance.com 聯絡我們。"
+msgstr "需要協助嗎？如果您位於美國，請透過 support@us.nav-editor.com 聯絡我們。若在其他地區，請透過 nav-editor.support@bytedance.com 聯絡我們。"
 
 msgid "pc_customer_support_macos_with_whatsapp"
-msgstr "需要協助嗎？如果您位於美國，請透過 support@us.capcut.com 聯絡我們。若在其他地區，請透過 capcut.support@bytedance.com 聯絡我們。"
+msgstr "需要協助嗎？如果您位於美國，請透過 support@us.nav-editor.com 聯絡我們。若在其他地區，請透過 nav-editor.support@bytedance.com 聯絡我們。"
 
 msgid "pc_customer_support_win"
-msgstr "需要客戶支援？capcut.support@bytedance.com"
+msgstr "需要客戶支援？nav-editor.support@bytedance.com"
 
 msgid "pc_customer_support_win_with_whatsapp"
-msgstr "需要更多協助？請傳送電子郵件至 capcut.support@bytedance.com 與我們聯繫。"
+msgstr "需要更多協助？請傳送電子郵件至 nav-editor.support@bytedance.com 與我們聯繫。"
 
 msgid "pc_customize"
 msgstr "已自訂"
@@ -19293,7 +19293,7 @@ msgid "pc_depth"
 msgstr "深度"
 
 msgid "pc_desc_aibackground_agree"
-msgstr "允許 CapCut 將您的照片上傳到我們的伺服器以產生 AI 背景嗎？產生後，您的照片將立即從我們的伺服器中刪除。"
+msgstr "允許 NAV Editor 將您的照片上傳到我們的伺服器以產生 AI 背景嗎？產生後，您的照片將立即從我們的伺服器中刪除。"
 
 msgid "pc_desc_aibackground_agree_title"
 msgstr "權限申請"
@@ -19364,13 +19364,13 @@ msgid "pc_detect_unsupported_lut"
 msgstr "偵測到不支援的 LUT 檔案"
 
 msgid "pc_detected_cc_running_in_compatibility_mode_may_issue"
-msgstr "偵測到 CapCut 在相容模式下執行時可能存在相容性問題。"
+msgstr "偵測到 NAV Editor 在相容模式下執行時可能存在相容性問題。"
 
 msgid "pc_detected_fonts_not_supported"
 msgstr "不支援某些字型"
 
 msgid "pc_detected_graphics_card_exception"
-msgstr "顯示卡驅動程式發生錯誤。CapCut 無法穩定執行。"
+msgstr "顯示卡驅動程式發生錯誤。NAV Editor 無法穩定執行。"
 
 msgid "pc_detected_imported_footage_as_pq_hdr_color_space_footage_a"
 msgstr ""
@@ -19387,7 +19387,7 @@ msgid "pc_detection_name"
 msgstr "找到一個名為「%1」的空間"
 
 msgid "pc_detector_graphics_driver_abnormal"
-msgstr "顯示卡驅動程式模組發生錯誤。CapCut 無法穩定執行。"
+msgstr "顯示卡驅動程式模組發生錯誤。NAV Editor 無法穩定執行。"
 
 msgid "pc_detector_insufficient_disk_free_space"
 msgstr "至少需要 %1GB 磁碟儲存空間"
@@ -19423,7 +19423,7 @@ msgid "pc_digital_add"
 msgstr "新增"
 
 msgid "pc_digital_agreement"
-msgstr "內容是根據您輸入的內容自動產生的。使用此功能即表示您同意遵守《CapCut 社群自律公約》。您應對使用 CapCut 製作的內容承擔全部責任，包括使用這項功能。CapCut 不會替這類內容背書、也不會贊助或核准這類內容，現在不會，將來也不會。"
+msgstr "內容是根據您輸入的內容自動產生的。使用此功能即表示您同意遵守《NAV Editor 社群自律公約》。您應對使用 NAV Editor 製作的內容承擔全部責任，包括使用這項功能。NAV Editor 不會替這類內容背書、也不會贊助或核准這類內容，現在不會，將來也不會。"
 
 msgid "pc_digital_agreement_responsible"
 msgstr "對於使用抽樣 AI 虛擬替身製作的內容，您應承擔全部責任。"
@@ -19458,7 +19458,7 @@ msgstr "圖片"
 msgid "pc_digital_background_solid"
 msgstr "顏色"
 
-msgid "pc_digital_capcut_latest_version"
+msgid "pc_digital_nav-editor_latest_version"
 msgstr "將剪映更新至最新版本，以使用「AI 虛擬替身」功能"
 
 msgid "pc_digital_color"
@@ -19507,7 +19507,7 @@ msgid "pc_digital_human_read"
 msgstr "讓虛擬替身幫您朗讀腳本"
 
 msgid "pc_digital_jianying_latest_version"
-msgstr "將 CapCut 更新至最新版本，以使用「AI 虛擬替身」功能"
+msgstr "將 NAV Editor 更新至最新版本，以使用「AI 虛擬替身」功能"
 
 msgid "pc_digital_load_failed_retry"
 msgstr "無法載入 AI 虛擬替身，請重試。"
@@ -19585,7 +19585,7 @@ msgid "pc_directory_error_button"
 msgstr "查看指示"
 
 msgid "pc_directory_error_desc"
-msgstr "由於缺乏 %1 目錄的寫入權限，CapCut 桌面版無法啟動或正常運作。請查看關於分享權限的指示。"
+msgstr "由於缺乏 %1 目錄的寫入權限，NAV Editor 桌面版無法啟動或正常運作。請查看關於分享權限的指示。"
 
 msgid "pc_directory_error_title"
 msgstr "需有寫入權限"
@@ -19689,8 +19689,8 @@ msgstr "品牌名稱"
 msgid "pc_domain_prompt_bright_spot"
 msgstr "重點"
 
-msgid "pc_domain_prompt_capcut"
-msgstr "範例：CapCut"
+msgid "pc_domain_prompt_nav-editor"
+msgstr "範例：NAV Editor"
 
 msgid "pc_domain_prompt_chocolate_cake"
 msgstr "範例：巧克力蛋糕"
@@ -19990,7 +19990,7 @@ msgid "pc_download_folder_failure_update_btn"
 msgstr "確定"
 
 msgid "pc_download_folder_failure_update_info"
-msgstr "此資料夾包含使用較新版本 CapCut 建立的專案。待新版本推出並安裝於桌面後，即可下載此資料夾。"
+msgstr "此資料夾包含使用較新版本 NAV Editor 建立的專案。待新版本推出並安裝於桌面後，即可下載此資料夾。"
 
 msgid "pc_download_folder_failure_update_title"
 msgstr "無法下載此資料夾"
@@ -20080,7 +20080,7 @@ msgid "pc_draft_name:"
 msgstr "名稱："
 
 msgid "pc_draft_need_updated"
-msgstr "專案必須在 CapCut 應用程式中更新"
+msgstr "專案必須在 NAV Editor 應用程式中更新"
 
 msgid "pc_draft_need_updated_details"
 msgstr "專案或素材的版本已過時。必須先升級，再進行編輯。升級不會影響專案。升級時，電腦必須連線到網路。"
@@ -20095,7 +20095,7 @@ msgid "pc_draft_position"
 msgstr "儲存到"
 
 msgid "pc_draft_reuploaded_after_upgraded"
-msgstr "CapCut 應用程式更新後，必須再次上傳專案。"
+msgstr "NAV Editor 應用程式更新後，必須再次上傳專案。"
 
 msgid "pc_draft_save_path_not_found"
 msgstr "找不到專案儲存路徑"
@@ -20146,13 +20146,13 @@ msgid "pc_drainage_effect"
 msgstr "特效、濾鏡、轉場、貼圖、音效等等，讓您的影片與眾不同。"
 
 msgid "pc_drainage_explore_desktop"
-msgstr "立即開始探索 CapCut 桌面版。"
+msgstr "立即開始探索 NAV Editor 桌面版。"
 
 msgid "pc_drainage_maybe_later"
 msgstr "以後再說"
 
 msgid "pc_drainage_pro_got"
-msgstr "您已獲得 CapCut Pro 的 30 天免費試用。立即開始探索 CapCut 桌面版。"
+msgstr "您已獲得 NAV Editor Pro 的 30 天免費試用。立即開始探索 NAV Editor 桌面版。"
 
 msgid "pc_drainage_signed_in"
 msgstr "您已登入"
@@ -20179,7 +20179,7 @@ msgid "pc_driver_installation_failed_please_feedback"
 msgstr "無法安裝驅動程式"
 
 msgid "pc_driver_installation_success_restart_jianying"
-msgstr "已安裝驅動程式。重新啟動 CapCut。"
+msgstr "已安裝驅動程式。重新啟動 NAV Editor。"
 
 msgid "pc_driver_installed_successfully"
 msgstr "已安裝驅動程式"
@@ -20383,7 +20383,7 @@ msgid "pc_edit_agent_sign_in"
 msgstr "登入"
 
 msgid "pc_edit_agent_sign_intro"
-msgstr "請登入 CapCut，讓我來幫您完成編輯！"
+msgstr "請登入 NAV Editor，讓我來幫您完成編輯！"
 
 msgid "pc_edit_agent_sound_effect"
 msgstr "推薦音效"
@@ -20467,7 +20467,7 @@ msgid "pc_edit_import"
 msgstr "匯入為新專案"
 
 msgid "pc_edit_it_on_mobile_phone"
-msgstr "CapCut 桌面版不支援目前的專案。請使用 CapCut 應用程式來進行編輯。"
+msgstr "NAV Editor 桌面版不支援目前的專案。請使用 NAV Editor 應用程式來進行編輯。"
 
 msgid "pc_edit_subtitle_empty"
 msgstr "清除"
@@ -20899,7 +20899,7 @@ msgid "pc_enhance_quality"
 msgstr "增強視覺效果"
 
 msgid "pc_enhance_quality_pop_up"
-msgstr "您允要許 CapCut 增強影像畫質嗎？"
+msgstr "您允要許 NAV Editor 增強影像畫質嗎？"
 
 msgid "pc_enhance_quality_pop_up_agree"
 msgstr "為了增強所選影像的畫質，您同意將所選的影像上傳到我們的伺服器端進行處理。在完整套用這個功能後，我們會立即刪除前述內容，絕不會儲存或用於任何未經授權的用途。"
@@ -20990,13 +20990,13 @@ msgstr "錯誤報告"
 
 msgid "pc_error_reports_already"
 msgstr ""
-"已產生當機報告和相關日誌。CapCut 可能會使用這些資料來嘗試找到問題的解決方案並改善我們的服務。\n"
-"如果您點選 [傳送報告]，當機報告和相關日誌將會傳送給 CapCut，並遵循我們的"
+"已產生當機報告和相關日誌。NAV Editor 可能會使用這些資料來嘗試找到問題的解決方案並改善我們的服務。\n"
+"如果您點選 [傳送報告]，當機報告和相關日誌將會傳送給 NAV Editor，並遵循我們的"
 
 msgid "pc_error_reports_already_pad"
 msgstr ""
-"已產生當機報告和相關記錄。CapCut 可能會使用這些資料來嘗試找到問題的解決方案並改善我們的服務。\n"
-"如果您點擊「傳送報告」，當機報告和相關記錄將會傳送給 CapCut，唯須遵守我們的"
+"已產生當機報告和相關記錄。NAV Editor 可能會使用這些資料來嘗試找到問題的解決方案並改善我們的服務。\n"
+"如果您點擊「傳送報告」，當機報告和相關記錄將會傳送給 NAV Editor，唯須遵守我們的"
 
 msgid "pc_et_switch"
 msgstr "事件軌跡切換"
@@ -21008,7 +21008,7 @@ msgid "pc_event_allow_cancel"
 msgstr "取消"
 
 msgid "pc_event_allow_text"
-msgstr "允許 CapCut 檢查您是否已加入活動並存取您在活動期間發佈的 TikTok 影片觀看次數。"
+msgstr "允許 NAV Editor 檢查您是否已加入活動並存取您在活動期間發佈的 TikTok 影片觀看次數。"
 
 msgid "pc_event_allow_title"
 msgstr "允許存取"
@@ -21027,7 +21027,7 @@ msgstr "綁定"
 
 msgid "pc_event_link_text"
 msgstr ""
-"將這個 CapCut 帳號綁定到您的 TikTok 帳號。\n"
+"將這個 NAV Editor 帳號綁定到您的 TikTok 帳號。\n"
 "您隨時可前往 [我] > [管理帳號] 取消綁定。"
 
 msgid "pc_event_link_title"
@@ -21040,13 +21040,13 @@ msgid "pc_event_linked_toast"
 msgstr "已綁定到您的 TikTok 帳號"
 
 msgid "pc_event_linkfail_tips"
-msgstr "請使用其他 TikTok 帳號重試，因為此帳號已綁定到另一個 CapCut 帳號。"
+msgstr "請使用其他 TikTok 帳號重試，因為此帳號已綁定到另一個 NAV Editor 帳號。"
 
 msgid "pc_event_steps_title"
 msgstr "遵循 2 個步驟來加入"
 
 msgid "pc_event_success_checkbox"
-msgstr "活動期間凡透過 CapCut 分享至 TikTok 的 1 分鐘以上影片，都有機會贏得獎勵。"
+msgstr "活動期間凡透過 NAV Editor 分享至 TikTok 的 1 分鐘以上影片，都有機會贏得獎勵。"
 
 msgid "pc_event_success_toast"
 msgstr "加入成功"
@@ -21064,7 +21064,7 @@ msgid "pc_exit_clip"
 msgstr "結束"
 
 msgid "pc_exiting_the_clip_will_end_all_uploads"
-msgstr "正在上傳影片。若結束 CapCut 將會停止所有上傳。"
+msgstr "正在上傳影片。若結束 NAV Editor 將會停止所有上傳。"
 
 msgid "pc_expand"
 msgstr "展開"
@@ -21430,7 +21430,7 @@ msgid "pc_export_type_pro_temp"
 msgstr "Pro 範本"
 
 msgid "pc_export_watermark"
-msgstr "使用 CapCut 桌面版製作"
+msgstr "使用 NAV Editor 桌面版製作"
 
 msgid "pc_export_watermark_off"
 msgstr "移除"
@@ -21454,13 +21454,13 @@ msgid "pc_exposure"
 msgstr "曝光"
 
 msgid "pc_external_harddrive_toast_export_location"
-msgstr "將影片匯出到外部硬碟可能會導致 CapCut 桌面版出現卡頓。我們建議您將影片匯出到這台裝置。"
+msgstr "將影片匯出到外部硬碟可能會導致 NAV Editor 桌面版出現卡頓。我們建議您將影片匯出到這台裝置。"
 
 msgid "pc_external_harddrive_toast_material_download_location"
-msgstr "將材料快取儲存到外部硬碟可能會導致 CapCut 桌面版出現卡頓。我們建議您將材料快取儲存到這台裝置。"
+msgstr "將材料快取儲存到外部硬碟可能會導致 NAV Editor 桌面版出現卡頓。我們建議您將材料快取儲存到這台裝置。"
 
 msgid "pc_external_harddrive_toast_project_location"
-msgstr "將專案儲存到外部硬碟可能會導致 CapCut 桌面版出現卡頓。我們建議您將專案儲存到這台裝置。"
+msgstr "將專案儲存到外部硬碟可能會導致 NAV Editor 桌面版出現卡頓。我們建議您將專案儲存到這台裝置。"
 
 msgid "pc_external_storage_device_detected_click"
 msgstr "偵測到外部儲存裝置。請點選以重新整理媒體清單。"
@@ -21541,7 +21541,7 @@ msgid "pc_fail_to_recognize_voice"
 msgstr "未辨識到語音"
 
 msgid "pc_fail_to_restart"
-msgstr "無法重新啟動 CapCut"
+msgstr "無法重新啟動 NAV Editor"
 
 msgid "pc_fail_to_text_reading"
 msgstr "無法套用文字轉換語音"
@@ -21818,7 +21818,7 @@ msgid "pc_fashionmodel_recognizing"
 msgstr "辨識中…"
 
 msgid "pc_fashionmodel_save_banner"
-msgstr "將影像儲存到您的裝置，否則如果您解除安裝 CapCut，這些影像將會遺失。"
+msgstr "將影像儲存到您的裝置，否則如果您解除安裝 NAV Editor，這些影像將會遺失。"
 
 msgid "pc_fashionmodel_suggestion_desc_upload"
 msgstr "符合上傳要求可以獲得更好的結果"
@@ -21938,7 +21938,7 @@ msgid "pc_feature_caption"
 msgstr "自動字幕"
 
 msgid "pc_feature_caption_conent"
-msgstr "您可以從影片和音訊產生字幕。CapCut 能辨識多達 17 種語言並產生雙語字幕。"
+msgstr "您可以從影片和音訊產生字幕。NAV Editor 能辨識多達 17 種語言並產生雙語字幕。"
 
 msgid "pc_feature_caption_title"
 msgstr "從影片和音訊產生字幕"
@@ -22121,7 +22121,7 @@ msgid "pc_feedback_cloud_space_problem"
 msgstr "空間"
 
 msgid "pc_feedback_contact_us_email"
-msgstr "需要協助嗎？如果您位於美國，請透過 support@us.capcut.com 聯絡我們。若在其他地區，請透過 capcut.support@bytedance.com 聯絡我們。"
+msgstr "需要協助嗎？如果您位於美國，請透過 support@us.nav-editor.com 聯絡我們。若在其他地區，請透過 nav-editor.support@bytedance.com 聯絡我們。"
 
 msgid "pc_feedback_contribute"
 msgstr "分享"
@@ -22496,19 +22496,19 @@ msgid "pc_finished_film"
 msgstr "匯出的影片"
 
 msgid "pc_fission_agreement"
-msgstr "繼續即表示您同意 CapCut <a target='_blank' href='https://www.capcut.com/clause/terms-of-service?lang=zh-hant-tw'>服務條款</a>並確認您已閱讀 CapCut <a target='_blank' href='https://www.capcut.com/clause/privacy-policy?lang=zh-hant-tw'>隱私權政策</a>。"
+msgstr "繼續即表示您同意 NAV Editor <a target='_blank' href='https://www.nav-editor.com/clause/terms-of-service?lang=zh-hant-tw'>服務條款</a>並確認您已閱讀 NAV Editor <a target='_blank' href='https://www.nav-editor.com/clause/privacy-policy?lang=zh-hant-tw'>隱私權政策</a>。"
 
 msgid "pc_fission_agreement_new"
-msgstr "繼續即表示您同意 CapCut《<a target='_blank' data-pp='terms_of_service'>服務條款</a>》，並確認您已閱讀 CapCut《<a target='_blank' data-pp='privacy_policy'>隱私權政策</a>》。"
+msgstr "繼續即表示您同意 NAV Editor《<a target='_blank' data-pp='terms_of_service'>服務條款</a>》，並確認您已閱讀 NAV Editor《<a target='_blank' data-pp='privacy_policy'>隱私權政策</a>》。"
 
 msgid "pc_fission_benefit_color"
 msgstr "專業調色"
 
 msgid "pc_fission_benefit_content"
-msgstr "CapCut Pro 的優點包括："
+msgstr "NAV Editor Pro 的優點包括："
 
 msgid "pc_fission_benefit_content_n"
-msgstr "CapCut Pro 的優點包括：專業調色、數千種動畫和特效、豐富的文字裝飾以及影像品質改善功能。"
+msgstr "NAV Editor Pro 的優點包括：專業調色、數千種動畫和特效、豐富的文字裝飾以及影像品質改善功能。"
 
 msgid "pc_fission_benefit_decorations"
 msgstr "豐富的文字裝飾"
@@ -22520,10 +22520,10 @@ msgid "pc_fission_benefit_image"
 msgstr "影像品質改善功能"
 
 msgid "pc_fission_benefit_receive"
-msgstr "恭喜！您獲得 7 天的 CapCut Pro 使用資格。"
+msgstr "恭喜！您獲得 7 天的 NAV Editor Pro 使用資格。"
 
 msgid "pc_fission_benefits1"
-msgstr "在 CapCut 行動版和桌面版上都能享受 Pro 權益。"
+msgstr "在 NAV Editor 行動版和桌面版上都能享受 Pro 權益。"
 
 msgid "pc_fission_benefits2"
 msgstr "邀請 10 位好友即可獲得免費使用最多 70 天的 Pro。"
@@ -22544,7 +22544,7 @@ msgid "pc_fission_code_placeholder_text"
 msgstr "輸入邀請碼"
 
 msgid "pc_fission_code_unavailable_retry"
-msgstr "無法取得 CapCut Pro。只能輸入他人邀請碼。"
+msgstr "無法取得 NAV Editor Pro。只能輸入他人邀請碼。"
 
 msgid "pc_fission_copy"
 msgstr "拷貝"
@@ -22562,31 +22562,31 @@ msgid "pc_fission_end"
 msgstr "活動已結束"
 
 msgid "pc_fission_exchange_exceed"
-msgstr "無法拷貝連結，因為您已獲得 70 天的 CapCut Pro 使用資格"
+msgstr "無法拷貝連結，因為您已獲得 70 天的 NAV Editor Pro 使用資格"
 
 msgid "pc_fission_exchange_failed_retry"
-msgstr "無法取得 CapCut Pro，請稍後重試。"
+msgstr "無法取得 NAV Editor Pro，請稍後重試。"
 
 msgid "pc_fission_got_days"
 msgstr "您獲得的 Pro 免費使用天數"
 
 msgid "pc_fission_invite_download"
-msgstr "{placeholder0} 邀請您下載 CapCut 桌面版。"
+msgstr "{placeholder0} 邀請您下載 NAV Editor 桌面版。"
 
 msgid "pc_fission_invite_pro"
-msgstr "邀請好友下載 CapCut 即可獲得獎勵"
+msgstr "邀請好友下載 NAV Editor 即可獲得獎勵"
 
 msgid "pc_fission_invite_seven_day"
-msgstr "下載、開啟並輸入邀請碼，您和 {placeholder0} 就能取得 CapCut Pro 並享受 7 天的使用權益。"
+msgstr "下載、開啟並輸入邀請碼，您和 {placeholder0} 就能取得 NAV Editor Pro 並享受 7 天的使用權益。"
 
 msgid "pc_fission_invited_people"
 msgstr "您邀請的好友"
 
 msgid "pc_fission_join"
-msgstr "{placeholder0} 邀請您下載 CapCut 桌面版。"
+msgstr "{placeholder0} 邀請您下載 NAV Editor 桌面版。"
 
 msgid "pc_fission_laptop_download"
-msgstr "在桌上型電腦或筆記型電腦上開啟這個連結來下載 CapCut 桌面版"
+msgstr "在桌上型電腦或筆記型電腦上開啟這個連結來下載 NAV Editor 桌面版"
 
 msgid "pc_fission_login"
 msgstr "登入"
@@ -22595,46 +22595,46 @@ msgid "pc_fission_login_personal_link"
 msgstr "登入以取得連結"
 
 msgid "pc_fission_login_seven_day_benefit"
-msgstr "註冊並輸入邀請碼後，您就能取得 CapCut Pro"
+msgstr "註冊並輸入邀請碼後，您就能取得 NAV Editor Pro"
 
 msgid "pc_fission_login_three_day_available"
 msgstr "3 天內註冊可獲得好處"
 
 msgid "pc_fission_new_benefit"
-msgstr "拷貝以下連結，然後傳送給從未使用過 CapCut 桌面版的好友。當好友透過您的連結下載、開啟 CapCut 桌面版並輸入您的邀請碼後，您和您的好友都會取得 CapCut Pro 並享受 7 天的使用權益。"
+msgstr "拷貝以下連結，然後傳送給從未使用過 NAV Editor 桌面版的好友。當好友透過您的連結下載、開啟 NAV Editor 桌面版並輸入您的邀請碼後，您和您的好友都會取得 NAV Editor Pro 並享受 7 天的使用權益。"
 
 msgid "pc_fission_new_terms"
 msgstr ""
-"繼續即表示您同意我們的<a target='_blank' data-pp='terms_of_service'>服務條款</a>，並確認您已閱讀我們的<a target='_blank' data-pp='privacy_policy'>隱私權政策</a>。只有從未在 PC 上安裝過 CapCut 桌面版應用程式的使用者才能以新使用者身分參與此活動。每位新使用者只能領取一次免費的 CapCut Pro 優惠。\n"
-"CapCut Pro 目前在某些國家或地區的 CapCut 桌面版應用程式上無法使用。如果您無法在電腦上存取 Pro，請改在行動裝置上嘗試。\n"
+"繼續即表示您同意我們的<a target='_blank' data-pp='terms_of_service'>服務條款</a>，並確認您已閱讀我們的<a target='_blank' data-pp='privacy_policy'>隱私權政策</a>。只有從未在 PC 上安裝過 NAV Editor 桌面版應用程式的使用者才能以新使用者身分參與此活動。每位新使用者只能領取一次免費的 NAV Editor Pro 優惠。\n"
+"NAV Editor Pro 目前在某些國家或地區的 NAV Editor 桌面版應用程式上無法使用。如果您無法在電腦上存取 Pro，請改在行動裝置上嘗試。\n"
 "嚴禁從事任何透過詐騙或違規手段獲取權益的行為。如果偵測到任何異常或疑似違規資料，平台有權扣留或追回權益。平台保有最終解釋權。"
 
 msgid "pc_fission_pro_get"
-msgstr "取得 CapCut Pro"
+msgstr "取得 NAV Editor Pro"
 
 msgid "pc_fission_receive_failed"
-msgstr "無法取得 CapCut Pro"
+msgstr "無法取得 NAV Editor Pro"
 
 msgid "pc_fission_subtitle"
-msgstr "每次有好友透過您的邀請連結安裝並啟動 CapCut 桌面版時，您和該好友都會獲得免費使用 7 天的 Pro。"
+msgstr "每次有好友透過您的邀請連結安裝並啟動 NAV Editor 桌面版時，您和該好友都會獲得免費使用 7 天的 Pro。"
 
 msgid "pc_fission_ten_total"
-msgstr "在此活動期間，您可以獲得最多 70 天使用期的 CapCut Pro。"
+msgstr "在此活動期間，您可以獲得最多 70 天使用期的 NAV Editor Pro。"
 
 msgid "pc_fission_title"
 msgstr "邀請好友即可免費獲得 Pro"
 
 msgid "pc_fission_user_unavailable"
-msgstr "無法取得 CapCut Pro。您過去已使用過 CapCut 桌面版。"
+msgstr "無法取得 NAV Editor Pro。您過去已使用過 NAV Editor 桌面版。"
 
 msgid "pc_fission_webtitle"
 msgstr "邀請新使用者可以獲得獎勵"
 
 msgid "pc_fission_x_benefit"
-msgstr "您獲得 <span data-holder1></span> 天的 CapCut Pro 使用資格。<span data-holder2></span> 個好友已透過您的連結下載並開啟了 CapCut 桌面版。"
+msgstr "您獲得 <span data-holder1></span> 天的 NAV Editor Pro 使用資格。<span data-holder2></span> 個好友已透過您的連結下載並開啟了 NAV Editor 桌面版。"
 
 msgid "pc_fission_x_benefit_n"
-msgstr "您獲得 <span data-holder1></span> 天的 CapCut Pro 使用資格。<span data-holder2></span> 個好友已透過您的連結下載並開啟了 CapCut 桌面版。"
+msgstr "您獲得 <span data-holder1></span> 天的 NAV Editor Pro 使用資格。<span data-holder2></span> 個好友已透過您的連結下載並開啟了 NAV Editor 桌面版。"
 
 msgid "pc_five_point_eight_inches"
 msgstr "5.8 吋"
@@ -22898,34 +22898,34 @@ msgid "pc_free_credits_character_zero1_plural_more"
 msgstr "{num, plural, other {若要套用 {$benefit_name$}，每 {$credits_unit$} 個字元將會收取 {$unit_consumption_credits$} 點。}}"
 
 msgid "pc_free_credits_content_1"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
 
 msgid "pc_free_credits_content_1_plural_1"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
 
 msgid "pc_free_credits_content_1_plural_2"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
 
 msgid "pc_free_credits_content_1_plural_3"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
 
 msgid "pc_free_credits_content_1_plural_4"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 秒將扣 %4 點。"
 
 msgid "pc_free_credits_content_2"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
 
 msgid "pc_free_credits_content_plural_1"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
 
 msgid "pc_free_credits_content_plural_2"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
 
 msgid "pc_free_credits_content_plural_3"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
 
 msgid "pc_free_credits_content_plural_4"
-msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 CapCut Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
+msgstr "您享有首次使用折抵 %1 點的優惠。您需要更多點數才能套用此功能。加入 NAV Editor Pro 即可消耗點數使用此功能。若要套用 %3，每 %5 個虛擬替身將扣 %4 點。"
 
 msgid "pc_free_credits_info_second_zero"
 msgstr "{num, plural, other {若要套用 {$benefit_name$}，每 {$credits_unit$} 秒將會收取 {$unit_consumption_credits$} 點。}}"
@@ -23018,22 +23018,22 @@ msgid "pc_freeuse_bar2"
 msgstr "套用此功能還需要 %1 點"
 
 msgid "pc_freevip_pro_unavailable"
-msgstr "無法取得得免費 Pro 試用。您之前已在 CapCut 桌面版上註冊過。"
+msgstr "無法取得得免費 Pro 試用。您之前已在 NAV Editor 桌面版上註冊過。"
 
 msgid "pc_freevip_text_award_account"
-msgstr "免費的 Pro 訂閱將發送到您在 CapCut 桌面版或線上版註冊的帳號。您可以同時在 CapCut 行動版、桌面版和線上版享受 Pro 權益。"
+msgstr "免費的 Pro 訂閱將發送到您在 NAV Editor 桌面版或線上版註冊的帳號。您可以同時在 NAV Editor 行動版、桌面版和線上版享受 Pro 權益。"
 
 msgid "pc_freevip_text_date"
-msgstr "此活動的持續時間為 {{date1}} 至 {{date2}} 為止。此期間在 CapCut 桌面版或線上版註冊，都可以獲得 Pro 免費試用。"
+msgstr "此活動的持續時間為 {{date1}} 至 {{date2}} 為止。此期間在 NAV Editor 桌面版或線上版註冊，都可以獲得 Pro 免費試用。"
 
 msgid "pc_freevip_text_enjoy_on_3ways"
-msgstr "現在，您可以在 CapCut 行動版、桌面版和線上版上同時享受所有 Pro 版權益。"
+msgstr "現在，您可以在 NAV Editor 行動版、桌面版和線上版上同時享受所有 Pro 版權益。"
 
 msgid "pc_freevip_text_mob_account"
-msgstr "如果您已在 CapCut 行動版註冊了帳號，我們建議您使用該帳號在 CapCut 桌面版和線上版上登入。"
+msgstr "如果您已在 NAV Editor 行動版註冊了帳號，我們建議您使用該帳號在 NAV Editor 桌面版和線上版上登入。"
 
 msgid "pc_freevip_text_right"
-msgstr "CapCut 保留對本活動的解釋權。"
+msgstr "NAV Editor 保留對本活動的解釋權。"
 
 msgid "pc_freevip_title_rules"
 msgstr "規則"
@@ -23060,7 +23060,7 @@ msgid "pc_front_page_autorenew_pro_des"
 msgstr "續訂日期 %1"
 
 msgid "pc_front_page_non_pro_btn"
-msgstr "加入 CapCut Pro"
+msgstr "加入 NAV Editor Pro"
 
 msgid "pc_front_page_non_pro_des"
 msgstr "加入 Pro 獲享 70 多項 Pro 權益"
@@ -23450,7 +23450,7 @@ msgid "pc_graph_preset"
 msgstr "預設曲線"
 
 msgid "pc_graphic_card_error_and_exit"
-msgstr "顯示卡驅動程式發生錯誤。是否要退出 CapCut 並重新啟動顯示卡驅動程式來重試？"
+msgstr "顯示卡驅動程式發生錯誤。是否要退出 NAV Editor 並重新啟動顯示卡驅動程式來重試？"
 
 msgid "pc_graphic_card_reset_failed"
 msgstr "無法重設顯示卡"
@@ -23477,7 +23477,7 @@ msgid "pc_graphics_card_problem"
 msgstr "顯示卡問題"
 
 msgid "pc_graphics_card_settings_not_support_details"
-msgstr "顯示卡設定不符合 CapCut 要求。為了更好地播放影片，請在修改顯示卡系統設定後，重新啟動軟體。否則可能會導致黑色畫面或畫面模糊等問題。"
+msgstr "顯示卡設定不符合 NAV Editor 要求。為了更好地播放影片，請在修改顯示卡系統設定後，重新啟動軟體。否則可能會導致黑色畫面或畫面模糊等問題。"
 
 msgid "pc_graphics_driver_needs_to_be_updated"
 msgstr "顯示卡驅動程式需要更新"
@@ -23837,7 +23837,7 @@ msgid "pc_home_tts_info"
 msgstr "將文字轉變為自然語音，並提供多種語音選擇"
 
 msgid "pc_home_uniqueid"
-msgstr "CapCut ID"
+msgstr "NAV Editor ID"
 
 msgid "pc_home_use_amount"
 msgstr "%1 人已使用"
@@ -24284,7 +24284,7 @@ msgid "pc_inpainting_notice_allow"
 msgstr "允許"
 
 msgid "pc_inpainting_notice_improve_save"
-msgstr "如要繼續進行，請允許 CapCut 將您的媒體上傳到我們的伺服器進行處理。"
+msgstr "如要繼續進行，請允許 NAV Editor 將您的媒體上傳到我們的伺服器進行處理。"
 
 msgid "pc_inpainting_notice_not_allow"
 msgstr "暫時不要"
@@ -24365,7 +24365,7 @@ msgid "pc_install"
 msgstr "安裝"
 
 msgid "pc_install_clipper_pro"
-msgstr "安裝 CapCut"
+msgstr "安裝 NAV Editor"
 
 msgid "pc_installation_error"
 msgstr "安裝錯誤"
@@ -24379,7 +24379,7 @@ msgid "pc_installation_folder_selection"
 msgstr "選取安裝資料夾"
 
 msgid "pc_installation_tips"
-msgstr "安裝 CapCut"
+msgstr "安裝 NAV Editor"
 
 msgid "pc_installer_cancel"
 msgstr "取消"
@@ -24390,20 +24390,20 @@ msgstr "取消"
 msgid "pc_installer_cancel_n_n"
 msgstr "取消"
 
-msgid "pc_installer_capcut"
-msgstr "CapCut 桌面版安裝程式"
+msgid "pc_installer_nav-editor"
+msgstr "NAV Editor 桌面版安裝程式"
 
-msgid "pc_installer_capcut_installer"
-msgstr "CapCut 下載助理"
+msgid "pc_installer_nav-editor_installer"
+msgstr "NAV Editor 下載助理"
 
 msgid "pc_installer_caption_describe"
-msgstr "您可以從影片和音訊產生字幕。CapCut 能辨識多達 17 種語言並產生雙語字幕。"
+msgstr "您可以從影片和音訊產生字幕。NAV Editor 能辨識多達 17 種語言並產生雙語字幕。"
 
 msgid "pc_installer_caption_title"
 msgstr "自動字幕"
 
 msgid "pc_installer_click_download"
-msgstr "按兩下來下載並安裝 CapCut"
+msgstr "按兩下來下載並安裝 NAV Editor"
 
 msgid "pc_installer_cutout_describe"
 msgstr "您可以輕鬆選取並移除影片中不需要的物件或背景。"
@@ -24424,7 +24424,7 @@ msgid "pc_installer_download_failed_retry"
 msgstr "無法下載，請重試。"
 
 msgid "pc_installer_download_install"
-msgstr "兩步安裝 CapCut"
+msgstr "兩步安裝 NAV Editor"
 
 msgid "pc_installer_downloading"
 msgstr "下載中..."
@@ -24436,13 +24436,13 @@ msgid "pc_installer_downloading_n"
 msgstr "下載中..."
 
 msgid "pc_installer_effect_describe"
-msgstr "使用 CapCut 提供的數千種熱門特效、濾鏡和各種材料，您可以輕鬆創作自己風格的影片。"
+msgstr "使用 NAV Editor 提供的數千種熱門特效、濾鏡和各種材料，您可以輕鬆創作自己風格的影片。"
 
 msgid "pc_installer_effect_title"
 msgstr "影片特效"
 
 msgid "pc_installer_error_retry"
-msgstr "請再試一次，或<a style='color:#00c1cd' href='%1' style='text-decoration: none;'>下載最新版本的 CapCut</a>。"
+msgstr "請再試一次，或<a style='color:#00c1cd' href='%1' style='text-decoration: none;'>下載最新版本的 NAV Editor</a>。"
 
 msgid "pc_installer_failed_retry"
 msgstr "如果沒有開始下載，<text-action>請按這裡</text-action>"
@@ -24454,19 +24454,19 @@ msgid "pc_installer_file_download"
 msgstr "按兩下來開始"
 
 msgid "pc_installer_icon_creat"
-msgstr "在桌面上新增 CapCut 圖示"
+msgstr "在桌面上新增 NAV Editor 圖示"
 
 msgid "pc_installer_install"
 msgstr "安裝"
 
 msgid "pc_installer_install_delete"
-msgstr "完成後刪除 CapCut 安裝程式"
+msgstr "完成後刪除 NAV Editor 安裝程式"
 
 msgid "pc_installer_install_path"
 msgstr "位置"
 
 msgid "pc_installer_install_wait"
-msgstr "按兩下以安裝 CapCut 並等待安裝完成。"
+msgstr "按兩下以安裝 NAV Editor 並等待安裝完成。"
 
 msgid "pc_installer_installed_already"
 msgstr "要繼續安裝嗎？"
@@ -24520,22 +24520,22 @@ msgid "pc_installer_retry_n"
 msgstr "重試"
 
 msgid "pc_installer_storage_exceed"
-msgstr "若要安裝最新版的 CapCut，請在 %1 中釋放至少 %2 GB。"
+msgstr "若要安裝最新版的 NAV Editor，請在 %1 中釋放至少 %2 GB。"
 
 msgid "pc_installer_storage_exceed_n"
-msgstr "若要安裝最新版的 CapCut，請在 %1 中釋放至少 %2 GB。"
+msgstr "若要安裝最新版的 NAV Editor，請在 %1 中釋放至少 %2 GB。"
 
 msgid "pc_installer_storage_exceed_n_n_n"
-msgstr "若要安裝最新版的 CapCut，請在 %1 中釋放至少 %2 GB，在 %3 中釋放 %4 GB，然後繼續。"
+msgstr "若要安裝最新版的 NAV Editor，請在 %1 中釋放至少 %2 GB，在 %3 中釋放 %4 GB，然後繼續。"
 
 msgid "pc_installer_text_describe"
-msgstr "厭倦了千篇一律的字型樣式？CapCut 有數千種靜態和動態字型樣式，可讓您的影片脫穎而出。"
+msgstr "厭倦了千篇一律的字型樣式？NAV Editor 有數千種靜態和動態字型樣式，可讓您的影片脫穎而出。"
 
 msgid "pc_installer_text_title"
 msgstr "文字"
 
 msgid "pc_installer_version_latest"
-msgstr "您已安裝有舊版 CapCut (%1)。您可以開啟舊版本或安裝最新版本來取代舊版本。"
+msgstr "您已安裝有舊版 NAV Editor (%1)。您可以開啟舊版本或安裝最新版本來取代舊版本。"
 
 msgid "pc_installing"
 msgstr "正在安裝..."
@@ -24748,7 +24748,7 @@ msgid "pc_interrupted_upload"
 msgstr "停止上傳？"
 
 msgid "pc_interruption_downloaded_content_automatically_deleted"
-msgstr "下載停止後，下載的內容將被刪除。CapCut 將在下次更新時從頭開始下載。"
+msgstr "下載停止後，下載的內容將被刪除。NAV Editor 將在下次更新時從頭開始下載。"
 
 msgid "pc_invert"
 msgstr "反轉"
@@ -24763,7 +24763,7 @@ msgid "pc_invite"
 msgstr "邀請"
 
 msgid "pc_ipad_allow_access_to_photos"
-msgstr "允許 CapCut 存取您的照片資料庫和中繼資料，以便匯入及儲存內容。"
+msgstr "允許 NAV Editor 存取您的照片資料庫和中繼資料，以便匯入及儲存內容。"
 
 msgid "pc_ipad_beta_notice"
 msgstr "Beta 版通知"
@@ -24772,7 +24772,7 @@ msgid "pc_ipad_beta_notice_n"
 msgstr "Beta 版通知"
 
 msgid "pc_ipad_change_language"
-msgstr "若要變更語言，請結束 CapCut 並重新開啟。"
+msgstr "若要變更語言，請結束 NAV Editor 並重新開啟。"
 
 msgid "pc_ipad_change_language_quit_btn"
 msgstr "結束"
@@ -24903,13 +24903,13 @@ msgid "pc_ipad_user_guide"
 msgstr "指南"
 
 msgid "pc_ipad_welcome_to_cc_pad"
-msgstr "歡迎使用 CapCut Pad"
+msgstr "歡迎使用 NAV Editor Pad"
 
 msgid "pc_it_is_good"
 msgstr "確定"
 
 msgid "pc_it_is_recommended_to_check_your_files_or_restart_the_software"
-msgstr "檢查您的檔案或重新啟動 CapCut 並重試。"
+msgstr "檢查您的檔案或重新啟動 NAV Editor 並重試。"
 
 msgid "pc_it_is_recommended_to_download_the_update"
 msgstr "請前往官方網站更新您的顯示卡"
@@ -24930,7 +24930,7 @@ msgid "pc_join_svip_credits_bubble"
 msgstr "%1 點/月"
 
 msgid "pc_join_svip_credits_button"
-msgstr "加入 CapCut Pro"
+msgstr "加入 NAV Editor Pro"
 
 msgid "pc_join_svip_credits_content"
 msgstr "套用 %1 將消耗 %2 點。您還剩 %3 點。"
@@ -24942,7 +24942,7 @@ msgid "pc_join_svip_credits_title"
 msgstr "加入 {$icon_pro$} 即可使用此功能"
 
 msgid "pc_join_vip_credits_button"
-msgstr "加入 CapCut Pro"
+msgstr "加入 NAV Editor Pro"
 
 msgid "pc_join_vip_credits_desc_credits_consume1"
 msgstr "%1 為訂閱者專屬。套用此功能將消耗 %2 點。"
@@ -25122,10 +25122,10 @@ msgid "pc_kms_decryption_failed"
 msgstr "參數驗證失敗"
 
 msgid "pc_koc_cc_together"
-msgstr "邀請好友下載 CapCut 桌面版，一起獲得免費 CapCut Pro。"
+msgstr "邀請好友下載 NAV Editor 桌面版，一起獲得免費 NAV Editor Pro。"
 
 msgid "pc_koc_download_free_pro"
-msgstr "下載 CapCut 桌面版，以獲得 CapCut Pro 7 天免費使用："
+msgstr "下載 NAV Editor 桌面版，以獲得 NAV Editor Pro 7 天免費使用："
 
 msgid "pc_koc_downloads"
 msgstr "透過您的邀請下載："
@@ -25140,7 +25140,7 @@ msgid "pc_koc_invite"
 msgstr "邀請好友"
 
 msgid "pc_koc_invite_friend"
-msgstr "邀請好友下載 CapCut 桌面版，一起獲得免費 Pro。"
+msgstr "邀請好友下載 NAV Editor 桌面版，一起獲得免費 Pro。"
 
 msgid "pc_koc_pro_trial"
 msgstr "獲得免費 Pro"
@@ -25488,7 +25488,7 @@ msgid "pc_launcher_exit_cc_exit_btn"
 msgstr "退出"
 
 msgid "pc_launcher_exit_cc_title"
-msgstr "確定要立即退出 CapCut？"
+msgstr "確定要立即退出 NAV Editor？"
 
 msgid "pc_launcher_forward_hovertip"
 msgstr "向前"
@@ -25614,7 +25614,7 @@ msgid "pc_layout_vertical_info"
 msgstr "非常適合社群媒體上的垂直影片。"
 
 msgid "pc_learn_tuorial"
-msgstr "觀看 CapCut 教學課程，輕鬆創作影片"
+msgstr "觀看 NAV Editor 教學課程，輕鬆創作影片"
 
 msgid "pc_length_of_time"
 msgstr "時長"
@@ -25680,10 +25680,10 @@ msgid "pc_library_assetDetail_actionSection_btn_viewInHistory"
 msgstr "查看記錄"
 
 msgid "pc_library_assetDetail_actionSection_btn_viewInHistory_app"
-msgstr "在 CapCut 應用程式中查看"
+msgstr "在 NAV Editor 應用程式中查看"
 
 msgid "pc_library_assetDetail_actionSection_btn_viewInHistory_web"
-msgstr "在 CapCut 網頁版中查看"
+msgstr "在 NAV Editor 網頁版中查看"
 
 msgid "pc_library_assetDetail_actionSection_title_continueWith"
 msgstr "使用以下項目繼續"
@@ -25764,7 +25764,7 @@ msgid "pc_library_assetPanel_common_btn_showMore"
 msgstr "顯示更多"
 
 msgid "pc_library_assetPanel_officialSection_title"
-msgstr "來自 CapCut"
+msgstr "來自 NAV Editor"
 
 msgid "pc_library_assetPanel_select_multiple_limit_toast"
 msgstr "最多可選取 %1 個項目"
@@ -25866,7 +25866,7 @@ msgid "pc_library_editElement_editModal_category"
 msgstr "類別"
 
 msgid "pc_library_elements_banner"
-msgstr "創作一次，隨時重複利用！您的元素會在 CapCut 網頁版和桌面版之間同步。"
+msgstr "創作一次，隨時重複利用！您的元素會在 NAV Editor 網頁版和桌面版之間同步。"
 
 msgid "pc_library_emptyState_btn_create"
 msgstr "建立元素"
@@ -25905,7 +25905,7 @@ msgid "pc_library_filePreview_fallbackSection_desc"
 msgstr "此檔案格式目前尚不支援預覽。請下載後查看。"
 
 msgid "pc_library_generatedAssets_banner"
-msgstr "所生成的素材會在 CapCut 網頁版、行動版和桌面版之間同步。"
+msgstr "所生成的素材會在 NAV Editor 網頁版、行動版和桌面版之間同步。"
 
 msgid "pc_library_generatedAssets_filterTab_tab_all"
 msgstr "全部"
@@ -26013,10 +26013,10 @@ msgid "pc_library_toast_access_original_project"
 msgstr "無法存取原始專案"
 
 msgid "pc_library_toast_created_in_app"
-msgstr "這是在 CapCut 應用程式中建立的。請切換至手機查看。"
+msgstr "這是在 NAV Editor 應用程式中建立的。請切換至手機查看。"
 
 msgid "pc_library_toast_created_in_web"
-msgstr "這是在 CapCut 線上版中建立的。請切換至瀏覽器查看。"
+msgstr "這是在 NAV Editor 線上版中建立的。請切換至瀏覽器查看。"
 
 msgid "pc_library_tool_source_ai_gen"
 msgstr "AI 生成器"
@@ -26055,10 +26055,10 @@ msgid "pc_library_workspace_mobileElementTooltip_btn_save"
 msgstr "儲存"
 
 msgid "pc_library_workspace_mobileElementTooltip_desc"
-msgstr "在 CapCut 應用程式中建立。請切換至手機編輯。"
+msgstr "在 NAV Editor 應用程式中建立。請切換至手機編輯。"
 
 msgid "pc_library_workspace_mobileElementTooltip_title"
-msgstr "在 CapCut 應用程式中編輯此元素"
+msgstr "在 NAV Editor 應用程式中編輯此元素"
 
 msgid "pc_light_add"
 msgstr "將預設組新增至品牌套件"
@@ -26241,7 +26241,7 @@ msgid "pc_link_download"
 msgstr "下載連結"
 
 msgid "pc_link_download_open_error"
-msgstr "此草稿已在 CapCut 桌面版中開啟。請至 CapCut 桌面版將其關閉，然後再次開啟。"
+msgstr "此草稿已在 NAV Editor 桌面版中開啟。請至 NAV Editor 桌面版將其關閉，然後再次開啟。"
 
 msgid "pc_link_failed"
 msgstr "無法連結"
@@ -26369,7 +26369,7 @@ msgid "pc_lipsync_descwords"
 msgstr "輸入您要這個人說的話"
 
 msgid "pc_lipsync_legal_dialog"
-msgstr "使用此功能，即表示您確認您擁有或有權使用上傳的照片、影片或音訊。您同意您的內容將遵守法律、不侵犯第三方權利，並遵守 CapCut 的《社群自律公約》。您對任何侵權或濫用行為承擔全部責任。對於未經授權使用上傳內容的行為，我們概不負責。使用此功能即表示您同意我們的<a style='color:#00C1CD;text-decoration:none' href='statement1'>服務條款</a>和<a style='color:#00C1CD;text-decoration:none' href='statement2'>隱私權政策</a>，包括賠償條款。"
+msgstr "使用此功能，即表示您確認您擁有或有權使用上傳的照片、影片或音訊。您同意您的內容將遵守法律、不侵犯第三方權利，並遵守 NAV Editor 的《社群自律公約》。您對任何侵權或濫用行為承擔全部責任。對於未經授權使用上傳內容的行為，我們概不負責。使用此功能即表示您同意我們的<a style='color:#00C1CD;text-decoration:none' href='statement1'>服務條款</a>和<a style='color:#00C1CD;text-decoration:none' href='statement2'>隱私權政策</a>，包括賠償條款。"
 
 msgid "pc_lipsync_loading_veri_desc"
 msgstr "您的照片將會上傳到我們的伺服器進行驗證。"
@@ -26459,7 +26459,7 @@ msgid "pc_lipsync_toast_fail"
 msgstr "無法對嘴"
 
 msgid "pc_lipsync_toast_gotoapp"
-msgstr "對嘴後的影片無法作為範本在 CapCut 桌面版應用程式上發佈。您可以儲存專案，並將其作為範本發佈在 CapCut 行動版應用程式上發佈。"
+msgstr "對嘴後的影片無法作為範本在 NAV Editor 桌面版應用程式上發佈。您可以儲存專案，並將其作為範本發佈在 NAV Editor 行動版應用程式上發佈。"
 
 msgid "pc_lipsync_toast_length"
 msgstr "選取長度介於 %1 秒鐘到 %2 分鐘的片段，然後再試一次"
@@ -26573,7 +26573,7 @@ msgid "pc_log_color_wheel"
 msgstr "日誌"
 
 msgid "pc_login_and_open_vip_for_material"
-msgstr "登入並加入 CapCut Pro 即可享受更多的 Pro 權益"
+msgstr "登入並加入 NAV Editor Pro 即可享受更多的 Pro 權益"
 
 msgid "pc_login_expired_please_log_in_again"
 msgstr "登入已過期。請重新登入。"
@@ -26636,7 +26636,7 @@ msgid "pc_looki_restart_ok_btn"
 msgstr "確定"
 
 msgid "pc_looki_restart_title_blocking"
-msgstr "重新啟動 CapCut"
+msgstr "重新啟動 NAV Editor"
 
 msgid "pc_lost_effect"
 msgstr "本機目錄專案遺失。請檢查檔案路徑的驗證。"
@@ -26735,7 +26735,7 @@ msgid "pc_m10n_affiliate_button"
 msgstr "開始"
 
 msgid "pc_m10n_affiliate_desc"
-msgstr "恭喜！誠摯邀請您免費試用 CapCut Pro，有效期至 %s。"
+msgstr "恭喜！誠摯邀請您免費試用 NAV Editor Pro，有效期至 %s。"
 
 msgid "pc_m10n_affiliate_title"
 msgstr "誠摯邀請您試用 Pro"
@@ -26786,7 +26786,7 @@ msgid "pc_m10n_aigc_credits_insufficicent_buy_mob_desc1"
 msgstr "產生將消耗 %1 點。您還剩 %2 點。"
 
 msgid "pc_m10n_aigc_credits_insufficicent_buy_mob_desc2"
-msgstr "若要購買點數，請開啟 CapCut 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]。"
+msgstr "若要購買點數，請開啟 NAV Editor 行動應用程式 > [我] 標籤 > [Pro] > [購買並檢查點數] 或 [使用點數來購買 Pro AI 功能]。"
 
 msgid "pc_m10n_aigc_credits_insufficicent_buy_mob_ok"
 msgstr "確定"
@@ -26831,10 +26831,10 @@ msgid "pc_m10n_auto_renew_inform"
 msgstr "將於下一個計費週期收取 {price}"
 
 msgid "pc_m10n_be_ultra_member_period"
-msgstr "您已訂閱 CapCut Ultra {num} 天"
+msgstr "您已訂閱 NAV Editor Ultra {num} 天"
 
 msgid "pc_m10n_be_ultra_member_period_num"
-msgstr "您已訂閱 CapCut Ultra {num} 天"
+msgstr "您已訂閱 NAV Editor Ultra {num} 天"
 
 msgid "pc_m10n_button_purchase"
 msgstr "購買"
@@ -26853,8 +26853,8 @@ msgstr "無法升級。您已達到最大使用者授權數量。"
 
 msgid "pc_m10n_cc_x_dreamina_claim_inbox_desc"
 msgstr ""
-"感謝訂閱 CapCut。您已解鎖 %1 天的 Dreamina Basic 免費使用權，另可獲得訂閱內含的 %2 點額度。\n"
-" 立即領取，即可在您的 Dreamina 帳號中獲得這項福利。請務必使用相同的 CapCut 帳號登入。"
+"感謝訂閱 NAV Editor。您已解鎖 %1 天的 Dreamina Basic 免費使用權，另可獲得訂閱內含的 %2 點額度。\n"
+" 立即領取，即可在您的 Dreamina 帳號中獲得這項福利。請務必使用相同的 NAV Editor 帳號登入。"
 
 msgid "pc_m10n_cc_x_dreamina_claim_inbox_titile"
 msgstr "領取您的 Dreamina Basic 免費使用權"
@@ -27043,7 +27043,7 @@ msgid "pc_m10n_onboarding_subscription_ft_subtitle"
 msgstr "立即訂閱，第一個月可享 {discount}% 折扣。"
 
 msgid "pc_m10n_onboarding_subscription_ft_title"
-msgstr "免費試用 CapCut Pro"
+msgstr "免費試用 NAV Editor Pro"
 
 msgid "pc_m10n_onboarding_subscription_pro_editing"
 msgstr "這是您取得所有進階版功能的全方位通行證。"
@@ -27052,7 +27052,7 @@ msgid "pc_m10n_onboarding_subscription_subtitle"
 msgstr "這是您取得所有進階版功能的全方位通行證。"
 
 msgid "pc_m10n_onboarding_subscription_title"
-msgstr "CapCut Pro 讓您的編輯如虎添翼"
+msgstr "NAV Editor Pro 讓您的編輯如虎添翼"
 
 msgid "pc_m10n_paid_feature_free_use_left"
 msgstr "%1 (剩餘 %2 次免費使用)"
@@ -27250,16 +27250,16 @@ msgstr "我們免費提供眾多 Pro 功能"
 msgid "pc_m10n_pro_for_free_rules"
 msgstr ""
 "親愛的使用者您好：\n"
-"我們很高興在有限的時間內免費提供我們眾多的 Pro 功能和素材！希望您能盡情探索 CapCut 桌面版應用程式的完整潛力，並充分利用您的編輯體驗。\n"
+"我們很高興在有限的時間內免費提供我們眾多的 Pro 功能和素材！希望您能盡情探索 NAV Editor 桌面版應用程式的完整潛力，並充分利用您的編輯體驗。\n"
 "\n"
 "關於您的免費使用權\n"
 "我們提供的免費使用權可讓您體驗大多數的 Pro 功能，但不是全部。有一些進階工具、特定 Pro 範本和 AI 功能不在免費使用範圍內。完整存取所有 Pro 功能需要訂閱，這有助於我們始終提供使用者最高品質的服務。\n"
 "\n"
-"請注意，您的免費使用權有時間限制，我們會在結束前 2 天傳送提醒給您。您可以隨時訂閱 CapCut Pro，無限制地存取所有進階功能和素材。\n"
+"請注意，您的免費使用權有時間限制，我們會在結束前 2 天傳送提醒給您。您可以隨時訂閱 NAV Editor Pro，無限制地存取所有進階功能和素材。\n"
 "\n"
-"感謝您成為我們社群的一員，期待與您一起在 CapCut 中探索更多的可能性！\n"
+"感謝您成為我們社群的一員，期待與您一起在 NAV Editor 中探索更多的可能性！\n"
 "\n"
-"CapCut 團隊敬上"
+"NAV Editor 團隊敬上"
 
 msgid "pc_m10n_pro_for_free_time_limited_popup_desc"
 msgstr ""
@@ -27505,7 +27505,7 @@ msgid "pc_m10n_space_limit_reached_btn"
 msgstr "升級到 Teams"
 
 msgid "pc_m10n_space_limit_reached_desc"
-msgstr "請升級到 CapCut Teams 來建立新空間。加入人數無限制。"
+msgstr "請升級到 NAV Editor Teams 來建立新空間。加入人數無限制。"
 
 msgid "pc_m10n_space_limit_reached_title"
 msgstr "無法建立更多空間"
@@ -27643,10 +27643,10 @@ msgid "pc_m10n_teams_admin_member_limit_reached_title"
 msgstr "無法再邀請成員"
 
 msgid "pc_m10n_teams_admin_multimembers_brand_kit_banner_desc"
-msgstr "您最多可以為品牌套件中的每種素材類型新增 %1 個項目。如需無限上傳，請聯絡擁有者將空間升級到 CapCut Teams。"
+msgstr "您最多可以為品牌套件中的每種素材類型新增 %1 個項目。如需無限上傳，請聯絡擁有者將空間升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_admin_multimembers_cant_add_assets_desc"
-msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請聯絡擁有者將空間升級到 CapCut Teams。"
+msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請聯絡擁有者將空間升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_admin_multimembers_cant_add_assets_title"
 msgstr "無法新增更多素材"
@@ -27670,25 +27670,25 @@ msgid "pc_m10n_teams_choose_billing_cycle"
 msgstr "選擇計費週期"
 
 msgid "pc_m10n_teams_common_brand_assets_upload_count_desc"
-msgstr "您只能再新增 %1 個項目到目前的素材類型。如需無限上傳，請聯絡擁有者將空間升級到 CapCut Teams。"
+msgstr "您只能再新增 %1 個項目到目前的素材類型。如需無限上傳，請聯絡擁有者將空間升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_common_brand_assets_upload_count_title"
 msgstr "只能再新增 %1 個項目"
 
 msgid "pc_m10n_teams_common_cant_add_presets_desc"
-msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請聯絡擁有者將空間升級到 CapCut Teams。"
+msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請聯絡擁有者將空間升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_common_cant_add_presets_title"
 msgstr "無法新增更多預設組"
 
 msgid "pc_m10n_teams_common_cant_share_desc"
-msgstr "若要分享以供審閱，請聯絡擁有者將空間升級到 CapCut Teams。"
+msgstr "若要分享以供審閱，請聯絡擁有者將空間升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_common_cant_share_title"
 msgstr "無法分享以供審閱"
 
 msgid "pc_m10n_teams_common_cant_upload_brand_assets_desc"
-msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請聯絡擁有者將空間升級到 CapCut Teams。"
+msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請聯絡擁有者將空間升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_common_cant_upload_brand_assets_title"
 msgstr "無法新增更多素材"
@@ -27760,7 +27760,7 @@ msgid "pc_m10n_teams_no_storage_popup_owner_btn_upgrade"
 msgstr "升級到 Teams"
 
 msgid "pc_m10n_teams_no_storage_popup_owner_desc"
-msgstr "%1 沒有足夠的剩餘儲存空間。請升級到 CapCut Teams 以獲得更多儲存空間，然後再試一次。"
+msgstr "%1 沒有足夠的剩餘儲存空間。請升級到 NAV Editor Teams 以獲得更多儲存空間，然後再試一次。"
 
 msgid "pc_m10n_teams_no_storage_popup_owner_title"
 msgstr "空間儲存量不足"
@@ -27775,7 +27775,7 @@ msgid "pc_m10n_teams_owner_member_limit_reached_buy_more_title"
 msgstr "升級空間來獲得更多使用者授權"
 
 msgid "pc_m10n_teams_owner_member_limit_reached_upgrade_desc"
-msgstr "這個空間中的所有使用者授權已全數取用完畢。若要邀請成員，請將您的空間升級到 CapCut Teams 以獲得更多使用者授權。"
+msgstr "這個空間中的所有使用者授權已全數取用完畢。若要邀請成員，請將您的空間升級到 NAV Editor Teams 以獲得更多使用者授權。"
 
 msgid "pc_m10n_teams_owner_member_limit_reached_upgrade_title"
 msgstr "升級到 {teams_icon} 以邀請成員"
@@ -27784,22 +27784,22 @@ msgid "pc_m10n_teams_owner_multimembers_brand_kit_banner_btn"
 msgstr "升級到 Teams"
 
 msgid "pc_m10n_teams_owner_multimembers_brand_kit_banner_desc"
-msgstr "您最多可以為品牌套件中的每種素材類型新增 %1 個項目。如需無限上傳，請將您的空間升級到 CapCut Teams。"
+msgstr "您最多可以為品牌套件中的每種素材類型新增 %1 個項目。如需無限上傳，請將您的空間升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_owner_multimembers_cant_add_presets_desc"
-msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 CapCut Teams。"
+msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_owner_multimembers_cant_add_presets_title"
 msgstr "無法新增更多預設組"
 
 msgid "pc_m10n_teams_owner_multimembers_cant_share_desc"
-msgstr "若要分享以供審閱，請將空間升級到 CapCut Teams。"
+msgstr "若要分享以供審閱，請將空間升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_owner_multimembers_cant_share_title"
 msgstr "無法分享以供審閱"
 
 msgid "pc_m10n_teams_owner_multimembers_cant_upload_desc"
-msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 CapCut Teams。"
+msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_owner_multimembers_cant_upload_title"
 msgstr "無法新增更多素材"
@@ -27811,13 +27811,13 @@ msgid "pc_m10n_teams_owner_multimembers_cant_use_title"
 msgstr "無法使用此素材"
 
 msgid "pc_m10n_teams_owner_multimembers_upload_count_desc"
-msgstr "您只能再新增 %1 個項目到目前的素材類型。如需無限上傳，請將您的空間升級到 CapCut Teams。"
+msgstr "您只能再新增 %1 個項目到目前的素材類型。如需無限上傳，請將您的空間升級到 NAV Editor Teams。"
 
 msgid "pc_m10n_teams_owner_multimembers_upload_count_title"
 msgstr "只能再新增 %1 個項目"
 
 msgid "pc_m10n_teams_owner_one_member_cant_use_desc"
-msgstr "您最多可以為目前的素材類型新增並使用 %1 個項目。如需無限上傳，請升級到 CapCut Pro 或 Teams。"
+msgstr "您最多可以為目前的素材類型新增並使用 %1 個項目。如需無限上傳，請升級到 NAV Editor Pro 或 Teams。"
 
 msgid "pc_m10n_teams_owner_one_member_cant_use_title"
 msgstr "無法使用此素材"
@@ -27826,28 +27826,28 @@ msgid "pc_m10n_teams_owner_onemember_brank_kit_banner_btn"
 msgstr "升級到 Pro"
 
 msgid "pc_m10n_teams_owner_onemember_brank_kit_banner_desc"
-msgstr "您最多可以為品牌套件中的每種素材類型新增 %1 個項目。您的空間只有 1 位成員。如需無限上傳，請升級到 CapCut Pro。"
+msgstr "您最多可以為品牌套件中的每種素材類型新增 %1 個項目。您的空間只有 1 位成員。如需無限上傳，請升級到 NAV Editor Pro。"
 
 msgid "pc_m10n_teams_owner_onemember_cant_add_presets_desc"
-msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 CapCut Pro 或 Teams。"
+msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 NAV Editor Pro 或 Teams。"
 
 msgid "pc_m10n_teams_owner_onemember_cant_add_presets_title"
 msgstr "無法新增更多預設組"
 
 msgid "pc_m10n_teams_owner_onemember_cant_share_desc"
-msgstr "若要分享以供外部審閱，請升級到 CapCut Pro。如果您需要與空間成員分享，請升級到 Teams。"
+msgstr "若要分享以供外部審閱，請升級到 NAV Editor Pro。如果您需要與空間成員分享，請升級到 Teams。"
 
 msgid "pc_m10n_teams_owner_onemember_cant_share_title"
 msgstr "無法分享以供審閱"
 
 msgid "pc_m10n_teams_owner_onemember_cant_upload_desc"
-msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 CapCut Pro 或 Teams。"
+msgstr "您最多可以新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 NAV Editor Pro 或 Teams。"
 
 msgid "pc_m10n_teams_owner_onemember_cant_upload_title"
 msgstr "無法新增更多素材"
 
 msgid "pc_m10n_teams_owner_onemember_upload_count_desc"
-msgstr "您只能再新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 CapCut Pro 或 Teams。"
+msgstr "您只能再新增 %1 個項目到目前的素材類型。如需無限上傳，請升級到 NAV Editor Pro 或 Teams。"
 
 msgid "pc_m10n_teams_owner_onemember_upload_count_title"
 msgstr "只能再新增 %1 個項目"
@@ -28058,13 +28058,13 @@ msgid "pc_m10n_ultra_launch_popup_subtitle_version"
 msgstr "請確認您使用的是 8.9.0 版本的應用程式，以探索這個全新級別。"
 
 msgid "pc_m10n_ultra_launch_popup_title"
-msgstr "CapCut Ultra 全新上線✨"
+msgstr "NAV Editor Ultra 全新上線✨"
 
 msgid "pc_m10n_ultra_oldversion_paywall_btn"
 msgstr "知道了"
 
 msgid "pc_m10n_ultra_paywall_oldversion_desc"
-msgstr "您使用的是舊版 CapCut。更新應用程式並升級，即可解鎖此功能。"
+msgstr "您使用的是舊版 NAV Editor。更新應用程式並升級，即可解鎖此功能。"
 
 msgid "pc_m10n_ultra_paywall_oldversion_title"
 msgstr "此功能現已納入 Ultra"
@@ -28073,7 +28073,7 @@ msgid "pc_m10n_upgrade_storage_popup_btn"
 msgstr "確定"
 
 msgid "pc_m10n_upgrade_storage_popup_desc"
-msgstr "無法在桌面版應用程式上升級空間儲存量。您可以在 CapCut 行動版應用程式上升級儲存量。"
+msgstr "無法在桌面版應用程式上升級空間儲存量。您可以在 NAV Editor 行動版應用程式上升級儲存量。"
 
 msgid "pc_m10n_upgrade_storage_popup_title"
 msgstr "在行動版應用程式上升級儲存量"
@@ -28220,12 +28220,12 @@ msgid "pc_manage_space_info_expiry_date"
 msgstr "%1：到期日 %2"
 
 msgid "pc_manage_space_info_frozen_desc"
-msgstr "您的空間儲存量已凍結。若要解除凍結，請恢復 CapCut Pro 訂閱。"
+msgstr "您的空間儲存量已凍結。若要解除凍結，請恢復 NAV Editor Pro 訂閱。"
 
 msgid "pc_manage_space_info_frozen_desc_2"
 msgstr ""
 "雲端空間：%1 GB，到期日 %2，已凍結\\n"
-"恢復 CapCut Pro 訂閱即可解除凍結。"
+"恢復 NAV Editor Pro 訂閱即可解除凍結。"
 
 msgid "pc_manage_space_info_pro_status_expire"
 msgstr "%1：%2 GB，到期日 %3"
@@ -28420,10 +28420,10 @@ msgid "pc_material_project_folder"
 msgstr "包含所選項目的新資料夾"
 
 msgid "pc_material_release_agreement"
-msgstr "按一下 [發佈] 即表示您確認並同意 CapCut 創作者協議。"
+msgstr "按一下 [發佈] 即表示您確認並同意 NAV Editor 創作者協議。"
 
 msgid "pc_material_release_agreement_pad"
-msgstr "點擊「發佈」即表示您確認並同意《CapCut 創作者協議》。"
+msgstr "點擊「發佈」即表示您確認並同意《NAV Editor 創作者協議》。"
 
 msgid "pc_material_release_apply_all"
 msgstr "套用到全部"
@@ -29058,7 +29058,7 @@ msgid "pc_member_change_continue"
 msgstr "變更"
 
 msgid "pc_member_change_update"
-msgstr "%1 可能無法在版本低於 2.9.0 的 CapCut 桌面版上查看 %2。"
+msgstr "%1 可能無法在版本低於 2.9.0 的 NAV Editor 桌面版上查看 %2。"
 
 msgid "pc_member_expand_unavailable"
 msgstr "無法升級"
@@ -29121,7 +29121,7 @@ msgid "pc_menu_tts"
 msgstr "文字轉語音"
 
 msgid "pc_method_two_delete_temporary_files"
-msgstr "方法 2：刪除暫存檔案。這不會影響 CapCut 的使用。"
+msgstr "方法 2：刪除暫存檔案。這不會影響 NAV Editor 的使用。"
 
 msgid "pc_micronphone_not_connected_connected_again_continue_record"
 msgstr "麥克風連接錯誤。請重新連接以繼續錄製。"
@@ -29231,7 +29231,7 @@ msgid "pc_modify"
 msgstr "修改"
 
 msgid "pc_module_crash_exception"
-msgstr "發生異常的模組當機。CapCut 無法穩定執行。"
+msgstr "發生異常的模組當機。NAV Editor 無法穩定執行。"
 
 msgid "pc_moment_between_words"
 msgstr "文字"
@@ -29243,7 +29243,7 @@ msgid "pc_monitor_connection_problem"
 msgstr "繼續使用"
 
 msgid "pc_more"
-msgstr "CapCut 團隊"
+msgstr "NAV Editor 團隊"
 
 msgid "pc_more_actions"
 msgstr "查看更多"
@@ -29573,24 +29573,24 @@ msgid "pc_music_commercial_ available"
 msgstr "商業"
 
 msgid "pc_music_commercial_a"
-msgstr "「商業音樂」精選了全球超過 500,000 種不同風格和流派的音樂。所有「商業音樂」都經過預先授權，可在 CapCut 和 TikTok 平台上用於商業用途，因此 CapCut 使用者無需經歷自行取得授權的冗長程序。"
+msgstr "「商業音樂」精選了全球超過 500,000 種不同風格和流派的音樂。所有「商業音樂」都經過預先授權，可在 NAV Editor 和 TikTok 平台上用於商業用途，因此 NAV Editor 使用者無需經歷自行取得授權的冗長程序。"
 
 msgid "pc_music_commercial_agreement"
-msgstr "CapCut 材料授權協議"
+msgstr "NAV Editor 材料授權協議"
 
 msgid "pc_music_commercial_elsewhere_a"
-msgstr "請注意，CapCut 尚未授權將此音樂用於商業目的。如果您選擇在有機或商業內容中使用原創音樂，請諮詢您的法務團隊，確保您已取得適當授權。"
+msgstr "請注意，NAV Editor 尚未授權將此音樂用於商業目的。如果您選擇在有機或商業內容中使用原創音樂，請諮詢您的法務團隊，確保您已取得適當授權。"
 
 msgid "pc_music_commercial_elsewhere_q"
 msgstr "我還能使用其他地方的原創音樂或授權「商業音樂」嗎？"
 
 msgid "pc_music_commercial_location_a"
 msgstr ""
-"1. 在桌面上的 CapCut 中，按一下 [音訊] 按鈕，然後按一下 [商業音樂] 標籤。\n"
+"1. 在桌面上的 NAV Editor 中，按一下 [音訊] 按鈕，然後按一下 [商業音樂] 標籤。\n"
 "2. 在 [商業音樂] 標籤中，您將看到各種音樂主題卡，如「時尚」和「開箱」，然後選取您想要的音樂。"
 
 msgid "pc_music_commercial_location_q"
-msgstr "如何在 CapCut 中找到「商業音樂」？"
+msgstr "如何在 NAV Editor 中找到「商業音樂」？"
 
 msgid "pc_music_commercial_q"
 msgstr "什麼是「商業音樂」？"
@@ -29602,7 +29602,7 @@ msgid "pc_music_commercial_terms"
 msgstr "商業音樂條款"
 
 msgid "pc_music_commercial_use_a"
-msgstr "您已預先獲准在 CapCut 和 TikTok 的廣告影片中使用商業音樂。"
+msgstr "您已預先獲准在 NAV Editor 和 TikTok 的廣告影片中使用商業音樂。"
 
 msgid "pc_music_commercial_use_q"
 msgstr "我可以將「商業音樂」用於何處以及如何使用？"
@@ -29620,10 +29620,10 @@ msgid "pc_music_preview"
 msgstr "試聽中 — 音訊"
 
 msgid "pc_music_tt_cc"
-msgstr "TikTok 和 CapCut"
+msgstr "TikTok 和 NAV Editor"
 
 msgid "pc_music_tt_cc_commercial"
-msgstr "在 TikTok 和 CapCut 上的商業用途"
+msgstr "在 TikTok 和 NAV Editor 上的商業用途"
 
 msgid "pc_mute_original_audio"
 msgstr "將片段音訊靜音"
@@ -29641,7 +29641,7 @@ msgid "pc_my_text"
 msgstr "文字"
 
 msgid "pc_nahimic_unstable_and_restart"
-msgstr "Nahimic 音效卡模組注入導致 CapCut 執行不穩定。請先停用 Nahimic 服務或將其解除安裝，然後再重新啟動 CapCut。"
+msgstr "Nahimic 音效卡模組注入導致 NAV Editor 執行不穩定。請先停用 Nahimic 服務或將其解除安裝，然後再重新啟動 NAV Editor。"
 
 msgid "pc_name_already_exists"
 msgstr "*名稱已存在"
@@ -29740,10 +29740,10 @@ msgid "pc_new_aspect_ratio"
 msgstr "長寬比例"
 
 msgid "pc_new_audio_agreeement"
-msgstr "點擊 [綁定帳號] 即表示您同意 CapCut 的《服務條款》和《隱私權政策》。"
+msgstr "點擊 [綁定帳號] 即表示您同意 NAV Editor 的《服務條款》和《隱私權政策》。"
 
 msgid "pc_new_audio_agreeement_pad"
-msgstr "點擊「綁定帳號」即表示您同意 CapCut 的《服務條款》和《隱私權政策》。"
+msgstr "點擊「綁定帳號」即表示您同意 NAV Editor 的《服務條款》和《隱私權政策》。"
 
 msgid "pc_new_audio_extract"
 msgstr "擷取音訊"
@@ -29973,7 +29973,7 @@ msgid "pc_new_imported_media"
 msgstr "匯入的媒體"
 
 msgid "pc_new_infringement_avoid"
-msgstr "為避免侵犯版權，請勿匯出在 CapCut 上未經編輯的材料。"
+msgstr "為避免侵犯版權，請勿匯出在 NAV Editor 上未經編輯的材料。"
 
 msgid "pc_new_jump_cut"
 msgstr "跳接"
@@ -30195,7 +30195,7 @@ msgid "pc_new_user_submit"
 msgstr "提交"
 
 msgid "pc_new_user_survey_bettercc"
-msgstr "告訴 CapCut 您喜歡什麼，讓它更貼近您的需求。"
+msgstr "告訴 NAV Editor 您喜歡什麼，讓它更貼近您的需求。"
 
 msgid "pc_new_user_survey_fill"
 msgstr "開始"
@@ -30363,7 +30363,7 @@ msgid "pc_not_support_popup_btn_ok"
 msgstr "確定"
 
 msgid "pc_not_support_version"
-msgstr "您的系統不支援 CapCut。請更新到最新的 64 位元系統，然後重試。"
+msgstr "您的系統不支援 NAV Editor。請更新到最新的 64 位元系統，然後重試。"
 
 msgid "pc_not_support_vip_draft"
 msgstr "無法在電腦之間移動本機 Pro 範本"
@@ -30378,16 +30378,16 @@ msgid "pc_num_free_use"
 msgstr "%1 次免費使用"
 
 msgid "pc_nv_setting_tips_context_launch"
-msgstr "CapCut 偵測到您的顯示卡可能未針對最佳編輯體驗而正確設定。請修改您的顯示卡設定，以避免發生黑色畫面和閃爍情況。"
+msgstr "NAV Editor 偵測到您的顯示卡可能未針對最佳編輯體驗而正確設定。請修改您的顯示卡設定，以避免發生黑色畫面和閃爍情況。"
 
 msgid "pc_nv_setting_tips_context_main_menu"
-msgstr "CapCut 偵測到您的顯示卡可能未針對最佳編輯體驗而正確設定。請修改您的顯示卡設定，並重新啟動 CapCut，以避免發生黑色畫面和閃爍情況。"
+msgstr "NAV Editor 偵測到您的顯示卡可能未針對最佳編輯體驗而正確設定。請修改您的顯示卡設定，並重新啟動 NAV Editor，以避免發生黑色畫面和閃爍情況。"
 
 msgid "pc_nv_setting_tips_title_launch"
-msgstr "允許 CapCut 修改您的顯示卡設定"
+msgstr "允許 NAV Editor 修改您的顯示卡設定"
 
 msgid "pc_nv_setting_tips_title_main_menu"
-msgstr "允許 CapCut 修改您的顯示卡設定"
+msgstr "允許 NAV Editor 修改您的顯示卡設定"
 
 msgid "pc_offset"
 msgstr "位移"
@@ -30437,8 +30437,8 @@ msgstr "智慧編輯助理"
 msgid "pc_omni_agent_agentSelection_myAgents_label"
 msgstr "我的代理"
 
-msgid "pc_omni_agent_agentSelection_sourceFilter_label_capcut"
-msgstr "來自 CapCut"
+msgid "pc_omni_agent_agentSelection_sourceFilter_label_nav-editor"
+msgstr "來自 NAV Editor"
 
 msgid "pc_omni_agent_agentSelection_videoStudio_desc"
 msgstr "在同一個畫布，掌控整部影片"
@@ -30662,7 +30662,7 @@ msgstr "取消"
 msgid "pc_omni_agent_compliance_popup_desc"
 msgstr ""
 "連接第三方服務前，請先查看並同意供應商的《服務條款》和《隱私權政策》。\n"
-"使用連接器時，對話中的相關資料可能會分享給第三方供應商。連接器傳回的內容由第三方提供，並非經由 CapCut 生成或審查。CapCut 不對此內容負責。\n"
+"使用連接器時，對話中的相關資料可能會分享給第三方供應商。連接器傳回的內容由第三方提供，並非經由 NAV Editor 生成或審查。NAV Editor 不對此內容負責。\n"
 "透過連接器建立的內容必須在第三方平台上管理。按一下「同意並連接」即表示您確認已了解並同意上述內容。"
 
 msgid "pc_omni_agent_compliance_popup_title"
@@ -30870,10 +30870,10 @@ msgid "pc_omni_agent_custom_connector_name_prompt"
 msgstr "連接器名稱"
 
 msgid "pc_omni_agent_custom_connector_name_tip"
-msgstr "用於在 CapCut 中識別此連接器"
+msgstr "用於在 NAV Editor 中識別此連接器"
 
 msgid "pc_omni_agent_custom_connector_subtitle"
-msgstr "請僅使用來自您信任的開發者所提供的連接器。CapCut 不會控管或驗證這些連接器提供的工具，也無法保證這些工具日後不會變更。"
+msgstr "請僅使用來自您信任的開發者所提供的連接器。NAV Editor 不會控管或驗證這些連接器提供的工具，也無法保證這些工具日後不會變更。"
 
 msgid "pc_omni_agent_custom_mcp_connector_info"
 msgstr "使用 MCP 伺服器網址設定連接器。"
@@ -31422,7 +31422,7 @@ msgstr ""
 "(遵循使用者的語言。)\n"
 "\n"
 "編輯目標：\n"
-"使用 capcut-pc-rough-cut 技能，並遵循其語音路徑，以 capcut-pc-editor 作為草稿執行器。所要求的編輯由口語內容和表達方式驅動。除非使用者另有指定不同的語音編輯目標，否則請在保留原意、完整想法及有用強調的前提下，保守清理已有依據的贅詞、失誤開頭、重複和不必要的停頓。依照技能規範，重用相符的來源逐字稿和既有證據。\n"
+"使用 nav-editor-pc-rough-cut 技能，並遵循其語音路徑，以 nav-editor-pc-editor 作為草稿執行器。所要求的編輯由口語內容和表達方式驅動。除非使用者另有指定不同的語音編輯目標，否則請在保留原意、完整想法及有用強調的前提下，保守清理已有依據的贅詞、失誤開頭、重複和不必要的停頓。依照技能規範，重用相符的來源逐字稿和既有證據。\n"
 "\n"
 "情境與版本：\n"
 "從前一個任務及其產物中復原來源素材、授權範圍及相容的使用者限制。針對此語音編輯目標，在該範圍內進行選取。保留現有結果，並為新版本建立分離的工作區。不要自行加入額外的時長、音樂、字幕或語音要求。\n"
@@ -32339,7 +32339,7 @@ msgid "pc_omni_agent_thinking"
 msgstr "思考中"
 
 msgid "pc_omni_agent_third_party_skills_hovertip"
-msgstr "第三方技能並非由 CapCut 提供或背書。對於這些技能的內容、功能及資料處理方式，CapCut 概不負責。"
+msgstr "第三方技能並非由 NAV Editor 提供或背書。對於這些技能的內容、功能及資料處理方式，NAV Editor 概不負責。"
 
 msgid "pc_omni_agent_timeline_clips"
 msgstr "從時間軸"
@@ -32435,7 +32435,7 @@ msgstr ""
 "(遵循使用者的語言。)\n"
 "\n"
 "編輯目標：\n"
-"使用 capcut-pc-rough-cut 技能，並以 capcut-pc-editor 作為草稿執行器。這是明確的視覺編輯要求。請根據可見場景、動作、有用片段，以及故事或流程的連續性來選取和安排素材，並依照技能中適用的視覺選取路徑進行。\n"
+"使用 nav-editor-pc-rough-cut 技能，並以 nav-editor-pc-editor 作為草稿執行器。這是明確的視覺編輯要求。請根據可見場景、動作、有用片段，以及故事或流程的連續性來選取和安排素材，並依照技能中適用的視覺選取路徑進行。\n"
 "\n"
 "不得因為存在對話、旁白、字幕或現有逐字稿，就將此目標改為語音清理。在技能允許的情況下，ASR 和語音邊界證據可用於輔助視覺編輯，但要求交付的產品仍必須是視覺粗剪。\n"
 "\n"
@@ -32533,7 +32533,7 @@ msgstr "知道了"
 
 msgid "pc_oneoff_old_pro_compensate_notify_popup_des"
 msgstr ""
-"• 希望您喜歡 CapCut 提供的一切！我們正在更新 CapCut 的訂閱方案和定價，以更好地滿足創作者的多樣化需求。\n"
+"• 希望您喜歡 NAV Editor 提供的一切！我們正在更新 NAV Editor 的訂閱方案和定價，以更好地滿足創作者的多樣化需求。\n"
 "• 您可以繼續享受升級後的 Pro 方案，直到目前的訂閱結束，我們很高興能為您免費延長至 %1，以便您充分探索所有新功能。\n"
 "• 當您續訂時，將會使用新的定價。"
 
@@ -32545,7 +32545,7 @@ msgstr "知道了"
 
 msgid "pc_oneoff_old_pro_notify_popup_des"
 msgstr ""
-"• 希望您喜歡 CapCut 提供的一切！我們正在更新 CapCut 的訂閱方案和定價，以更好地滿足創作者的多樣化需求。\n"
+"• 希望您喜歡 NAV Editor 提供的一切！我們正在更新 NAV Editor 的訂閱方案和定價，以更好地滿足創作者的多樣化需求。\n"
 "• 您可以繼續享受升級後的 Pro 方案，直到目前的訂閱結束。當您續訂時，將會使用新的定價。"
 
 msgid "pc_oneoff_old_pro_notify_popup_title"
@@ -32642,7 +32642,7 @@ msgid "pc_optical_flow_method_notes"
 msgstr "時間更長，品質更好"
 
 msgid "pc_optimize_black_screen_problem"
-msgstr "請取消選取它，以避免在影片播放過程中出現黑色畫面問題。此操作會在重新啟動 CapCut 後生效。"
+msgstr "請取消選取它，以避免在影片播放過程中出現黑色畫面問題。此操作會在重新啟動 NAV Editor 後生效。"
 
 msgid "pc_optimize_export_problem_caused_by_incompatibility"
 msgstr "請取消選擇它，以避免由不相容的驅動程式導致匯出問題。將會在專案重新開啟後生效。"
@@ -32657,7 +32657,7 @@ msgid "pc_order_has_been_generated"
 msgstr "已完成"
 
 msgid "pc_organizer_agreement_desc"
-msgstr "如要繼續進行，請允許 CapCut 將您的媒體上傳到我們的伺服器進行處理。"
+msgstr "如要繼續進行，請允許 NAV Editor 將您的媒體上傳到我們的伺服器進行處理。"
 
 msgid "pc_organizer_allow"
 msgstr "允許"
@@ -32846,7 +32846,7 @@ msgid "pc_outpainting_adjust_size"
 msgstr "調整大小"
 
 msgid "pc_outpainting_agreement_desc"
-msgstr "如要繼續進行，請允許 CapCut 將您的媒體上傳到我們的伺服器進行處理。"
+msgstr "如要繼續進行，請允許 NAV Editor 將您的媒體上傳到我們的伺服器進行處理。"
 
 msgid "pc_outpainting_ai_expansion"
 msgstr "AI 擴圖"
@@ -32993,16 +32993,16 @@ msgid "pc_over_2h_reidentify_after_split"
 msgstr "片段超過 2 小時。請分割後重新辨識"
 
 msgid "pc_overdub_account_phone"
-msgstr "若要繼續，請開啟 CapCut 行動應用程式，並將您的電話號碼新增到您的帳號"
+msgstr "若要繼續，請開啟 NAV Editor 行動應用程式，並將您的電話號碼新增到您的帳號"
 
 msgid "pc_overdub_agree_to_terms"
-msgstr "我已閱讀並同意 CapCut 的《%1》。"
+msgstr "我已閱讀並同意 NAV Editor 的《%1》。"
 
 msgid "pc_overdub_agreement"
 msgstr "請先同意我們的《隱私權政策》"
 
 msgid "pc_overdub_agreement_n"
-msgstr "我謹此聲明同意 CapCut 處理我所上傳的媒體，包括我的語音和影像，以確保最佳的疊加錄音結果。"
+msgstr "我謹此聲明同意 NAV Editor 處理我所上傳的媒體，包括我的語音和影像，以確保最佳的疊加錄音結果。"
 
 msgid "pc_overdub_all_cancelled"
 msgstr "疊加錄音已停止"
@@ -33293,7 +33293,7 @@ msgid "pc_overdub_think"
 msgstr "暫時不要"
 
 msgid "pc_overdub_upgrade"
-msgstr "將 CapCut 更新至最新版本，以進行疊加錄音。"
+msgstr "將 NAV Editor 更新至最新版本，以進行疊加錄音。"
 
 msgid "pc_overdub_use_now"
 msgstr "立即體驗"
@@ -33365,7 +33365,7 @@ msgid "pc_pad_app_unavailable_btn"
 msgstr "確定"
 
 msgid "pc_pad_app_unavailable_info"
-msgstr "目前，您所在的國家或地區無法使用 CapCut Pad。敬請拭目以待！"
+msgstr "目前，您所在的國家或地區無法使用 NAV Editor Pad。敬請拭目以待！"
 
 msgid "pc_pad_app_unavailable_title"
 msgstr "應用程式無法使用"
@@ -33374,7 +33374,7 @@ msgid "pc_pad_update_app_btn"
 msgstr "更新"
 
 msgid "pc_pad_update_app_info"
-msgstr "現在，您所在的國家或地區可以使用 CapCut Pad 了。請更新至最新版本即可體驗。"
+msgstr "現在，您所在的國家或地區可以使用 NAV Editor Pad 了。請更新至最新版本即可體驗。"
 
 msgid "pc_pad_update_app_title"
 msgstr "更新您的應用程式"
@@ -33549,7 +33549,7 @@ msgstr "請變更音訊，然後再試一次。"
 
 msgid "pc_photoacting_audio_legal_detail"
 msgstr ""
-"使用此功能，即表示您確認並同意您對於上傳到 CapCut 的影像、影片或音訊擁有權利或已獲得所有必要的授權。\n"
+"使用此功能，即表示您確認並同意您對於上傳到 NAV Editor 的影像、影片或音訊擁有權利或已獲得所有必要的授權。\n"
 "請確保上傳的內容符合所有適用的法律、法規和《社群自律公約》。您對使用此功能創作的任何內容以及此類內容的使用方式承擔全部責任，並且您同意我們的<a style='color:#00C1CD;text-decoration:none' href='statement1'>服務條款</a>和<a style='color:#00C1CD;text-decoration:none' href='statement2'>隱私權政策</a>，包括賠償條款。\n"
 "繼續操作即表示您了解這些責任。"
 
@@ -33665,7 +33665,7 @@ msgid "pc_photoacting_video_compliance"
 msgstr "請變更影像，然後再試一次"
 
 msgid "pc_picture_low_upgrade"
-msgstr "您的 CapCut 版本太低，無法開啟網站。請升級 CapCut 並重試。"
+msgstr "您的 NAV Editor 版本太低，無法開啟網站。請升級 NAV Editor 並重試。"
 
 msgid "pc_picture_only_english_words"
 msgstr "僅支援英文腳本"
@@ -34253,13 +34253,13 @@ msgid "pc_project_accessible_button_open_draft"
 msgstr "開啟草稿"
 
 msgid "pc_project_accessible_text_different_users"
-msgstr "目前登入 CapCut 桌面版的帳號與登入 CapCut 線上版的帳號不同，請切換到登入 CapCut 線上版的帳號來開啟草稿。"
+msgstr "目前登入 NAV Editor 桌面版的帳號與登入 NAV Editor 線上版的帳號不同，請切換到登入 NAV Editor 線上版的帳號來開啟草稿。"
 
 msgid "pc_project_accessible_text_draft_placeholder_download_complete"
 msgstr "已下載草稿 %1"
 
 msgid "pc_project_accessible_text_go_to_app"
-msgstr "此草稿無法在 CapCut 桌面版上使用。您可以使用 CapCut 行動版來開啟它。"
+msgstr "此草稿無法在 NAV Editor 桌面版上使用。您可以使用 NAV Editor 行動版來開啟它。"
 
 msgid "pc_project_accessible_text_login_users_inconsistent"
 msgstr "無法開啟草稿"
@@ -34382,7 +34382,7 @@ msgid "pc_push_notice_open"
 msgstr "確定關閉通知？"
 
 msgid "pc_push_notice_open_des"
-msgstr "您可以及時收到 CapCut 的更新和促銷資訊。"
+msgstr "您可以及時收到 NAV Editor 的更新和促銷資訊。"
 
 msgid "pc_push_notice_setting"
 msgstr "通知"
@@ -34409,7 +34409,7 @@ msgid "pc_quality_size_exceed_enough"
 msgstr "此影像已是 6K 格式"
 
 msgid "pc_quality_times_exceed_vip"
-msgstr "已達免費使用次數上限。請加入 CapCut Pro 解鎖這個限制。"
+msgstr "已達免費使用次數上限。請加入 NAV Editor Pro 解鎖這個限制。"
 
 msgid "pc_quebec_access_unavailable"
 msgstr "無法存取帳號"
@@ -34433,7 +34433,7 @@ msgid "pc_quebec_appel_age_restriction"
 msgstr "申訴年齡限制"
 
 msgid "pc_quebec_birthday"
-msgstr "根據最新修訂後的魁北克法律，您必須輸入生日才能繼續使用 CapCut 帳號。您的生日不會公開顯示。"
+msgstr "根據最新修訂後的魁北克法律，您必須輸入生日才能繼續使用 NAV Editor 帳號。您的生日不會公開顯示。"
 
 msgid "pc_quebec_confirm"
 msgstr "完成"
@@ -34451,13 +34451,13 @@ msgid "pc_quebec_next"
 msgstr "確認"
 
 msgid "pc_quebec_protect_underage"
-msgstr "無法登入。您不再符合所在地區使用 CapCut 的年齡要求。"
+msgstr "無法登入。您不再符合所在地區使用 NAV Editor 的年齡要求。"
 
 msgid "pc_quebec_region_changing"
-msgstr "您的帳號將於 %1 移除，因為屆時您將不再符合所在地區使用 CapCut 的年齡要求。"
+msgstr "您的帳號將於 %1 移除，因為屆時您將不再符合所在地區使用 NAV Editor 的年齡要求。"
 
 msgid "pc_quebec_removed_underage"
-msgstr "您的帳號已被移除，因為您已不符合所在地區使用 CapCut 的年齡要求。"
+msgstr "您的帳號已被移除，因為您已不符合所在地區使用 NAV Editor 的年齡要求。"
 
 msgid "pc_quebec_retry"
 msgstr "無法登入。請在 24 小時過後重試。"
@@ -34709,16 +34709,16 @@ msgid "pc_quick_2.0x"
 msgstr "2.0 倍"
 
 msgid "pc_quick_action_open_cc"
-msgstr "開啟 CapCut"
+msgstr "開啟 NAV Editor"
 
 msgid "pc_quick_action_quit_cc"
-msgstr "結束 CapCut"
+msgstr "結束 NAV Editor"
 
 msgid "pc_quit"
 msgstr "結束"
 
 msgid "pc_quit_unexpect"
-msgstr "CapCut 異常退出"
+msgstr "NAV Editor 異常退出"
 
 msgid "pc_radius"
 msgstr "半徑"
@@ -34739,7 +34739,7 @@ msgid "pc_reboot_repair"
 msgstr "重新啟動"
 
 msgid "pc_reboot_successful"
-msgstr "CapCut 已重新啟動"
+msgstr "NAV Editor 已重新啟動"
 
 msgid "pc_rec2020hlg_to_rec2020pq"
 msgstr "Rec.2020 HLG 轉為 Rec.2020 PQ"
@@ -34805,10 +34805,10 @@ msgid "pc_recommend_analysis_compliance_popup_cancel_cta"
 msgstr "取消"
 
 msgid "pc_recommend_analysis_compliance_popup_desc"
-msgstr "為提供智慧建議，CapCut 會在這台裝置上直接處理您的專案。您的專案資料將不會上傳到我們的伺服器進行分析。"
+msgstr "為提供智慧建議，NAV Editor 會在這台裝置上直接處理您的專案。您的專案資料將不會上傳到我們的伺服器進行分析。"
 
 msgid "pc_recommend_analysis_compliance_popup_title"
-msgstr "是否允許 CapCut 分析您的專案？"
+msgstr "是否允許 NAV Editor 分析您的專案？"
 
 msgid "pc_recommend_analysis_global_actions"
 msgstr "全域編輯"
@@ -35303,7 +35303,7 @@ msgid "pc_recommended_ratio"
 msgstr "(建議比率"
 
 msgid "pc_recommended_to_restart"
-msgstr "發生錯誤。請修改顯示卡設定，然後重新開啟 CapCut。"
+msgstr "發生錯誤。請修改顯示卡設定，然後重新開啟 NAV Editor。"
 
 msgid "pc_recommended_to_upload_a_screenshot_content"
 msgstr "上傳圖片："
@@ -35336,7 +35336,7 @@ msgid "pc_recorder_camera_access_info_windows"
 msgstr "開啟系統設定以允許存取相機。"
 
 msgid "pc_recorder_camera_access_title"
-msgstr "允許 CapCut 存取您的相機"
+msgstr "允許 NAV Editor 存取您的相機"
 
 msgid "pc_recorder_camera_off_hovertip"
 msgstr "相機已關閉"
@@ -35387,7 +35387,7 @@ msgid "pc_recorder_microphone_access_info_windows"
 msgstr "開啟系統設定以允許存取麥克風。"
 
 msgid "pc_recorder_microphone_access_title"
-msgstr "允許 CapCut 存取您的麥克風"
+msgstr "允許 NAV Editor 存取您的麥克風"
 
 msgid "pc_recorder_microphone_off_hovertip"
 msgstr "麥克風已關閉"
@@ -35417,7 +35417,7 @@ msgid "pc_recorder_recording_access_open_btn"
 msgstr "開啟系統設定"
 
 msgid "pc_recorder_recording_access_title"
-msgstr "允許 CapCut 錄製您的螢幕"
+msgstr "允許 NAV Editor 錄製您的螢幕"
 
 msgid "pc_recorder_recording_mode"
 msgstr "錄製模式"
@@ -35525,11 +35525,11 @@ msgid "pc_redeem_page_about_info_detail"
 msgstr ""
 "1. 每個優惠碼或禮物卡只能使用一次。\n"
 "2. 優惠碼和禮物卡過期後無法兌換。大多數的優惠碼有效期限為一年，請與您的零售商確認確切的到期日。\n"
-"3. 您必須登入 CapCut 才能兌換優惠碼或禮物卡。\n"
+"3. 您必須登入 NAV Editor 才能兌換優惠碼或禮物卡。\n"
 "4. 您所兌換的訂閱所附的點數與儲存容量，其有效期限與訂閱的期限相同。訂閱隨附的點數是根據每月總天數中實際使用的天數計算提供。\n"
 "5. 優惠碼與禮物卡僅適用於虛擬商品，兌換後即無法退款。\n"
 "6. 如果您需要幫忙處理兌換的問題，您可以前往右上角的「首頁」>「意見回饋」提交意見回饋。\n"
-"7. 所有條款的最終解釋權歸 CapCut 所有。"
+"7. 所有條款的最終解釋權歸 NAV Editor 所有。"
 
 msgid "pc_redeem_page_enter_code_text"
 msgstr "兌換碼"
@@ -35679,7 +35679,7 @@ msgid "pc_regenerating_invalidate_previous_password"
 msgstr "重新產生將使之前的密碼失效"
 
 msgid "pc_region_unavailable"
-msgstr "目前您所在的國家或地區無法使用 CapCut Pro。"
+msgstr "目前您所在的國家或地區無法使用 NAV Editor Pro。"
 
 msgid "pc_registry_update_version_number_failed"
 msgstr "無法更新登錄版本"
@@ -35778,7 +35778,7 @@ msgid "pc_remove_video_permission_allow"
 msgstr "允許"
 
 msgid "pc_remove_video_permission_jy"
-msgstr "如要繼續進行，請允許 CapCut 將您的媒體上傳到我們的伺服器進行處理。"
+msgstr "如要繼續進行，請允許 NAV Editor 將您的媒體上傳到我們的伺服器進行處理。"
 
 msgid "pc_remove_video_permission_not_now"
 msgstr "暫時不要"
@@ -36108,16 +36108,16 @@ msgid "pc_restart"
 msgstr "重新啟動"
 
 msgid "pc_restart_failed"
-msgstr "無法重新啟動 CapCut (錯誤代碼：%1)。請舉報這個問題。"
+msgstr "無法重新啟動 NAV Editor (錯誤代碼：%1)。請舉報這個問題。"
 
 msgid "pc_restart_failed_error_code%1"
 msgstr "無法重新啟動。錯誤代碼：%1"
 
 msgid "pc_restart_software_to_complete_upgrade"
-msgstr ") 請重新啟動 CapCut 以完成升級"
+msgstr ") 請重新啟動 NAV Editor 以完成升級"
 
-msgid "pc_restarting_capcut..."
-msgstr "正在重新啟動 CapCut..."
+msgid "pc_restarting_nav-editor..."
+msgstr "正在重新啟動 NAV Editor..."
 
 msgid "pc_restore_only_display_video_audio_detached_audio_not_affected"
 msgstr ""
@@ -36137,7 +36137,7 @@ msgid "pc_retouch_allow_dialog_info_two"
 msgstr "詳情請查看我們的《隱私權政策》或提交意見回饋。"
 
 msgid "pc_retouch_allow_dialog_title"
-msgstr "是否允許 CapCut 辨識您的臉孔和身體特徵以進行修飾？"
+msgstr "是否允許 NAV Editor 辨識您的臉孔和身體特徵以進行修飾？"
 
 msgid "pc_retouch_auto_body"
 msgstr "自動"
@@ -36710,7 +36710,7 @@ msgid "pc_scene_desc_image_to_video_no_faces"
 msgstr "(選填) 請輸入影片描述。請僅使用您擁有相關權利與授權的媒體內容。"
 
 msgid "pc_scene_desc_legal_approval"
-msgstr "請允許 CapCut 將您的媒體和提示上傳到我們的伺服器。系統會根據您提供的內容自動提出建議。CapCut 不對任何內容的合法性或適當性做出任何承諾或保證。您應對使用 CapCut 創作的內容承擔全部責任，包括但不限於使用 AI 影像與 AI 影片等功能所產生的內容；無論現在或未來，CapCut 均不會替這類內容背書、也不會贊助或核准這類內容。"
+msgstr "請允許 NAV Editor 將您的媒體和提示上傳到我們的伺服器。系統會根據您提供的內容自動提出建議。NAV Editor 不對任何內容的合法性或適當性做出任何承諾或保證。您應對使用 NAV Editor 創作的內容承擔全部責任，包括但不限於使用 AI 影像與 AI 影片等功能所產生的內容；無論現在或未來，NAV Editor 均不會替這類內容背書、也不會贊助或核准這類內容。"
 
 msgid "pc_scene_desc_model_midjourney"
 msgstr "擅長藝術風格與創造力。非常適合電影、電視和設計專案。"
@@ -37085,7 +37085,7 @@ msgid "pc_screen_zoom_width"
 msgstr "縮放寬度"
 
 msgid "pc_screening_team"
-msgstr "CapCut 團隊"
+msgstr "NAV Editor 團隊"
 
 msgid "pc_search_cancel"
 msgstr "取消"
@@ -37352,7 +37352,7 @@ msgid "pc_separate_audio_recovery"
 msgstr "原音訊已還原"
 
 msgid "pc_separate_audio_update_app"
-msgstr "將 CapCut 更新至最新版本，以使用音訊分離功能"
+msgstr "將 NAV Editor 更新至最新版本，以使用音訊分離功能"
 
 msgid "pc_separate_cancel_separate"
 msgstr "取消人聲分離"
@@ -37391,7 +37391,7 @@ msgid "pc_separate_not_use_for_compound"
 msgstr "無法將人聲分離套用至複合式片段"
 
 msgid "pc_separate_not_use_for_music"
-msgstr "無法將人聲分離套用至 CapCut 提供的音樂"
+msgstr "無法將人聲分離套用至 NAV Editor 提供的音樂"
 
 msgid "pc_separate_process_wait"
 msgstr "正在套用 %1。請稍後再試。"
@@ -37745,7 +37745,7 @@ msgid "pc_sharereview_settings"
 msgstr "設定"
 
 msgid "pc_sharereview_share_check"
-msgstr "%1 與您分享了一個 CapCut 連結 %2"
+msgstr "%1 與您分享了一個 NAV Editor 連結 %2"
 
 msgid "pc_sharereview_share_management"
 msgstr "分享記錄"
@@ -37844,7 +37844,7 @@ msgid "pc_shareview_expansion_contact"
 msgstr "如果您需要更多空間儲存容量，請加入 WhatsApp 群組以傳送意見回饋。"
 
 msgid "pc_shareview_expansion_purchase"
-msgstr "您的空間儲存容量已達到上限。請進入 CapCut 行動應用程式升級您的空間，以獲得更多儲存空間。"
+msgstr "您的空間儲存容量已達到上限。請進入 NAV Editor 行動應用程式升級您的空間，以獲得更多儲存空間。"
 
 msgid "pc_shareview_exporting"
 msgstr "匯出中..."
@@ -37973,10 +37973,10 @@ msgid "pc_shareview_x"
 msgstr "分享 %1"
 
 msgid "pc_shareview_x_share"
-msgstr "%1 與您分享了一個 CapCut 連結 %2、%3"
+msgstr "%1 與您分享了一個 NAV Editor 連結 %2、%3"
 
 msgid "pc_shareview_x_share_password"
-msgstr "%1 與您分享了一個 CapCut 連結 %2。密碼：%3 %4"
+msgstr "%1 與您分享了一個 NAV Editor 連結 %2。密碼：%3 %4"
 
 msgid "pc_sharing_review"
 msgstr "開啟分享檢閱，您可以將專案和素材分享到網頁，並邀請他人評論和審閱"
@@ -38045,7 +38045,7 @@ msgid "pc_shortcut_unit"
 msgstr "單位"
 
 msgid "pc_shortcut_update"
-msgstr "所選按鍵已指定給另一組快捷鍵。請開啟最新版 CapCut 來使用。"
+msgstr "所選按鍵已指定給另一組快捷鍵。請開啟最新版 NAV Editor 來使用。"
 
 msgid "pc_shortcut_zoom_fit"
 msgstr "縮放以符合時間軸大小"
@@ -38153,13 +38153,13 @@ msgid "pc_signin_free_pro_claimed_error_member"
 msgstr "無法領取免費 Pro。您已經是 Pro 訂閱者。"
 
 msgid "pc_signin_phone_open"
-msgstr "開啟手機上的 CapCut 應用程式"
+msgstr "開啟手機上的 NAV Editor 應用程式"
 
 msgid "pc_signin_scan"
 msgstr "掃描"
 
 msgid "pc_signin_scan_version"
-msgstr "CapCut 應用程式需為 8.7.0 或更高版本才能掃描 QR code。"
+msgstr "NAV Editor 應用程式需為 8.7.0 或更高版本才能掃描 QR code。"
 
 msgid "pc_signin_tap"
 msgstr "點擊"
@@ -38351,7 +38351,7 @@ msgid "pc_social_media_preview_ytb"
 msgstr "YouTube Shorts"
 
 msgid "pc_software_need_upgraded"
-msgstr "CapCut 需要更新"
+msgstr "NAV Editor 需要更新"
 
 msgid "pc_some_clips_fail_to_identify_subtitles_lyrics"
 msgstr "無法辨識其中一部分的"
@@ -38360,7 +38360,7 @@ msgid "pc_some_files_are_not_currently_available_for_download"
 msgstr "部分檔案無法下載"
 
 msgid "pc_some_functions_of_mobile_phone_clipping_are_not_supported_ye"
-msgstr "CapCut 應用程式中的某些功能無法使用。CapCut 應用程式中的專案版本不會遺失。"
+msgstr "NAV Editor 應用程式中的某些功能無法使用。NAV Editor 應用程式中的專案版本不會遺失。"
 
 msgid "pc_some_materials_have_been_added_to_the_track_afte"
 msgstr "一些素材已新增到資料軌。如果您刪除該資料軌，其上的素材也會一併刪除。"
@@ -38381,7 +38381,7 @@ msgid "pc_song_fail_fiveminute_unavailable"
 msgstr "無法將此變聲效果套用至長度短於 %1 秒的片段"
 
 msgid "pc_song_fail_library_unavailable"
-msgstr "無法將此變聲效果套用至 CapCut 和 TikTok 中的音樂"
+msgstr "無法將此變聲效果套用至 NAV Editor 和 TikTok 中的音樂"
 
 msgid "pc_song_fail_only_one_min"
 msgstr "片段必須在 %1 秒和 %2 秒之間才能套用此變聲效果"
@@ -38426,7 +38426,7 @@ msgid "pc_sound_equipment_output"
 msgstr "聲音輸出裝置"
 
 msgid "pc_sound_equipment_permission_no"
-msgstr "CapCut 無法存取聲音輸出裝置。請前往系統設定來允許 CapCut 存取該裝置。"
+msgstr "NAV Editor 無法存取聲音輸出裝置。請前往系統設定來允許 NAV Editor 存取該裝置。"
 
 msgid "pc_sound_equipment_retry"
 msgstr "聲音輸出裝置發生錯誤。請連接另一台裝置。"
@@ -38492,7 +38492,7 @@ msgid "pc_sound_seperation_not_use_for_compound"
 msgstr "無法分離複合式片段中的音訊"
 
 msgid "pc_sound_seperation_not_use_for_music"
-msgstr "無法分離 CapCut 和 TikTok 聲音中的音訊"
+msgstr "無法分離 NAV Editor 和 TikTok 聲音中的音訊"
 
 msgid "pc_sound_seperation_partial_error_toast"
 msgstr "無法分離%1。已分離其他項目。"
@@ -38717,7 +38717,7 @@ msgid "pc_space_frozen_toast_btn_restore"
 msgstr "恢復訂閱"
 
 msgid "pc_space_frozen_toast_desc"
-msgstr "由於您的訂閱已過期，%1 的剩餘容量已被凍結。如要解除凍結，請恢復 CapCut Pro 訂閱。"
+msgstr "由於您的訂閱已過期，%1 的剩餘容量已被凍結。如要解除凍結，請恢復 NAV Editor Pro 訂閱。"
 
 msgid "pc_space_frozen_toast_title"
 msgstr "空間已凍結"
@@ -38909,7 +38909,7 @@ msgid "pc_sticker_collection"
 msgstr "貼圖包"
 
 msgid "pc_sticker_creator_agreement_web"
-msgstr "CapCut 創作者服務協議"
+msgstr "NAV Editor 創作者服務協議"
 
 msgid "pc_sticker_edit_web"
 msgstr "編輯"
@@ -39005,7 +39005,7 @@ msgid "pc_sticker_prompt_white_butterfly"
 msgstr "白蝴蝶"
 
 msgid "pc_sticker_read_tick_web"
-msgstr "您必須確認並同意《CapCut 創作者服務條款》"
+msgstr "您必須確認並同意《NAV Editor 創作者服務條款》"
 
 msgid "pc_sticker_release_X_web"
 msgstr "{X} 個已匯入。您可以匯入 {Y} 到 {Z} 個貼圖。"
@@ -39068,7 +39068,7 @@ msgid "pc_stickers_are_missing_media_not_found"
 msgstr "找不到特效"
 
 msgid "pc_stickers_creator_policy"
-msgstr "CapCut 創作者服務協議"
+msgstr "NAV Editor 創作者服務協議"
 
 msgid "pc_stickers_effect_app"
 msgstr "預覽貼圖顯示在應用程式上的樣子"
@@ -39728,7 +39728,7 @@ msgid "pc_style_not_allow"
 msgstr "暫時不要"
 
 msgid "pc_style_notice"
-msgstr "允許 CapCut 上傳您的照片來套用樣式嗎？"
+msgstr "允許 NAV Editor 上傳您的照片來套用樣式嗎？"
 
 msgid "pc_style_notice_both_unavailable"
 msgstr "變更樣式？"
@@ -40401,7 +40401,7 @@ msgid "pc_survey_from_work"
 msgstr "工作"
 
 msgid "pc_survey_hear_about_cc_question"
-msgstr "您是如何得知 CapCut？"
+msgstr "您是如何得知 NAV Editor？"
 
 msgid "pc_survey_instagram"
 msgstr "Instagram"
@@ -40440,7 +40440,7 @@ msgid "pc_switch_account_region_btn"
 msgstr "確定"
 
 msgid "pc_switch_account_region_info"
-msgstr "TikTok 與 CapCut 帳號兩者的地區不符。請切換其中一個帳號。"
+msgstr "TikTok 與 NAV Editor 帳號兩者的地區不符。請切換其中一個帳號。"
 
 msgid "pc_switch_account_region_title"
 msgstr "切換您的帳號"
@@ -40452,7 +40452,7 @@ msgid "pc_switch_frame_rate_tips"
 msgstr "更改影格率可能會影響片段長度"
 
 msgid "pc_switch_lang_need_restart"
-msgstr "如要更改語言，您必須重新啟動 CapCut。"
+msgstr "如要更改語言，您必須重新啟動 NAV Editor。"
 
 msgid "pc_switching_accounts_uploaded_content_not_saved"
 msgstr "確認切換帳號？"
@@ -40985,10 +40985,10 @@ msgid "pc_template_at_most"
 msgstr "輸入的字元不得超過 %1 個"
 
 msgid "pc_template_authorize_business_copyright_web"
-msgstr "您正在發佈用於商業用途的內容。由於 CapCut 的版權保護規定，您需要簽署協議。"
+msgstr "您正在發佈用於商業用途的內容。由於 NAV Editor 的版權保護規定，您需要簽署協議。"
 
 msgid "pc_template_authorize_business_web"
-msgstr "允許 CapCut 將其用於商業用途"
+msgstr "允許 NAV Editor 將其用於商業用途"
 
 msgid "pc_template_authorize_cancel_web"
 msgstr "取消"
@@ -41024,7 +41024,7 @@ msgid "pc_template_authorize_email_receive_web"
 msgstr "輸入您的電子郵件地址"
 
 msgid "pc_template_authorize_email_sign_check_web"
-msgstr "查看您的電子郵件並簽署協議。如果您已簽署協議，請等待 CapCut 的回覆。"
+msgstr "查看您的電子郵件並簽署協議。如果您已簽署協議，請等待 NAV Editor 的回覆。"
 
 msgid "pc_template_authorize_email_sign_web"
 msgstr "該協議已傳送至您提供的電子郵件地址。請檢查您的電子郵件並簽署協議。"
@@ -41066,7 +41066,7 @@ msgid "pc_template_authorize_ok_web"
 msgstr "確定"
 
 msgid "pc_template_authorize_pro_web"
-msgstr "允許 CapCut 將其設為 Pro"
+msgstr "允許 NAV Editor 將其設為 Pro"
 
 msgid "pc_template_authorize_range_web"
 msgstr "授權"
@@ -41111,7 +41111,7 @@ msgid "pc_template_authorize_upload_web"
 msgstr "上傳授權文件"
 
 msgid "pc_template_authorize_wait_web"
-msgstr "如果您已簽署協議，請等待 CapCut 的回覆。"
+msgstr "如果您已簽署協議，請等待 NAV Editor 的回覆。"
 
 msgid "pc_template_business_music_copyright_checking"
 msgstr "正在檢查聲音版權... %1%"
@@ -41123,7 +41123,7 @@ msgid "pc_template_business_ok"
 msgstr "確定"
 
 msgid "pc_template_business_route"
-msgstr "您可以開啟 CapCut 行動版應用程式，然後前往 [我] > [創作者中心] > [創作任務] 來加入任務"
+msgstr "您可以開啟 NAV Editor 行動版應用程式，然後前往 [我] > [創作者中心] > [創作任務] 來加入任務"
 
 msgid "pc_template_business_select_desc"
 msgstr "請選取一個任務來開始建立您的商業範本"
@@ -41156,7 +41156,7 @@ msgid "pc_template_check"
 msgstr "檢視"
 
 msgid "pc_template_choose_material"
-msgstr "選取可取代的材料 (為獲得更好的效果，已移除 CapCut 原結尾。)"
+msgstr "選取可取代的材料 (為獲得更好的效果，已移除 NAV Editor 原結尾。)"
 
 msgid "pc_template_contain_other"
 msgstr "無法發佈。此影片是使用範本製作而成的。"
@@ -41297,7 +41297,7 @@ msgid "pc_template_member_get"
 msgstr "Pro 訂閱者免費"
 
 msgid "pc_template_modify_mute"
-msgstr "您可以取代它們或將它們靜音以在 CapCut 上發佈。"
+msgstr "您可以取代它們或將它們靜音以在 NAV Editor 上發佈。"
 
 msgid "pc_template_more"
 msgstr "更多"
@@ -41453,10 +41453,10 @@ msgid "pc_test_local_cover_it"
 msgstr "部分專案已存在於本機中。是否要取代它們？"
 
 msgid "pc_test_new_version_open_profession"
-msgstr "專案版本比目前的 CapCut 版本更新。要更新到最新版本以開啟專案嗎？"
+msgstr "專案版本比目前的 NAV Editor 版本更新。要更新到最新版本以開啟專案嗎？"
 
 msgid "pc_test_new_version_open_profession_n"
-msgstr "這個專案是使用較新版本的 CapCut 建立的。是否要更新 CapCut 以開啟此專案？"
+msgstr "這個專案是使用較新版本的 NAV Editor 建立的。是否要更新 NAV Editor 以開啟此專案？"
 
 msgid "pc_test_no_content"
 msgstr "目前的專案未含任何資訊"
@@ -41975,10 +41975,10 @@ msgid "pc_text_pic_agree_n"
 msgstr "允許"
 
 msgid "pc_text_pic_agreement"
-msgstr "內容是系統根據您提供的內容自動推薦的。CapCut 不對任何內容的合法性或適當性做出任何承諾或保證。您必須確認並同意 <a href=\"%1\">CapCut 的服務條款</a>。"
+msgstr "內容是系統根據您提供的內容自動推薦的。NAV Editor 不對任何內容的合法性或適當性做出任何承諾或保證。您必須確認並同意 <a href=\"%1\">NAV Editor 的服務條款</a>。"
 
 msgid "pc_text_pic_agreement_n"
-msgstr "內容是系統根據您提供的內容自動推薦的。CapCut 不對任何內容的合法性或適當性做出任何承諾或保證。您必須確認並同意 <a href=\"%1\">CapCut 的服務條款</a>。"
+msgstr "內容是系統根據您提供的內容自動推薦的。NAV Editor 不對任何內容的合法性或適當性做出任何承諾或保證。您必須確認並同意 <a href=\"%1\">NAV Editor 的服務條款</a>。"
 
 msgid "pc_text_pic_ai_generate"
 msgstr "由 AI 產生"
@@ -42056,10 +42056,10 @@ msgid "pc_text_pic_net_retry_n"
 msgstr "請連線到網際網路後重試"
 
 msgid "pc_text_pic_notice"
-msgstr "允許 CapCut 將您的媒體和提示上傳到我們的伺服器嗎？"
+msgstr "允許 NAV Editor 將您的媒體和提示上傳到我們的伺服器嗎？"
 
 msgid "pc_text_pic_notice_n"
-msgstr "允許 CapCut 將您的媒體和提示上傳到我們的伺服器嗎？"
+msgstr "允許 NAV Editor 將您的媒體和提示上傳到我們的伺服器嗎？"
 
 msgid "pc_text_pic_quality_long"
 msgstr "值越大，產生的影像越精細，但需要的時間也越長。"
@@ -42425,10 +42425,10 @@ msgid "pc_text_template_parsing_failed"
 msgstr "資源正在下載"
 
 msgid "pc_text_template_policy"
-msgstr "CapCut 創作者協議"
+msgstr "NAV Editor 創作者協議"
 
 msgid "pc_text_template_policy_web"
-msgstr "CapCut 創作者協議"
+msgstr "NAV Editor 創作者協議"
 
 msgid "pc_text_template_project_select"
 msgstr "選取專案"
@@ -42482,7 +42482,7 @@ msgid "pc_text_template_review_blocked"
 msgstr "審查遭到封鎖"
 
 msgid "pc_text_template_review_blocked_info"
-msgstr "請聯絡 CapCut 團隊協助"
+msgstr "請聯絡 NAV Editor 團隊協助"
 
 msgid "pc_text_template_save"
 msgstr "儲存"
@@ -42611,7 +42611,7 @@ msgid "pc_text_video_stop"
 msgstr "%1 個停頓"
 
 msgid "pc_text_video_template_vip"
-msgstr "適用於 CapCut Pro 的腳本轉影片範本"
+msgstr "適用於 NAV Editor Pro 的腳本轉影片範本"
 
 msgid "pc_text_video_timeline"
 msgstr "無法復原。您的時間軸中已有一個片段。"
@@ -42759,7 +42759,7 @@ msgid "pc_thin_face"
 msgstr "臉部"
 
 msgid "pc_third-party_module_injection_anomaly_detected_ jianying_cannot_run_stably"
-msgstr "第三方模組注入異常。CapCut 無法穩定執行。"
+msgstr "第三方模組注入異常。NAV Editor 無法穩定執行。"
 
 msgid "pc_third_party_copyright"
 msgstr "第三方版權"
@@ -42768,7 +42768,7 @@ msgid "pc_third_party_copyright_menu"
 msgstr "第三方版權"
 
 msgid "pc_third_party_module_abnormal"
-msgstr "第三方模組注入異常。CapCut 無法穩定執行。"
+msgstr "第三方模組注入異常。NAV Editor 無法穩定執行。"
 
 msgid "pc_this_link_has_expired"
 msgstr "修改失敗"
@@ -43270,7 +43270,7 @@ msgid "pc_transitions_only_added_main_track"
 msgstr "轉場只能加到主資料軌。無法加到目前的位置。"
 
 msgid "pc_translate_account_phone_number"
-msgstr "若要繼續，請開啟 CapCut 行動應用程式，並將您的電話號碼新增到您的帳號"
+msgstr "若要繼續，請開啟 NAV Editor 行動應用程式，並將您的電話號碼新增到您的帳號"
 
 msgid "pc_translate_agree"
 msgstr "允許"
@@ -43477,7 +43477,7 @@ msgid "pc_translate_mission_schedule"
 msgstr "翻譯任務 %1"
 
 msgid "pc_translate_music_library_unavailable"
-msgstr "無法翻譯來自 CapCut 和 TikTok 的音樂"
+msgstr "無法翻譯來自 NAV Editor 和 TikTok 的音樂"
 
 msgid "pc_translate_name_new"
 msgstr "先輸入名稱"
@@ -43489,7 +43489,7 @@ msgid "pc_translate_none_voice"
 msgstr "未偵測到語音"
 
 msgid "pc_translate_not_login_unavailable"
-msgstr "請先登入 CapCut"
+msgstr "請先登入 NAV Editor"
 
 msgid "pc_translate_original_video"
 msgstr "原始影片"
@@ -43498,7 +43498,7 @@ msgid "pc_translate_previous_mission"
 msgstr "最近的任務"
 
 msgid "pc_translate_privacy"
-msgstr "CapCut 隱私權政策"
+msgstr "NAV Editor 隱私權政策"
 
 msgid "pc_translate_process_failed"
 msgstr "已停止"
@@ -43519,7 +43519,7 @@ msgid "pc_translate_re_processing"
 msgstr "翻譯中..."
 
 msgid "pc_translate_read_content"
-msgstr "我謹此聲明同意 CapCut 處理我所上傳的媒體，包括我的語音和影像，以確保最佳的翻譯結果。"
+msgstr "我謹此聲明同意 NAV Editor 處理我所上傳的媒體，包括我的語音和影像，以確保最佳的翻譯結果。"
 
 msgid "pc_translate_record_again"
 msgstr "重新錄製"
@@ -43624,7 +43624,7 @@ msgstr "温馨提示"
 msgid "pc_translate_statement_cc"
 msgstr ""
 "此功能僅供娛樂使用，不一定每次都提供適當、獨特或相關的建議，尤其是在微妙的話題上。某些片語和影像可能不受支援，包括可能違反《社群自律公約》的內容。\n"
-"使用影片翻譯器功能，即表示您確認上傳用於此功能的影片和音訊為您所有，或您已獲得合法第三方的明確同意。您上傳的所有影片或音訊應遵守適用的法律法規、尊重第三方權利並遵循普遍接受的社會規範。您確認，由您上傳用於此功能的任何影片或音訊，或者使用此功能創造的任何影像、影片或音訊內容所引起的侵犯第三方公開權或其他合法權利的行為，均完全由您負責。在適用法律允許的範圍內，對於任何濫用此功能或因使用未經授權的音訊而產生的任何法律後果，CapCut 概不負責。"
+"使用影片翻譯器功能，即表示您確認上傳用於此功能的影片和音訊為您所有，或您已獲得合法第三方的明確同意。您上傳的所有影片或音訊應遵守適用的法律法規、尊重第三方權利並遵循普遍接受的社會規範。您確認，由您上傳用於此功能的任何影片或音訊，或者使用此功能創造的任何影像、影片或音訊內容所引起的侵犯第三方公開權或其他合法權利的行為，均完全由您負責。在適用法律允許的範圍內，對於任何濫用此功能或因使用未經授權的音訊而產生的任何法律後果，NAV Editor 概不負責。"
 
 msgid "pc_translate_statement_jy"
 msgstr "若要使用此功能，您必須驗證自己的語音。我們將檢查此語音是否與您媒體中的語音相符，然後才會開始翻譯。"
@@ -43663,7 +43663,7 @@ msgid "pc_translate_try"
 msgstr "試試看"
 
 msgid "pc_translate_update_to_use_feature"
-msgstr "將 CapCut 更新至最新版本，以使用影片翻譯器"
+msgstr "將 NAV Editor 更新至最新版本，以使用影片翻譯器"
 
 msgid "pc_translate_upload"
 msgstr "將您的影片拖放到這裡或按一下「+」"
@@ -44032,7 +44032,7 @@ msgid "pc_type"
 msgstr "類型"
 
 msgid "pc_uaa_unstable_and_restart"
-msgstr "Uniaccess Agent 管理軟體模組注入導致 CapCut 執行不穩定。請停用 Uniaccess Agent 管理軟體或將其解除安裝，然後再重新啟動 CapCut。"
+msgstr "Uniaccess Agent 管理軟體模組注入導致 NAV Editor 執行不穩定。請停用 Uniaccess Agent 管理軟體或將其解除安裝，然後再重新啟動 NAV Editor。"
 
 msgid "pc_ugc_all_show"
 msgstr "選取一個包含所有文字特效的方框"
@@ -44086,7 +44086,7 @@ msgid "pc_uhd_network_retry"
 msgstr "請連線到網際網路後重試"
 
 msgid "pc_uhd_pro_more_times"
-msgstr "加入 CapCut Pro 解鎖限制。"
+msgstr "加入 NAV Editor Pro 解鎖限制。"
 
 msgid "pc_uhd_storage_insufficient_retry"
 msgstr "裝置儲存空間快滿了。請釋出一些空間並重試。"
@@ -44131,7 +44131,7 @@ msgid "pc_undo"
 msgstr "復原"
 
 msgid "pc_uninstall_clipping_pro"
-msgstr "解除安裝 CapCut"
+msgstr "解除安裝 NAV Editor"
 
 msgid "pc_uninstall_deselect_keep_data_btn"
 msgstr "取消選取"
@@ -44146,10 +44146,10 @@ msgid "pc_uninstall_keep_data"
 msgstr "保留應用程式資料"
 
 msgid "pc_uninstall_prompt"
-msgstr "解除安裝 CapCut"
+msgstr "解除安裝 NAV Editor"
 
 msgid "pc_uninstall_prompt_details"
-msgstr "CapCut 正在執行。您必須先關閉，才能解除安裝。確定要結束並解除安裝嗎？"
+msgstr "NAV Editor 正在執行。您必須先關閉，才能解除安裝。確定要結束並解除安裝嗎？"
 
 msgid "pc_uninstall_select_keep_data_btn"
 msgstr "選取"
@@ -44161,7 +44161,7 @@ msgid "pc_uninstalling_in_process"
 msgstr "正在解除安裝... (%d"
 
 msgid "pc_uniqueid"
-msgstr "CapCut ID"
+msgstr "NAV Editor ID"
 
 msgid "pc_unknow_error"
 msgstr "未知錯誤"
@@ -44182,7 +44182,7 @@ msgid "pc_unlink_ytb_confirm"
 msgstr "解除綁定"
 
 msgid "pc_unlink_ytb_remind"
-msgstr "您將不再收到來自 CapCut 的 YouTube 相關資訊。"
+msgstr "您將不再收到來自 NAV Editor 的 YouTube 相關資訊。"
 
 msgid "pc_unlink_ytb_success"
 msgstr "帳號已解除綁定"
@@ -44206,7 +44206,7 @@ msgid "pc_unsupported_features"
 msgstr "無法使用的功能"
 
 msgid "pc_unsupported_features_games_etc"
-msgstr "CapCut 應用程式中的某些功能無法使用。CapCut 應用程式中的專案版本不會遺失。"
+msgstr "NAV Editor 應用程式中的某些功能無法使用。NAV Editor 應用程式中的專案版本不會遺失。"
 
 msgid "pc_unzipping"
 msgstr "解壓縮中"
@@ -44337,7 +44337,7 @@ msgid "pc_vc_laugh_loading"
 msgstr "正在重新套用變聲效果..."
 
 msgid "pc_vc_library_unavailable"
-msgstr "無法將變聲效果套用至 CapCut 和 TikTok 中的音樂"
+msgstr "無法將變聲效果套用至 NAV Editor 和 TikTok 中的音樂"
 
 msgid "pc_vc_regenerate_confirmation_popup_cancelbtn"
 msgstr "取消"
@@ -44367,7 +44367,7 @@ msgid "pc_version_info"
 msgstr "版本資訊"
 
 msgid "pc_version_low"
-msgstr "將 CapCut 更新至最新版本，以使用 AI 寫手。"
+msgstr "將 NAV Editor 更新至最新版本，以使用 AI 寫手。"
 
 msgid "pc_version_need_upgrade"
 msgstr "軟體需要升級"
@@ -44660,7 +44660,7 @@ msgid "pc_vip_giveup_no"
 msgstr "繼續註冊"
 
 msgid "pc_vip_giveup_tit"
-msgstr "要放棄免費取得 CapCut Pro 嗎？"
+msgstr "要放棄免費取得 NAV Editor Pro 嗎？"
 
 msgid "pc_vip_giveup_yes"
 msgstr "結束"
@@ -44672,7 +44672,7 @@ msgid "pc_vip_join"
 msgstr "加入 Standard"
 
 msgid "pc_vip_login_tit"
-msgstr "註冊即可免費取得 CapCut Pro"
+msgstr "註冊即可免費取得 NAV Editor Pro"
 
 msgid "pc_viptem_content"
 msgstr "您的免費使用次數已用罄。加入 Pro 即可無限使用並享受大量 AI 特效。"
@@ -45173,7 +45173,7 @@ msgid "pc_voice_clone_rule"
 msgstr "1 點 = %1 個字元"
 
 msgid "pc_voice_clone_rule_text"
-msgstr "使用此「自訂語音」功能即表示您同意對上傳的音訊承擔全部責任，並確認該音訊為您本人的語音。未經他人明確同意，您不得上傳或使用屬於他人的任何音訊或第 3 方智慧財產權。在適用法律允許的範圍內，對於任何濫用本功能的情況，或因使用未經授權的音訊所產生的任何法律後果，CapCut 概不承擔任何責任。"
+msgstr "使用此「自訂語音」功能即表示您同意對上傳的音訊承擔全部責任，並確認該音訊為您本人的語音。未經他人明確同意，您不得上傳或使用屬於他人的任何音訊或第 3 方智慧財產權。在適用法律允許的範圍內，對於任何濫用本功能的情況，或因使用未經授權的音訊所產生的任何法律後果，NAV Editor 概不承擔任何責任。"
 
 msgid "pc_voice_clone_rule_to_use"
 msgstr "免責聲明"
@@ -45281,7 +45281,7 @@ msgid "pc_voice_clone_verify_first"
 msgstr "需要驗證語音才能仿製語調。"
 
 msgid "pc_voice_clone_verify_notice"
-msgstr "請注意，上傳的音訊必須來自您本人或已獲得合法授權，並遵循「CapCut」的 AI 功能使用規範"
+msgstr "請注意，上傳的音訊必須來自您本人或已獲得合法授權，並遵循「NAV Editor」的 AI 功能使用規範"
 
 msgid "pc_voice_clone_verify_subtitle"
 msgstr "請錄製自己的聲音，以驗證原音訊是您自己的語音"
@@ -45326,7 +45326,7 @@ msgid "pc_voice_could_not_generate"
 msgstr "無法產生，請重試。"
 
 msgid "pc_voice_credit_app"
-msgstr "還剩 %1 點。請至 CapCut 行動版應用程式購買更多點數。"
+msgstr "還剩 %1 點。請至 NAV Editor 行動版應用程式購買更多點數。"
 
 msgid "pc_voice_delete_clone_cancel"
 msgstr "取消"
@@ -45410,7 +45410,7 @@ msgid "pc_voice_improve_exceed_unavailable"
 msgstr "無法增強超過 %1 分鐘的錄音中的語音"
 
 msgid "pc_voice_improve_library_unavailable"
-msgstr "無法增強 CapCut 和 TikTok 音樂中的語音"
+msgstr "無法增強 NAV Editor 和 TikTok 音樂中的語音"
 
 msgid "pc_voice_improve_pro"
 msgstr "自動移除迴音、爆裂聲、嘖嘖聲和其他雜音，將語音增強至錄音室品質"
@@ -46526,10 +46526,10 @@ msgid "pc_watermark_free_trial_popup_btn_with_watermark"
 msgstr "有浮水印匯出"
 
 msgid "pc_watermark_free_trial_popup_subtitle"
-msgstr "您每月可以享受 %1 次免費使用，升級到 CapCut Pro 即可無限制使用無浮水印匯出。"
+msgstr "您每月可以享受 %1 次免費使用，升級到 NAV Editor Pro 即可無限制使用無浮水印匯出。"
 
 msgid "pc_watermark_free_trial_popup_subtitle_2"
-msgstr "您可以享受 %1 次免費使用，升級到 CapCut Pro 即可無限制使用無浮水印匯出。"
+msgstr "您可以享受 %1 次免費使用，升級到 NAV Editor Pro 即可無限制使用無浮水印匯出。"
 
 msgid "pc_watermark_free_trial_popup_title"
 msgstr "免費試用浮水印移除"
@@ -46565,7 +46565,7 @@ msgid "pc_watermark_no_trial_popup_btn_with_watermark"
 msgstr "有浮水印匯出"
 
 msgid "pc_watermark_no_trial_popup_subtitle"
-msgstr "使用 CapCut Pro 的無浮水印匯出功能，製作完美且具視覺吸引力的作品。"
+msgstr "使用 NAV Editor Pro 的無浮水印匯出功能，製作完美且具視覺吸引力的作品。"
 
 msgid "pc_watermark_no_trial_popup_title"
 msgstr "升級到 Pro 即可移除浮水印"
@@ -46616,13 +46616,13 @@ msgid "pc_welcome_join_qq_group"
 msgstr "需要客戶支援？"
 
 msgid "pc_welcome_to_clipping_pro"
-msgstr "歡迎使用CapCut"
+msgstr "歡迎使用NAV Editor"
 
 msgid "pc_what_feel_like_doing"
 msgstr "您想做什麼？"
 
 msgid "pc_what_type_video_creating_cc"
-msgstr "您使用 CapCut 創作哪些類型的影片呢？"
+msgstr "您使用 NAV Editor 創作哪些類型的影片呢？"
 
 msgid "pc_when_creating_a_new_draft_free_level"
 msgstr "建立新專案時預設會開啟自由圖層"
@@ -46664,13 +46664,13 @@ msgid "pc_word_template_toast_en_num"
 msgstr "僅輸入字母或數字"
 
 msgid "pc_word_template_toast_update"
-msgstr "此範本包含 3D 文字。請將 CapCut 更新到最新版本以開啟此範本。"
+msgstr "此範本包含 3D 文字。請將 NAV Editor 更新到最新版本以開啟此範本。"
 
 msgid "pc_work_on_video_projects"
 msgstr "處理影片專案"
 
 msgid "pc_wps_unstable_and_restart"
-msgstr "WPS Office 模組注入會導致 CapCut 執行不穩定。請先升級 WPS office 或將其解除安裝，然後再重新啟動 CapCut。"
+msgstr "WPS Office 模組注入會導致 NAV Editor 執行不穩定。請先升級 WPS office 或將其解除安裝，然後再重新啟動 NAV Editor。"
 
 msgid "pc_wrong_audio_id"
 msgstr "音訊 ID 錯誤"
@@ -46682,7 +46682,7 @@ msgid "pc_yes"
 msgstr "確定"
 
 msgid "pc_you_can_purchase_the_plugin"
-msgstr "您可以從 Microsoft Store 購買外掛程式並重新啟動軟體。選取 [繼續編輯]，CapCut 將為您解碼檔案。請注意，解碼可能會導致效能問題。"
+msgstr "您可以從 Microsoft Store 購買外掛程式並重新啟動軟體。選取 [繼續編輯]，NAV Editor 將為您解碼檔案。請注意，解碼可能會導致效能問題。"
 
 msgid "pc_you_will_not_be_able_to_export"
 msgstr "無法匯出，因為時間軸上沒有任何片段。請新增一些片段，然後重試。"
@@ -46691,16 +46691,16 @@ msgid "pc_your_computer_can_use_clipping_hard"
 msgstr "您的電腦不符合建議的系統需求。"
 
 msgid "pc_your_computer_can_use_clipping_normal"
-msgstr "您的電腦符合執行 CapCut 的最低系統需求。"
+msgstr "您的電腦符合執行 NAV Editor 的最低系統需求。"
 
 msgid "pc_your_computer_can_use_clipping_smoothly"
-msgstr "您的電腦可以順暢地執行 CapCut"
+msgstr "您的電腦可以順暢地執行 NAV Editor"
 
 msgid "pc_your_computer_can_use_clipping_smoothly_390"
-msgstr "您的電腦符合執行 CapCut 的建議系統需求。"
+msgstr "您的電腦符合執行 NAV Editor 的建議系統需求。"
 
 msgid "pc_your_current_disk_space_is_less_than"
-msgstr "您目前的磁碟空間小於 10GB，CapCut 無法在您的電腦上執行。請清理磁碟空間，然後重試。"
+msgstr "您目前的磁碟空間小於 10GB，NAV Editor 無法在您的電腦上執行。請清理磁碟空間，然後重試。"
 
 msgid "pc_your_graphics_card_avoid_problems"
 msgstr "您的顯示卡驅動程式版本太舊。請根據系統指南升級驅動程式，以避免出現畫面模糊和黑色畫面等問題。"
@@ -46724,7 +46724,7 @@ msgid "pc_ytb_account_change"
 msgstr "您的 YouTube 帳號已被停權。請嘗試其他帳號。"
 
 msgid "pc_ytb_adhere"
-msgstr "使用 CapCut 桌面版及傳輸資訊應遵守包括「限制使用」要求在內的《%1》規定。"
+msgstr "使用 NAV Editor 桌面版及傳輸資訊應遵守包括「限制使用」要求在內的《%1》規定。"
 
 msgid "pc_ytb_category"
 msgstr "類別"
@@ -46837,7 +46837,7 @@ msgstr "🤳 偶爾使用者"
 msgid "personal_user_v2"
 msgstr "個人使用者"
 
-msgid "pgc_creatorGrowth_capcutProfilePage_1minPlusSection_title"
+msgid "pgc_creatorGrowth_nav-editorProfilePage_1minPlusSection_title"
 msgstr "在 TikTok 上分享 1 分鐘以上的影片以領取獎勵"
 
 msgid "photo_dump"
@@ -47037,7 +47037,7 @@ msgstr ""
 "<p>我們正在更新《服務條款》 <br />\n"
 "我們對《服務條款》進行了一些更新，這些更新將於 2025 年6月12日生效。大多數變更是為了釐清我們現有的政策，但也有部分條款做了更新，以反映某些材料是否適用於商業用途，以及部分第三方服務的使用。 <br />\n"
 "請花點時間查看這裡的更新後條款：<a href='{0}'>服務條款</a> <br />\n"
-"若您在2025 年6月12日後繼續使用 CapCut，即表示您同意新的《服務條款》。</p>"
+"若您在2025 年6月12日後繼續使用 NAV Editor，即表示您同意新的《服務條款》。</p>"
 
 msgid "prank_comedy"
 msgstr "惡作劇或搞笑幽默"
@@ -47106,7 +47106,7 @@ msgid "pro_canvas"
 msgstr "背景"
 
 msgid "pro_enjoy_benefits"
-msgstr "登入並加入 CapCut Pro 即可享受 Pro 的所有權益"
+msgstr "登入並加入 NAV Editor Pro 即可享受 Pro 的所有權益"
 
 msgid "pro_exclusive_material_create_more"
 msgstr "進階版材料可提供多種選擇，讓您製作影片更得心應手"
@@ -47197,7 +47197,7 @@ msgid "professional_pc"
 msgstr "專業"
 
 msgid "professional_version_does_not_support"
-msgstr "無法開啟此範本。請在 CapCut 行動版中開啟。"
+msgstr "無法開啟此範本。請在 NAV Editor 行動版中開啟。"
 
 msgid "professional_video_creator"
 msgstr "🎬 專業影片創作者"
@@ -47308,7 +47308,7 @@ msgid "purchased_pro_currentplans_v1"
 msgstr "{number} 個 Pro 方案"
 
 msgid "purchased_pro_enjoy_all_features"
-msgstr "由於您已購買 CapCut Pro，所以能享用所有訂閱功能。"
+msgstr "由於您已購買 NAV Editor Pro，所以能享用所有訂閱功能。"
 
 msgid "purchased_pro_expiredate_v1"
 msgstr "有效期間：{date1}—{date2}"
@@ -47332,16 +47332,16 @@ msgid "question_01"
 msgstr "請問您的角色是？"
 
 msgid "question_02"
-msgstr "您使用 CapCut 創作哪些類型的影片呢？"
+msgstr "您使用 NAV Editor 創作哪些類型的影片呢？"
 
 msgid "question_03"
 msgstr "您主要拍攝的內容是什麼？"
 
 msgid "question_04"
-msgstr "您將 CapCut 用於什麼類型的專案？"
+msgstr "您將 NAV Editor 用於什麼類型的專案？"
 
 msgid "question_05"
-msgstr "您使用 CapCut 創作什麼類型的內容？"
+msgstr "您使用 NAV Editor 創作什麼類型的內容？"
 
 msgid "quick_guide"
 msgstr "逐步指引"
@@ -47510,7 +47510,7 @@ msgstr ""
 "改善影片畫質"
 
 msgid "region_notsupport"
-msgstr "目前的地區不支援使用 CapCut PC 版進行購買。請透過行動應用程式購買"
+msgstr "目前的地區不支援使用 NAV Editor PC 版進行購買。請透過行動應用程式購買"
 
 msgid "region_the_fragmen_located"
 msgstr "退場"
@@ -47657,7 +47657,7 @@ msgid "request_fail_retry"
 msgstr "無法刪除，請稍後重試。"
 
 msgid "research_for_someone"
-msgstr "CapCut 使用者調查"
+msgstr "NAV Editor 使用者調查"
 
 msgid "resend_code"
 msgstr "重新傳送驗證碼"
@@ -47732,7 +47732,7 @@ msgid "restore_unsave"
 msgstr "是否還原未儲存項目"
 
 msgid "restriction_exemption_ended_vip"
-msgstr "加入 CapCut Pro 即可使用 AI 寫手功能"
+msgstr "加入 NAV Editor Pro 即可使用 AI 寫手功能"
 
 msgid "retouch"
 msgstr "潤飾"
@@ -47750,7 +47750,7 @@ msgid "return_to_draft_page"
 msgstr "返回編輯"
 
 msgid "return_to_the_home_page"
-msgstr "返回 CapCut"
+msgstr "返回 NAV Editor"
 
 msgid "reverse"
 msgstr "倒轉"
@@ -47997,9 +47997,9 @@ msgstr ""
 "繼續使用此服務，即表示您了解並同意：\n"
 "• 對於根據您上傳之材料所產生的內容，您應承擔所有責任\n"
 "• 您確認自己擁有使用所上傳內容所需的一切權利與權限，且不會侵犯任何第三方權利\n"
-"• 您不得使用 CapCut 工具進行不實陳述，或侵犯他人的 IP (智慧財產權) 或肖像權\n"
+"• 您不得使用 NAV Editor 工具進行不實陳述，或侵犯他人的 IP (智慧財產權) 或肖像權\n"
 "• 您不會上傳敏感的個人資訊，亦不會在未取得他人明確許可的情況下上傳他人的個人資訊；以及\n"
-"• 您提供的材料可能會依據我們的<a href=\"https://www.capcut.com/clause/privacy-policy?lang={0}&store_region={1}\">隱私權政策</a>預先上傳至、上傳至我們的伺服器，和/或在我們的伺服器上處理。"
+"• 您提供的材料可能會依據我們的<a href=\"https://www.nav-editor.com/clause/privacy-policy?lang={0}&store_region={1}\">隱私權政策</a>預先上傳至、上傳至我們的伺服器，和/或在我們的伺服器上處理。"
 
 msgid "seedance_2pt0_compliance_popup_title"
 msgstr "遵循聲明"
@@ -48056,7 +48056,7 @@ msgid "selected_folder_contains_uploading"
 msgstr "無法刪除。所選資料夾含有正在上傳的檔案。請稍後再試。"
 
 msgid "selected_material"
-msgstr "CapCut 精選"
+msgstr "NAV Editor 精選"
 
 msgid "selected_non_commercial_material_pc"
 msgstr "已選取 %1 個非商用材料"
@@ -48362,13 +48362,13 @@ msgid "shorts_processing_close_app_confirm"
 msgstr "關閉"
 
 msgid "shorts_processing_close_app_desc"
-msgstr "如果您現在關閉 CapCut，將不會轉換任何短片。"
+msgstr "如果您現在關閉 NAV Editor，將不會轉換任何短片。"
 
 msgid "shorts_processing_close_app_desc_experiment"
-msgstr "如果您現在關閉 CapCut，將不會轉換任何短片。"
+msgstr "如果您現在關閉 NAV Editor，將不會轉換任何短片。"
 
 msgid "shorts_processing_close_app_title"
-msgstr "關閉 CapCut？"
+msgstr "關閉 NAV Editor？"
 
 msgid "shorts_processing_desc"
 msgstr "製作短片可能需要一些時間。您可以按一下 [返回] 並在 [歷史紀錄] 中查看進度。"
@@ -48494,13 +48494,13 @@ msgid "shorts_task_uploading_close_app_confirm"
 msgstr "關閉"
 
 msgid "shorts_task_uploading_close_app_desc"
-msgstr "如果您現在關閉 CapCut，上傳的影片將不會轉換為短片。"
+msgstr "如果您現在關閉 NAV Editor，上傳的影片將不會轉換為短片。"
 
 msgid "shorts_task_uploading_close_app_desc_experiment"
-msgstr "如果您現在關閉 CapCut，則不會上傳及轉換任何影片。"
+msgstr "如果您現在關閉 NAV Editor，則不會上傳及轉換任何影片。"
 
 msgid "shorts_task_uploading_close_app_title"
-msgstr "關閉 CapCut 嗎？"
+msgstr "關閉 NAV Editor 嗎？"
 
 msgid "shorts_task_uploading_log_out_ cancel"
 msgstr "取消"
@@ -48554,13 +48554,13 @@ msgid "shorts_user_authorization_pop-up_agree"
 msgstr "允許"
 
 msgid "shorts_user_authorization_pop-up_desc"
-msgstr "為了將長影片轉換為短片，您的影片將上傳到我們的伺服器，轉錄為文字，然後由第三方 AI 模型進行處理。請不要分享任何個人、敏感或機密資訊。使用此功能產生的任何內容，CapCut 並不為其提供背書、贊助或核准。"
+msgstr "為了將長影片轉換為短片，您的影片將上傳到我們的伺服器，轉錄為文字，然後由第三方 AI 模型進行處理。請不要分享任何個人、敏感或機密資訊。使用此功能產生的任何內容，NAV Editor 並不為其提供背書、贊助或核准。"
 
 msgid "shorts_user_authorization_pop-up_disagree"
 msgstr "暫時不要"
 
 msgid "shorts_user_authorization_pop-up_title"
-msgstr "允許 CapCut 將您的媒體上傳到我們的伺服器嗎？"
+msgstr "允許 NAV Editor 將您的媒體上傳到我們的伺服器嗎？"
 
 msgid "shorts_video_recommended_type"
 msgstr "此功能最適合有人說話並講解某一主題的影片，目前僅支援英文影片。"
@@ -48611,7 +48611,7 @@ msgid "sign_in_v1"
 msgstr "登入"
 
 msgid "sign_join_pro_use_all"
-msgstr "登入並加入 CapCut Pro 以使用所有 Pro 材料和 Pro 功能。"
+msgstr "登入並加入 NAV Editor Pro 以使用所有 Pro 材料和 Pro 功能。"
 
 msgid "sign_out"
 msgstr "登出"
@@ -48773,7 +48773,7 @@ msgid "software_startup_exception"
 msgstr "軟體啟動異常"
 
 msgid "software_version_needs_upgraded"
-msgstr "更新 CapCut 桌面版"
+msgstr "更新 NAV Editor 桌面版"
 
 msgid "solid_color_pc"
 msgstr "純色"
@@ -48892,8 +48892,8 @@ msgstr "標準 SDR - Rec.709"
 msgid "start_7_day_free_trial"
 msgstr "開始 7 天免費試用"
 
-msgid "start_capcut"
-msgstr "開啟CapCut"
+msgid "start_nav-editor"
+msgstr "開啟NAV Editor"
 
 msgid "start_clipping"
 msgstr "範例"
@@ -49196,16 +49196,16 @@ msgid "tap_star_rate_app_store"
 msgstr "在 App Store 中點擊一顆星來進行評分。"
 
 msgid "tapping_send_some_data_includ_android"
-msgstr "點擊 [傳送] 後，包括記錄和當機資料在內的一些資料就會傳送到 CapCut，以協助解決問題、改進我們的服務，唯須遵守我們的<a href=\"%1\">隱私權政策<a/>"
+msgstr "點擊 [傳送] 後，包括記錄和當機資料在內的一些資料就會傳送到 NAV Editor，以協助解決問題、改進我們的服務，唯須遵守我們的<a href=\"%1\">隱私權政策<a/>"
 
 msgid "tapping_send_some_data_includ_ios"
-msgstr "點擊 [傳送] 後，包括記錄和當機資料在內的一些資料就會傳送到 CapCut，以協助解決問題、改進我們的服務，唯須遵守我們的<a href=\\\"%1$@\\\">隱私權政策<a/>"
+msgstr "點擊 [傳送] 後，包括記錄和當機資料在內的一些資料就會傳送到 NAV Editor，以協助解決問題、改進我們的服務，唯須遵守我們的<a href=\\\"%1$@\\\">隱私權政策<a/>"
 
 msgid "tapping_subcribe_newsletter"
-msgstr "按一下 [訂閱電子報]，即表示您同意 CapCut 收集您的電子郵件地址以用於服務通知和分析目的，收集時將遵循 CapCut 的《隱私權政策》和《服務條款》。"
+msgstr "按一下 [訂閱電子報]，即表示您同意 NAV Editor 收集您的電子郵件地址以用於服務通知和分析目的，收集時將遵循 NAV Editor 的《隱私權政策》和《服務條款》。"
 
 msgid "tapping_subcribe_newsletter_pad"
-msgstr "點擊「訂閱電子報」，即表示您同意 CapCut 收集您的電子郵件地址以用於服務通知和分析目的，收集時將遵循 CapCut 的《隱私權政策》和《服務條款》。"
+msgstr "點擊「訂閱電子報」，即表示您同意 NAV Editor 收集您的電子郵件地址以用於服務通知和分析目的，收集時將遵循 NAV Editor 的《隱私權政策》和《服務條款》。"
 
 msgid "target_scale_or_convert"
 msgstr "調整比例"
@@ -49472,7 +49472,7 @@ msgid "think_again"
 msgstr "取消"
 
 msgid "third_description_pc"
-msgstr "若要繼續，請登入 CapCut 來驗證您的身分。"
+msgstr "若要繼續，請登入 NAV Editor 來驗證您的身分。"
 
 msgid "third_step_cloud"
 msgstr "步驟 3"
@@ -49610,10 +49610,10 @@ msgid "to_open"
 msgstr "開啟"
 
 msgid "to_pay_for_stickers"
-msgstr "CapCut Pro"
+msgstr "NAV Editor Pro"
 
 msgid "to_pay_for_stickers_web"
-msgstr "CapCut Pro"
+msgstr "NAV Editor Pro"
 
 msgid "to_rotate"
 msgstr "旋轉"
@@ -49763,7 +49763,7 @@ msgid "try_ai_text_for_you"
 msgstr "試試讓 AI 幫您產生文案"
 
 msgid "try_cc_on_desktop"
-msgstr "在您的桌上型電腦上體驗 CapCut！"
+msgstr "在您的桌上型電腦上體驗 NAV Editor！"
 
 msgid "try_count_limited_five_min"
 msgstr "嘗試次數太頻繁，請於 5 分鐘後重試。"
@@ -49949,7 +49949,7 @@ msgid "ungroup"
 msgstr "取消群組"
 
 msgid "uniqueid"
-msgstr "CapCut ID"
+msgstr "NAV Editor ID"
 
 msgid "unknow_error"
 msgstr "未知錯誤"
@@ -49961,7 +49961,7 @@ msgid "unlimited_pc_n"
 msgstr "無限制"
 
 msgid "unlimitied_material"
-msgstr "CapCut"
+msgstr "NAV Editor"
 
 msgid "unlisted_ytb"
 msgstr "已從清單中移除"
@@ -50045,7 +50045,7 @@ msgid "upgrade_pc_cloud_n"
 msgstr "更新"
 
 msgid "upgrade_to_pro"
-msgstr "加入 CapCut Pro"
+msgstr "加入 NAV Editor Pro"
 
 msgid "upgrade_your_plan"
 msgstr "升級您的方案"
@@ -50057,7 +50057,7 @@ msgid "upload_brand_percente"
 msgstr "上傳品牌%1"
 
 msgid "upload_cloud_modif_cloud"
-msgstr "上傳到 CapCut 雲端空間？"
+msgstr "上傳到 NAV Editor 雲端空間？"
 
 msgid "upload_complete"
 msgstr "上傳完成"
@@ -50093,7 +50093,7 @@ msgid "upload_modif_cloud"
 msgstr "更新您在空間中的專案嗎？"
 
 msgid "upload_modif_cloud_n"
-msgstr "上傳到 CapCut 雲端空間？"
+msgstr "上傳到 NAV Editor 雲端空間？"
 
 msgid "upload_permission_ye_contact_team_administrator"
 msgstr "您無權上傳。請聯絡空間管理員。"
@@ -50117,7 +50117,7 @@ msgid "upload_xx_gb_free_cloud_space"
 msgstr "只要上傳 1 個專案即可獲得 %1 GB 儲存空間"
 
 msgid "uploaded_drafts_saved_one_month"
-msgstr "您已使用所有的 CapCut 免費儲存空間。如果要繼續備份草稿，請購買儲存套件或依需求刪除一些備份草稿。"
+msgstr "您已使用所有的 NAV Editor 免費儲存空間。如果要繼續備份草稿，請購買儲存套件或依需求刪除一些備份草稿。"
 
 msgid "uploaded_stickers_pc"
 msgstr "{X} 已上傳，至少 {X}，最多 {X}"
@@ -50156,16 +50156,16 @@ msgid "use"
 msgstr "新增"
 
 msgid "use_cc_account"
-msgstr "在 CapCut 上綁定帳號"
+msgstr "在 NAV Editor 上綁定帳號"
 
 msgid "use_curve_speed_remove_video_marker"
 msgstr "節拍標記將被刪除。"
 
 msgid "use_laptop_search_cc"
-msgstr "從電腦上的 App Store 或 Microsoft Store 下載 CapCut。"
+msgstr "從電腦上的 App Store 或 Microsoft Store 下載 NAV Editor。"
 
 msgid "use_material_not_available"
-msgstr "您影片中的 CapCut 材料含有非商用材料，可能涉及版權問題，建議予以移除，之後就可以繼續編輯影片。"
+msgstr "您影片中的 NAV Editor 材料含有非商用材料，可能涉及版權問題，建議予以移除，之後就可以繼續編輯影片。"
 
 msgid "use_pro_for_free"
 msgstr "新使用者可以免費試用 Pro 轉場、特效和濾鏡。快領取 Pro 試用吧！"
@@ -50219,7 +50219,7 @@ msgid "using_following_feature_materials"
 msgstr "您正在使用以下 Pro 功能/材料"
 
 msgid "using_following_features_material"
-msgstr "加入 CapCut Pro 即可享用所有功能和材料"
+msgstr "加入 NAV Editor Pro 即可享用所有功能和材料"
 
 msgid "using_following_features_materials"
 msgstr "您正在使用以下 Pro 功能/材料"
@@ -50294,7 +50294,7 @@ msgid "verification_pc"
 msgstr "驗證您的身分"
 
 msgid "verion_too_low_upgrade_try_again"
-msgstr "將 CapCut 更新至最新版本，以使用 AI 寫手。"
+msgstr "將 NAV Editor 更新至最新版本，以使用 AI 寫手。"
 
 msgid "version"
 msgstr "版本"
@@ -50303,7 +50303,7 @@ msgid "version_number"
 msgstr "版本"
 
 msgid "version_update_immediately_recommend"
-msgstr "有新版本的 CapCut 可用。是否要立即更新？"
+msgstr "有新版本的 NAV Editor 可用。是否要立即更新？"
 
 msgid "vertical_angle"
 msgstr "Y 軸偏移"
@@ -50462,10 +50462,10 @@ msgid "vip_material_video"
 msgstr "影片"
 
 msgid "vip_only_template"
-msgstr "CapCut Pro 範本"
+msgstr "NAV Editor Pro 範本"
 
 msgid "vip_only_template,you_are_not_vip"
-msgstr "這是 CapCut Pro 範本，您還沒有加入CapCut Pro。是否要加入CapCut Pro 以開啟範本？"
+msgstr "這是 NAV Editor Pro 範本，您還沒有加入NAV Editor Pro。是否要加入NAV Editor Pro 以開啟範本？"
 
 msgid "vip_unlock_expired"
 msgstr "會員已解鎖 · 已過期"
@@ -50860,8 +50860,8 @@ msgstr "這項動作無法復原。"
 msgid "warm_white"
 msgstr "暖白"
 
-msgid "watch_more_capcut_tutorials"
-msgstr "學習更多 CapCut 教學課程"
+msgid "watch_more_nav-editor_tutorials"
+msgstr "學習更多 NAV Editor 教學課程"
 
 msgid "weak_pc"
 msgstr "弱"
@@ -50876,7 +50876,7 @@ msgid "web_account_desc_sign_in_with_facebook_pad"
 msgstr "如果目前的頁面沒有自動重新導向，請點擊下面的按鈕開啟 Facebook。"
 
 msgid "web_account_title_sign_in_with_facebook"
-msgstr "使用 Facebook 登入 CapCut"
+msgstr "使用 Facebook 登入 NAV Editor"
 
 msgid "web_accounts_tab_terms_and_policies"
 msgstr "條款與政策"
@@ -50891,10 +50891,10 @@ msgid "web_apply_to_all"
 msgstr "套用到全部"
 
 msgid "web_draft_not_support"
-msgstr "無法從 CapCut 網頁版下載專案"
+msgstr "無法從 NAV Editor 網頁版下載專案"
 
 msgid "web_draft_open"
-msgstr "這個專案是從 CapCut 網頁版上傳的。請在 CapCut 網頁版中開啟。"
+msgstr "這個專案是從 NAV Editor 網頁版上傳的。請在 NAV Editor 網頁版中開啟。"
 
 msgid "web_home_legal_community_guidelines"
 msgstr "社群自律公約"
@@ -50969,7 +50969,7 @@ msgid "what_is_commercial_music"
 msgstr "什麼是「商業音樂」？"
 
 msgid "what_type_video_creating_cc"
-msgstr "您使用 CapCut 創作哪些類型的影片呢？"
+msgstr "您使用 NAV Editor 創作哪些類型的影片呢？"
 
 msgid "wheaten"
 msgstr "小麥色"
@@ -50993,7 +50993,7 @@ msgid "whether_shooting_template"
 msgstr "設為錄製範本"
 
 msgid "whether_to_install_all_fonts_in_the_folder_to_clipping"
-msgstr "將檔案中的所有字型都安裝到 CapCut？"
+msgstr "將檔案中的所有字型都安裝到 NAV Editor？"
 
 msgid "whether_to_update_subtitle"
 msgstr "是否要更新次要字幕？"
@@ -51026,7 +51026,7 @@ msgid "width_pc_n"
 msgstr "高"
 
 msgid "windowblinds_unstable_and_restart"
-msgstr "若注入視窗外觀自訂工具 WindowBlinds，將會導致 CapCut 執行不穩定。請在重新啟動 CapCut 之前先升級 WindowBlinds 或將其解除安裝。"
+msgstr "若注入視窗外觀自訂工具 WindowBlinds，將會導致 NAV Editor 執行不穩定。請在重新啟動 NAV Editor 之前先升級 WindowBlinds 或將其解除安裝。"
 
 msgid "word"
 msgstr "文字"
@@ -51110,7 +51110,7 @@ msgid "you_havenot_uploaded_fonts_yet"
 msgstr "尚未匯入任何字型"
 
 msgid "you_nolonger_login"
-msgstr "您將無法再使用 CapCut 登入，包括應用程式、PC、Mac、網頁及其他版本。"
+msgstr "您將無法再使用 NAV Editor 登入，包括應用程式、PC、Mac、網頁及其他版本。"
 
 msgid "you_will_access_video"
 msgstr "您將無法存取所發佈的影片，包括範本和教學課程。"

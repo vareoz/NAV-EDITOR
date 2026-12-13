@@ -302,7 +302,7 @@ void buildLayoutAndDraw(HDC hdc, int clientW, int clientH, AppState& app) {
     drawRectBorder(hdc, badgeRc, COL_ACCENT_CYAN, COL_ACCENT_CYAN, 7);
     drawTextEx(hdc, "N", badgeRc, RGB(10, 14, 20), app.fontTitle, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
     drawTextEx(hdc, "NAV EDITOR", {50, 8, 178, 28}, COL_TEXT_PRIMARY, app.fontTitle);
-    drawTextEx(hdc, "NATIVE STUDIO x64", {50, 26, 185, 42}, COL_ACCENT_CYAN, app.fontSmall);
+    drawTextEx(hdc, "NAV x64 ENGINE", {50, 26, 185, 42}, COL_ACCENT_CYAN, app.fontSmall);
 
     // Header Action Buttons
     auto addHeaderBtn = [&](int& x, int w, const std::string& id, const std::string& lbl, bool primary = false, bool active = false) {
@@ -719,7 +719,7 @@ void triggerImportBmp(AppState& app) {
 }
 
 void triggerExportVideo(AppState& app) {
-    char fileBuf[MAX_PATH] = "NAV_Studio_Export.mp4";
+    char fileBuf[MAX_PATH] = "NAV_Export.mp4";
     OPENFILENAMEA ofn{};
     ofn.lStructSize = sizeof(ofn);
     ofn.hwndOwner = app.hwnd;
@@ -734,7 +734,7 @@ void triggerExportVideo(AppState& app) {
         UpdateWindow(app.hwnd);
         auto res = exportTimelineVideo(app.project, fileBuf, 640, 360, 24, 5.0f);
         app.statusText = res.ok ? ("Exported: " + res.formatUsed) : ("Export failed: " + res.message);
-        MessageBoxA(app.hwnd, res.message.c_str(), res.ok ? "NAV Editor Export Complete" : "Export Error",
+        MessageBoxA(app.hwnd, res.message.c_str(), res.ok ? "NAV EDITOR - Export Complete" : "NAV EDITOR - Export Error",
                     res.ok ? MB_OK | MB_ICONINFORMATION : MB_OK | MB_ICONERROR);
     }
 }
@@ -793,8 +793,8 @@ void handleButtonClick(AppState& app, const std::string& id) {
         }
     }
     else if (id == "save_proj") {
-        if (app.project.saveProjectFile("NAV_Studio_Project.navproj")) {
-            app.statusText = "Saved NAV_Studio_Project.navproj";
+        if (app.project.saveProjectFile("NAV_Project.navproj")) {
+            app.statusText = "Saved NAV_Project.navproj";
         }
     }
     else if (id == "import_bmp") {
@@ -1019,11 +1019,11 @@ int WINAPI WinMain(HINSTANCE hInst, HINSTANCE, LPSTR lpCmdLine, int nShowCmd) {
     wc.hInstance = hInst;
     wc.hCursor = LoadCursor(nullptr, IDC_ARROW);
     wc.hbrBackground = CreateSolidBrush(COL_BG_APP);
-    wc.lpszClassName = "NAVEditorStudioClass";
+    wc.lpszClassName = "NAVEditorClass";
     RegisterClassExA(&wc);
 
     HWND hwnd = CreateWindowExA(
-        0, "NAVEditorStudioClass", "NAV Editor Studio v1.0 - Native Windows x64 Video Editor",
+        0, "NAVEditorClass", "NAV EDITOR v1.0 - Native Windows x64 Video Editor",
         WS_OVERLAPPEDWINDOW,
         CW_USEDEFAULT, CW_USEDEFAULT, 1360, 820,
         nullptr, nullptr, hInst, nullptr

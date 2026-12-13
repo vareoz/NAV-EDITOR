@@ -1,10 +1,10 @@
-; NAV Editor Studio - Native Windows x64 Installer Script (NSIS)
+; NAV EDITOR - Native Windows x64 Installer Script (NSIS)
 !include "MUI2.nsh"
 
-Name "NAV Editor Studio 1.0"
+Name "NAV EDITOR 1.0"
 OutFile "../dist/NAV-Editor-Setup.exe"
-InstallDir "$PROGRAMFILES64\NAV Editor Studio"
-InstallDirRegKey HKLM "Software\NAVEditorStudio" "InstallDir"
+InstallDir "$PROGRAMFILES64\NAV EDITOR"
+InstallDirRegKey HKLM "Software\NAVEditor" "InstallDir"
 RequestExecutionLevel admin
 Unicode True
 SetCompressor /SOLID lzma
@@ -22,7 +22,7 @@ SetCompressor /SOLID lzma
 !insertmacro MUI_LANGUAGE "Spanish"
 !insertmacro MUI_LANGUAGE "English"
 
-Section "NAV Editor Studio Core" SecCore
+Section "NAV EDITOR Core" SecCore
   SectionIn RO
   SetOutPath "$INSTDIR"
 
@@ -31,7 +31,7 @@ Section "NAV Editor Studio Core" SecCore
   File "..\dist\NAV-Render.exe"
   File "..\README_WINDOWS.txt"
 
-  ; Bundle Effect Shader Definitions & Presets Catalog from NAV-EDITOR Repository
+  ; Bundle Effect Shader Definitions & Presets Catalog
   SetOutPath "$INSTDIR\Shaders\AdjustColor"
   File "..\..\Resources\DefaultAdjustBundle\FC\AmazingFeature_adjustColor\xshader\colorAdjust.frag"
   SetOutPath "$INSTDIR\Shaders\Chroma2"
@@ -50,31 +50,31 @@ Section "NAV Editor Studio Core" SecCore
   File "..\..\Resources\DefaultAdjustBundle\FC\AmazingFeature_vignetting\xshader\vignetting.frag"
 
   ; Registry keys for Add/Remove Programs
-  WriteRegStr HKLM "Software\NAVEditorStudio" "InstallDir" "$INSTDIR"
-  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditorStudio" "DisplayName" "NAV Editor Studio 1.0"
-  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditorStudio" "UninstallString" '"$INSTDIR\Uninstall.exe"'
-  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditorStudio" "Publisher" "NAV Studio"
-  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditorStudio" "DisplayVersion" "1.0.0"
+  WriteRegStr HKLM "Software\NAVEditor" "InstallDir" "$INSTDIR"
+  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditor" "DisplayName" "NAV EDITOR 1.0"
+  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditor" "UninstallString" '"$INSTDIR\Uninstall.exe"'
+  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditor" "Publisher" "NAV"
+  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditor" "DisplayVersion" "1.0.0"
   WriteUninstaller "$INSTDIR\Uninstall.exe"
 
   ; Start Menu & Desktop Shortcuts
-  CreateDirectory "$SMPROGRAMS\NAV Editor Studio"
-  CreateShortcut "$SMPROGRAMS\NAV Editor Studio\NAV Editor Studio.lnk" "$INSTDIR\NAV-Editor.exe"
-  CreateShortcut "$SMPROGRAMS\NAV Editor Studio\Desinstalar NAV Editor.lnk" "$INSTDIR\Uninstall.exe"
-  CreateShortcut "$DESKTOP\NAV Editor Studio.lnk" "$INSTDIR\NAV-Editor.exe"
+  CreateDirectory "$SMPROGRAMS\NAV EDITOR"
+  CreateShortcut "$SMPROGRAMS\NAV EDITOR\NAV EDITOR.lnk" "$INSTDIR\NAV-Editor.exe"
+  CreateShortcut "$SMPROGRAMS\NAV EDITOR\Desinstalar NAV EDITOR.lnk" "$INSTDIR\Uninstall.exe"
+  CreateShortcut "$DESKTOP\NAV EDITOR.lnk" "$INSTDIR\NAV-Editor.exe"
 SectionEnd
 
 Section "Uninstall"
-  Delete "$DESKTOP\NAV Editor Studio.lnk"
-  Delete "$SMPROGRAMS\NAV Editor Studio\NAV Editor Studio.lnk"
-  Delete "$SMPROGRAMS\NAV Editor Studio\Desinstalar NAV Editor.lnk"
-  RMDir "$SMPROGRAMS\NAV Editor Studio"
+  Delete "$DESKTOP\NAV EDITOR.lnk"
+  Delete "$SMPROGRAMS\NAV EDITOR\NAV EDITOR.lnk"
+  Delete "$SMPROGRAMS\NAV EDITOR\Desinstalar NAV EDITOR.lnk"
+  RMDir "$SMPROGRAMS\NAV EDITOR"
   RMDir /r "$INSTDIR\Shaders"
   Delete "$INSTDIR\NAV-Editor.exe"
   Delete "$INSTDIR\NAV-Render.exe"
   Delete "$INSTDIR\README_WINDOWS.txt"
   Delete "$INSTDIR\Uninstall.exe"
   RMDir "$INSTDIR"
-  DeleteRegKey HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditorStudio"
-  DeleteRegKey HKLM "Software\NAVEditorStudio"
+  DeleteRegKey HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\NAVEditor"
+  DeleteRegKey HKLM "Software\NAVEditor"
 SectionEnd

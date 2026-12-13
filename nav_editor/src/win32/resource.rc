@@ -13,12 +13,12 @@ BEGIN
     BEGIN
         BLOCK "040904b0"
         BEGIN
-            VALUE "CompanyName", "NAV Studio"
-            VALUE "FileDescription", "NAV Editor - Native Windows x64 Video Editor"
+            VALUE "CompanyName", "NAV"
+            VALUE "FileDescription", "NAV EDITOR - Native Windows x64 Video Editor"
             VALUE "FileVersion", "1.0.0.0"
             VALUE "InternalName", "NAV-Editor"
             VALUE "OriginalFilename", "NAV-Editor.exe"
-            VALUE "ProductName", "NAV Editor Studio"
+            VALUE "ProductName", "NAV EDITOR"
             VALUE "ProductVersion", "1.0.0.0"
         END
     END

@@ -1,5 +1,5 @@
 ========================================================
-  NAV EDITOR STUDIO v1.0 - Native Windows x64 Edition
+  NAV EDITOR v1.0 - Native Windows x64 Edition
 ========================================================
 
 Instalación y Uso:
